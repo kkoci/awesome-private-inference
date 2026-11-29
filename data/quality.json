@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-28T20:53:37.543676Z",
+  "generated_at": "2026-11-29T21:16:40.728326Z",
   "window": {
     "first": "2026-04-21",
-    "last": "2026-11-28",
-    "days": 216
+    "last": "2026-11-29",
+    "days": 217
   },
   "calibration": {
-    "observations": 4159,
-    "pass": 2509,
-    "transport": 933,
-    "no-error-invalid": 577,
-    "verification-failure": 140,
-    "explicit_error_bucket": 140,
+    "observations": 4175,
+    "pass": 2512,
+    "transport": 936,
+    "no-error-invalid": 579,
+    "verification-failure": 148,
+    "explicit_error_bucket": 148,
     "interpretation": "Historical adapter outcomes, not a security failure rate or independent trials",
     "no_error_invalid_by_provider": {
-      "aci-gateway": 161,
+      "aci-gateway": 162,
       "chutes": 178,
       "near-ai": 37,
       "redpill": 123,
-      "venice": 78
+      "venice": 79
     },
-    "note": "577 of 4159 observations were invalid with no error attached: aci-gateway 161, chutes 178, near-ai 37, redpill 123, venice 78. Read these carefully. A row lands here when a required layer came back False without an exception, which is a genuine failure \u2014 but until 2026-08-18 it also caught a failed call to Phala's appraisal service, because the helper read an error body as `verified: false`. That is fixed (the call now raises, so it is recorded as transport), and counts from earlier snapshots mix the two. Error-string classes are not a calibrated detector. Retired providers stay in this history; removing an integration must not improve the registry's grade."
+    "note": "579 of 4175 observations were invalid with no error attached: aci-gateway 162, chutes 178, near-ai 37, redpill 123, venice 79. Read these carefully. A row lands here when a required layer came back False without an exception, which is a genuine failure \u2014 but until 2026-08-18 it also caught a failed call to Phala's appraisal service, because the helper read an error body as `verified: false`. That is fixed (the call now raises, so it is recorded as transport), and counts from earlier snapshots mix the two. Error-string classes are not a calibrated detector. Retired providers stay in this history; removing an integration must not improve the registry's grade."
   },
   "coverage": [
     {
@@ -348,7 +348,7 @@
     "builds_reviewed": 7,
     "backlog": 107,
     "last_audit": "2026-09-02",
-    "days_since_last_audit": 87,
+    "days_since_last_audit": 88,
     "by_provider": {
       "near-ai": {
         "builds_observed": 38,
@@ -381,40 +381,40 @@
     {
       "provider": "aci-gateway",
       "model": "api.redpill.ai",
-      "observations": 97,
-      "span_days": 102,
+      "observations": 98,
+      "span_days": 103,
       "distinct": 23,
       "novel": 22,
       "revisit": 1,
       "version_source": "control-plane",
       "retired": false,
-      "observed_days_per_new_identity": 4.6,
+      "observed_days_per_new_identity": 4.7,
       "sampling_limit": "Newly observed identity, not confirmed deployment; gaps and fleet sampling remain unidentifiable"
     },
     {
       "provider": "aci-gateway",
       "model": "inference.phala.com",
-      "observations": 97,
-      "span_days": 102,
+      "observations": 98,
+      "span_days": 103,
       "distinct": 23,
       "novel": 22,
       "revisit": 0,
       "version_source": "control-plane",
       "retired": false,
-      "observed_days_per_new_identity": 4.6,
+      "observed_days_per_new_identity": 4.7,
       "sampling_limit": "Newly observed identity, not confirmed deployment; gaps and fleet sampling remain unidentifiable"
     },
     {
       "provider": "aci-gateway",
       "model": "tee.redpill.ai",
-      "observations": 97,
-      "span_days": 102,
+      "observations": 98,
+      "span_days": 103,
       "distinct": 23,
       "novel": 22,
       "revisit": 0,
       "version_source": "control-plane",
       "retired": false,
-      "observed_days_per_new_identity": 4.6,
+      "observed_days_per_new_identity": 4.7,
       "sampling_limit": "Newly observed identity, not confirmed deployment; gaps and fleet sampling remain unidentifiable"
     },
     {
@@ -628,14 +628,14 @@
     {
       "provider": "tinfoil",
       "model": "router",
-      "observations": 211,
-      "span_days": 216,
+      "observations": 212,
+      "span_days": 217,
       "distinct": 62,
       "novel": 61,
       "revisit": 0,
       "version_source": "control-plane",
       "retired": false,
-      "observed_days_per_new_identity": 3.5,
+      "observed_days_per_new_identity": 3.6,
       "sampling_limit": "Newly observed identity, not confirmed deployment; gaps and fleet sampling remain unidentifiable"
     }
   ]

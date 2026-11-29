@@ -1,0 +1,12 @@
+{
+  "model": "e2ee-gpt-oss-120b-p",
+  "observation_id": "20261129T211640.728276Z-5b880971961f/7f665a507cb4da42f39d662c",
+  "observer": "daily-probe",
+  "outcome": "not_checked",
+  "provider": "venice",
+  "reason": "pending",
+  "route_id": "venice/e2ee-gpt-oss-120b-p",
+  "run_id": "20261129T211640.728276Z-5b880971961f",
+  "schema_version": "1",
+  "started_at": "2026-11-29T21:16:40.728326Z"
+}
