@@ -2,46 +2,65 @@
   "changes": [
     {
       "affected_routes": [
+        "maple-tinfoil",
+        "maple-privatemode"
+      ],
+      "current_sha256": "6ce6aa7a5fbc3e9b83de4f544b81ac19600641b11512156006579a5cb487c97a",
+      "current_status": "observed",
+      "event_id": "c637ab48e8625faf5b34693fca174c70f3d65f6c86cfeaf8133adfad5d547e94",
+      "kind": "publication_changed",
+      "previous_sha256": "1812d08e397e4f8fd1fa616824577cae14a4efc00690da8ba9c8ceccefd765ed",
+      "previous_status": "observed",
+      "priority": "medium",
+      "provider": "maple",
+      "route_id": "publication/maple-canonical-pcrDev.json",
+      "source_id": "maple-canonical-pcrDev.json",
+      "timestamp": "2026-12-01T03:49:13.680724Z",
+      "type": "publication_changed",
+      "url": "https://raw.githubusercontent.com/MaplePrivacyLabs/Maple/master/services/opensecret/pcrDev.json",
+      "verification": "not_performed"
+    },
+    {
+      "affected_routes": [
+        "maple-tinfoil",
+        "maple-privatemode"
+      ],
+      "current_sha256": "49405d4cab452c5f94555a925296786dc6716f3d77ad26bcf749fbbe1e227ff4",
+      "current_status": "observed",
+      "event_id": "c161cfa178b87c6504797eb53a9659086ce3055dca41d3aafe50809840198d64",
+      "kind": "publication_changed",
+      "previous_sha256": "4afa6390dde73f24bbaa5b74f6c929197dce3f7d6fa1deb75957a0fefee52aa1",
+      "previous_status": "observed",
+      "priority": "medium",
+      "provider": "maple",
+      "route_id": "publication/maple-canonical-pcrDevHistory.json",
+      "source_id": "maple-canonical-pcrDevHistory.json",
+      "timestamp": "2026-12-01T03:49:13.950970Z",
+      "type": "publication_changed",
+      "url": "https://raw.githubusercontent.com/MaplePrivacyLabs/Maple/master/services/opensecret/pcrDevHistory.json",
+      "verification": "not_performed"
+    },
+    {
+      "affected_routes": [
         "confidential-ai-api"
       ],
-      "current_sha256": "82554bf3009b95cfb2e0af8fb31704ff0b056d49ab9ec65b0eabeedcf164ea06",
+      "current_sha256": "cadd7e2fef0d6ef544f4c8e19d75013240f3d4d91f2fe38cfa442d5e8a6c3939",
       "current_status": "observed",
-      "event_id": "6d886eb7f3fbd4ab149a9b64f5b32d70a9611cf1577b32eed5a149ce81e855cc",
+      "event_id": "2704168b7b7812bdb7b09d33cc308afcd9d7920aa9870f990b57809b0618cc69",
       "kind": "publication_changed",
-      "previous_sha256": "0632cee18ced637934c2863bb51209605dd72a4548d9036db98c80c1f5049798",
+      "previous_sha256": "82554bf3009b95cfb2e0af8fb31704ff0b056d49ab9ec65b0eabeedcf164ea06",
       "previous_status": "observed",
       "priority": "medium",
       "provider": "confidential-ai",
       "route_id": "publication/confidential-ai-releases",
       "source_id": "confidential-ai-releases",
-      "timestamp": "2026-11-29T21:16:55.072409Z",
+      "timestamp": "2026-12-01T03:49:15.409564Z",
       "type": "publication_changed",
       "url": "https://api.github.com/repos/confidential-dot-ai/confidential-inference/releases?per_page=10",
       "verification": "not_performed"
-    },
-    {
-      "affected_routes": [
-        "private-inference-standard",
-        "private-inference-zdr",
-        "private-inference-private"
-      ],
-      "current_sha256": "903fc8445974a2c9a9183e1d966cc2ec8da1ecd4b36fe7f9b980c34556c3d8f9",
-      "current_status": "observed",
-      "event_id": "02bba24299142b3060a21b1900d3977ab3cfa1a81a918519c6cb4c41a5bef158",
-      "kind": "catalog_changed",
-      "previous_sha256": "3b8709b0fcda981b3ee616376c210e164aabf9866b971958d9e176827a9d13e4",
-      "previous_status": "observed",
-      "priority": "medium",
-      "provider": "private-inference",
-      "route_id": "publication/private-inference-catalog",
-      "source_id": "private-inference-catalog",
-      "timestamp": "2026-11-29T21:16:55.524219Z",
-      "type": "catalog_changed",
-      "url": "https://privateinference.gg/v1/models",
-      "verification": "not_performed"
     }
   ],
-  "generated_at": "2026-11-29T21:16:56.944425Z",
+  "generated_at": "2026-12-01T03:49:18.864812Z",
   "meaning": "publication observation only; no signature, quote, or client acceptance verification",
   "mirror_agreements": {
     "pcrDev.json": false,
@@ -57,12 +76,12 @@
       "kind": "pcr_publication",
       "last_success": {
         "bytes": 370,
-        "observed_at": "2026-11-29T21:16:53.524459Z",
+        "observed_at": "2026-12-01T03:49:13.087557Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-canonical-pcrProd.json-28e73fe77151bfed01c709688177efd3afbe602b5b321f60894d83eaa28c4f37.bin",
         "sha256": "28e73fe77151bfed01c709688177efd3afbe602b5b321f60894d83eaa28c4f37"
       },
-      "observed_at": "2026-11-29T21:16:53.524459Z",
+      "observed_at": "2026-12-01T03:49:13.087557Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-canonical-pcrProd.json-28e73fe77151bfed01c709688177efd3afbe602b5b321f60894d83eaa28c4f37.bin",
@@ -79,12 +98,12 @@
       "kind": "pcr_compatibility_mirror",
       "last_success": {
         "bytes": 370,
-        "observed_at": "2026-11-29T21:16:53.620644Z",
+        "observed_at": "2026-12-01T03:49:13.236643Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-legacy-pcrProd.json-987da06b13f76682df94b5b272e6f5d9253d696faaee5970d3b30597f1c5592f.bin",
         "sha256": "987da06b13f76682df94b5b272e6f5d9253d696faaee5970d3b30597f1c5592f"
       },
-      "observed_at": "2026-11-29T21:16:53.620644Z",
+      "observed_at": "2026-12-01T03:49:13.236643Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-legacy-pcrProd.json-987da06b13f76682df94b5b272e6f5d9253d696faaee5970d3b30597f1c5592f.bin",
@@ -101,12 +120,12 @@
       "kind": "pcr_publication",
       "last_success": {
         "bytes": 92919,
-        "observed_at": "2026-11-29T21:16:53.718685Z",
+        "observed_at": "2026-12-01T03:49:13.472605Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-canonical-pcrProdHistory.json-ae9df74f4fcf4ac4f7ccde458474a67b4629eaf364bdf2ee9d77a63530993c34.bin",
         "sha256": "ae9df74f4fcf4ac4f7ccde458474a67b4629eaf364bdf2ee9d77a63530993c34"
       },
-      "observed_at": "2026-11-29T21:16:53.718685Z",
+      "observed_at": "2026-12-01T03:49:13.472605Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-canonical-pcrProdHistory.json-ae9df74f4fcf4ac4f7ccde458474a67b4629eaf364bdf2ee9d77a63530993c34.bin",
@@ -123,12 +142,12 @@
       "kind": "pcr_compatibility_mirror",
       "last_success": {
         "bytes": 92397,
-        "observed_at": "2026-11-29T21:16:53.727835Z",
+        "observed_at": "2026-12-01T03:49:13.493792Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-legacy-pcrProdHistory.json-a2c7a777bd8618ca723e7de57c6fac2ad2c6e3987e911d6481fa810abe9d36a9.bin",
         "sha256": "a2c7a777bd8618ca723e7de57c6fac2ad2c6e3987e911d6481fa810abe9d36a9"
       },
-      "observed_at": "2026-11-29T21:16:53.727835Z",
+      "observed_at": "2026-12-01T03:49:13.493792Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-legacy-pcrProdHistory.json-a2c7a777bd8618ca723e7de57c6fac2ad2c6e3987e911d6481fa810abe9d36a9.bin",
@@ -145,16 +164,16 @@
       "kind": "pcr_publication",
       "last_success": {
         "bytes": 370,
-        "observed_at": "2026-11-29T21:16:53.806805Z",
+        "observed_at": "2026-12-01T03:49:13.680724Z",
         "raw_base": "data/references/observations",
-        "raw_path": "raw/maple-canonical-pcrDev.json-1812d08e397e4f8fd1fa616824577cae14a4efc00690da8ba9c8ceccefd765ed.bin",
-        "sha256": "1812d08e397e4f8fd1fa616824577cae14a4efc00690da8ba9c8ceccefd765ed"
+        "raw_path": "raw/maple-canonical-pcrDev.json-6ce6aa7a5fbc3e9b83de4f544b81ac19600641b11512156006579a5cb487c97a.bin",
+        "sha256": "6ce6aa7a5fbc3e9b83de4f544b81ac19600641b11512156006579a5cb487c97a"
       },
-      "observed_at": "2026-11-29T21:16:53.806805Z",
+      "observed_at": "2026-12-01T03:49:13.680724Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
-      "raw_path": "raw/maple-canonical-pcrDev.json-1812d08e397e4f8fd1fa616824577cae14a4efc00690da8ba9c8ceccefd765ed.bin",
-      "sha256": "1812d08e397e4f8fd1fa616824577cae14a4efc00690da8ba9c8ceccefd765ed",
+      "raw_path": "raw/maple-canonical-pcrDev.json-6ce6aa7a5fbc3e9b83de4f544b81ac19600641b11512156006579a5cb487c97a.bin",
+      "sha256": "6ce6aa7a5fbc3e9b83de4f544b81ac19600641b11512156006579a5cb487c97a",
       "source_id": "maple-canonical-pcrDev.json",
       "status": "observed",
       "url": "https://raw.githubusercontent.com/MaplePrivacyLabs/Maple/master/services/opensecret/pcrDev.json",
@@ -167,12 +186,12 @@
       "kind": "pcr_compatibility_mirror",
       "last_success": {
         "bytes": 370,
-        "observed_at": "2026-11-29T21:16:53.893526Z",
+        "observed_at": "2026-12-01T03:49:13.784687Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-legacy-pcrDev.json-6a16d138d5f70f52f9e89ad4bbe6221bb4451f469b7c46b9de5b269ef66f4443.bin",
         "sha256": "6a16d138d5f70f52f9e89ad4bbe6221bb4451f469b7c46b9de5b269ef66f4443"
       },
-      "observed_at": "2026-11-29T21:16:53.893526Z",
+      "observed_at": "2026-12-01T03:49:13.784687Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-legacy-pcrDev.json-6a16d138d5f70f52f9e89ad4bbe6221bb4451f469b7c46b9de5b269ef66f4443.bin",
@@ -183,22 +202,22 @@
       "verification": "not_performed"
     },
     {
-      "bytes": 96573,
+      "bytes": 97095,
       "final_url": "https://raw.githubusercontent.com/MaplePrivacyLabs/Maple/master/services/opensecret/pcrDevHistory.json",
       "http_status": 200,
       "kind": "pcr_publication",
       "last_success": {
-        "bytes": 96573,
-        "observed_at": "2026-11-29T21:16:53.982172Z",
+        "bytes": 97095,
+        "observed_at": "2026-12-01T03:49:13.950970Z",
         "raw_base": "data/references/observations",
-        "raw_path": "raw/maple-canonical-pcrDevHistory.json-4afa6390dde73f24bbaa5b74f6c929197dce3f7d6fa1deb75957a0fefee52aa1.bin",
-        "sha256": "4afa6390dde73f24bbaa5b74f6c929197dce3f7d6fa1deb75957a0fefee52aa1"
+        "raw_path": "raw/maple-canonical-pcrDevHistory.json-49405d4cab452c5f94555a925296786dc6716f3d77ad26bcf749fbbe1e227ff4.bin",
+        "sha256": "49405d4cab452c5f94555a925296786dc6716f3d77ad26bcf749fbbe1e227ff4"
       },
-      "observed_at": "2026-11-29T21:16:53.982172Z",
+      "observed_at": "2026-12-01T03:49:13.950970Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
-      "raw_path": "raw/maple-canonical-pcrDevHistory.json-4afa6390dde73f24bbaa5b74f6c929197dce3f7d6fa1deb75957a0fefee52aa1.bin",
-      "sha256": "4afa6390dde73f24bbaa5b74f6c929197dce3f7d6fa1deb75957a0fefee52aa1",
+      "raw_path": "raw/maple-canonical-pcrDevHistory.json-49405d4cab452c5f94555a925296786dc6716f3d77ad26bcf749fbbe1e227ff4.bin",
+      "sha256": "49405d4cab452c5f94555a925296786dc6716f3d77ad26bcf749fbbe1e227ff4",
       "source_id": "maple-canonical-pcrDevHistory.json",
       "status": "observed",
       "url": "https://raw.githubusercontent.com/MaplePrivacyLabs/Maple/master/services/opensecret/pcrDevHistory.json",
@@ -211,12 +230,12 @@
       "kind": "pcr_compatibility_mirror",
       "last_success": {
         "bytes": 96051,
-        "observed_at": "2026-11-29T21:16:54.078744Z",
+        "observed_at": "2026-12-01T03:49:14.078924Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-legacy-pcrDevHistory.json-3e0e9072dff8cb6d3fe7092ae84fb64c554f886c8ab4cb514ff463156ea8dd58.bin",
         "sha256": "3e0e9072dff8cb6d3fe7092ae84fb64c554f886c8ab4cb514ff463156ea8dd58"
       },
-      "observed_at": "2026-11-29T21:16:54.078744Z",
+      "observed_at": "2026-12-01T03:49:14.078924Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-legacy-pcrDevHistory.json-3e0e9072dff8cb6d3fe7092ae84fb64c554f886c8ab4cb514ff463156ea8dd58.bin",
@@ -233,12 +252,12 @@
       "kind": "client_source_policy",
       "last_success": {
         "bytes": 16137,
-        "observed_at": "2026-11-29T21:16:54.184413Z",
+        "observed_at": "2026-12-01T03:49:14.230499Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-typescript-pcr-policy-f001d931e588c0c9b072be4b03b5b54adc94c8f82443b1bc616f7c7c87cb65fb.bin",
         "sha256": "f001d931e588c0c9b072be4b03b5b54adc94c8f82443b1bc616f7c7c87cb65fb"
       },
-      "observed_at": "2026-11-29T21:16:54.184413Z",
+      "observed_at": "2026-12-01T03:49:14.230499Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-typescript-pcr-policy-f001d931e588c0c9b072be4b03b5b54adc94c8f82443b1bc616f7c7c87cb65fb.bin",
@@ -255,12 +274,12 @@
       "kind": "client_source_policy",
       "last_success": {
         "bytes": 21909,
-        "observed_at": "2026-11-29T21:16:54.270916Z",
+        "observed_at": "2026-12-01T03:49:14.375411Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-rust-pcr-policy-03f9d8fd5dd944506a90ece4e2bb620a65a8406ed307b063d1456a3245931cd6.bin",
         "sha256": "03f9d8fd5dd944506a90ece4e2bb620a65a8406ed307b063d1456a3245931cd6"
       },
-      "observed_at": "2026-11-29T21:16:54.270916Z",
+      "observed_at": "2026-12-01T03:49:14.375411Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-rust-pcr-policy-03f9d8fd5dd944506a90ece4e2bb620a65a8406ed307b063d1456a3245931cd6.bin",
@@ -277,12 +296,12 @@
       "kind": "client_source_policy",
       "last_success": {
         "bytes": 1255,
-        "observed_at": "2026-11-29T21:16:54.369811Z",
+        "observed_at": "2026-12-01T03:49:14.501523Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/maple-research-client-config-646fa8962420650e74df69efa9a5e4df480a56d9a4a23ab0fca5297b562d428f.bin",
         "sha256": "646fa8962420650e74df69efa9a5e4df480a56d9a4a23ab0fca5297b562d428f"
       },
-      "observed_at": "2026-11-29T21:16:54.369811Z",
+      "observed_at": "2026-12-01T03:49:14.501523Z",
       "provider": "maple",
       "raw_base": "data/references/observations",
       "raw_path": "raw/maple-research-client-config-646fa8962420650e74df69efa9a5e4df480a56d9a4a23ab0fca5297b562d428f.bin",
@@ -299,12 +318,12 @@
       "kind": "manifest",
       "last_success": {
         "bytes": 5994,
-        "observed_at": "2026-11-29T21:16:54.448760Z",
+        "observed_at": "2026-12-01T03:49:14.638530Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/privatemode-manifest-abb3e07962fa2fe26d9c0dab72e1dfef95a1dc7cf42c206588255456e447f02a.bin",
         "sha256": "abb3e07962fa2fe26d9c0dab72e1dfef95a1dc7cf42c206588255456e447f02a"
       },
-      "observed_at": "2026-11-29T21:16:54.448760Z",
+      "observed_at": "2026-12-01T03:49:14.638530Z",
       "provider": "privatemode",
       "raw_base": "data/references/observations",
       "raw_path": "raw/privatemode-manifest-abb3e07962fa2fe26d9c0dab72e1dfef95a1dc7cf42c206588255456e447f02a.bin",
@@ -321,12 +340,12 @@
       "kind": "allowlist",
       "last_success": {
         "bytes": 65973,
-        "observed_at": "2026-11-29T21:16:54.840766Z",
+        "observed_at": "2026-12-01T03:49:15.188230Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/confidential-ai-allowlist-251eaf57d70dda5b2f6e292bf898cb339993a81a99381d195d45f580708da113.bin",
         "sha256": "251eaf57d70dda5b2f6e292bf898cb339993a81a99381d195d45f580708da113"
       },
-      "observed_at": "2026-11-29T21:16:54.840766Z",
+      "observed_at": "2026-12-01T03:49:15.188230Z",
       "provider": "confidential-ai",
       "raw_base": "data/references/observations",
       "raw_path": "raw/confidential-ai-allowlist-251eaf57d70dda5b2f6e292bf898cb339993a81a99381d195d45f580708da113.bin",
@@ -337,22 +356,22 @@
       "verification": "not_performed"
     },
     {
-      "bytes": 143800,
+      "bytes": 143804,
       "final_url": "https://api.github.com/repos/confidential-dot-ai/confidential-inference/releases?per_page=10",
       "http_status": 200,
       "kind": "release_metadata",
       "last_success": {
-        "bytes": 143800,
-        "observed_at": "2026-11-29T21:16:55.072409Z",
+        "bytes": 143804,
+        "observed_at": "2026-12-01T03:49:15.409564Z",
         "raw_base": "data/references/observations",
-        "raw_path": "raw/confidential-ai-releases-82554bf3009b95cfb2e0af8fb31704ff0b056d49ab9ec65b0eabeedcf164ea06.bin",
-        "sha256": "82554bf3009b95cfb2e0af8fb31704ff0b056d49ab9ec65b0eabeedcf164ea06"
+        "raw_path": "raw/confidential-ai-releases-cadd7e2fef0d6ef544f4c8e19d75013240f3d4d91f2fe38cfa442d5e8a6c3939.bin",
+        "sha256": "cadd7e2fef0d6ef544f4c8e19d75013240f3d4d91f2fe38cfa442d5e8a6c3939"
       },
-      "observed_at": "2026-11-29T21:16:55.072409Z",
+      "observed_at": "2026-12-01T03:49:15.409564Z",
       "provider": "confidential-ai",
       "raw_base": "data/references/observations",
-      "raw_path": "raw/confidential-ai-releases-82554bf3009b95cfb2e0af8fb31704ff0b056d49ab9ec65b0eabeedcf164ea06.bin",
-      "sha256": "82554bf3009b95cfb2e0af8fb31704ff0b056d49ab9ec65b0eabeedcf164ea06",
+      "raw_path": "raw/confidential-ai-releases-cadd7e2fef0d6ef544f4c8e19d75013240f3d4d91f2fe38cfa442d5e8a6c3939.bin",
+      "sha256": "cadd7e2fef0d6ef544f4c8e19d75013240f3d4d91f2fe38cfa442d5e8a6c3939",
       "source_id": "confidential-ai-releases",
       "status": "observed",
       "url": "https://api.github.com/repos/confidential-dot-ai/confidential-inference/releases?per_page=10",
@@ -365,12 +384,12 @@
       "kind": "observed_release_metadata",
       "last_success": {
         "bytes": 7318,
-        "observed_at": "2026-11-29T21:16:55.367477Z",
+        "observed_at": "2026-12-01T03:49:15.805134Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/confidential-ai-observed-release-eb38e3d3e66ed2a9b7973846b966bc8aaaa6160b99d95e0961bc60f94e942b07.bin",
         "sha256": "eb38e3d3e66ed2a9b7973846b966bc8aaaa6160b99d95e0961bc60f94e942b07"
       },
-      "observed_at": "2026-11-29T21:16:55.367477Z",
+      "observed_at": "2026-12-01T03:49:15.805134Z",
       "provider": "confidential-ai",
       "raw_base": "data/references/observations",
       "raw_path": "raw/confidential-ai-observed-release-eb38e3d3e66ed2a9b7973846b966bc8aaaa6160b99d95e0961bc60f94e942b07.bin",
@@ -381,16 +400,16 @@
       "verification": "not_performed"
     },
     {
-      "bytes": 16742,
+      "bytes": 16718,
       "final_url": "https://privateinference.gg/v1/models",
       "http_status": 200,
       "kind": "model_catalog",
       "last_success": {
-        "bytes": 16742,
-        "observed_at": "2026-11-29T21:16:55.524219Z",
+        "bytes": 16718,
+        "observed_at": "2026-12-01T03:49:16.007373Z",
         "raw_base": "data/references/observations",
-        "raw_path": "raw/private-inference-catalog-903fc8445974a2c9a9183e1d966cc2ec8da1ecd4b36fe7f9b980c34556c3d8f9.bin",
-        "sha256": "903fc8445974a2c9a9183e1d966cc2ec8da1ecd4b36fe7f9b980c34556c3d8f9"
+        "raw_path": "raw/private-inference-catalog-786908ceacff2de94c1969cee2af03652303d80c06be37075614e6013889dbf0.bin",
+        "sha256": "786908ceacff2de94c1969cee2af03652303d80c06be37075614e6013889dbf0"
       },
       "model_ids": [
         "anthropic/claude-fable-5.1",
@@ -418,12 +437,12 @@
         "x-ai/grok-4.7",
         "z-ai/glm-5.3-flash"
       ],
-      "observed_at": "2026-11-29T21:16:55.524219Z",
+      "observed_at": "2026-12-01T03:49:16.007373Z",
       "provider": "private-inference",
       "raw_base": "data/references/observations",
-      "raw_path": "raw/private-inference-catalog-903fc8445974a2c9a9183e1d966cc2ec8da1ecd4b36fe7f9b980c34556c3d8f9.bin",
+      "raw_path": "raw/private-inference-catalog-786908ceacff2de94c1969cee2af03652303d80c06be37075614e6013889dbf0.bin",
       "semantic_sha256": "79e1ffcdfbf087064c0d9af2af3902f32d2b55d9ff3f8dc227dac275b2d1e937",
-      "sha256": "903fc8445974a2c9a9183e1d966cc2ec8da1ecd4b36fe7f9b980c34556c3d8f9",
+      "sha256": "786908ceacff2de94c1969cee2af03652303d80c06be37075614e6013889dbf0",
       "source_id": "private-inference-catalog",
       "status": "observed",
       "url": "https://privateinference.gg/v1/models",
@@ -436,12 +455,12 @@
       "kind": "browser_entrypoint",
       "last_success": {
         "bytes": 67915,
-        "observed_at": "2026-11-29T21:16:56.084910Z",
+        "observed_at": "2026-12-01T03:49:16.677648Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/private-inference-chat-html-72d7d2c8dd658377d088d1e596ce4f6255860c92bd66a53e8a4d67ea5f161c38.bin",
         "sha256": "72d7d2c8dd658377d088d1e596ce4f6255860c92bd66a53e8a4d67ea5f161c38"
       },
-      "observed_at": "2026-11-29T21:16:56.084910Z",
+      "observed_at": "2026-12-01T03:49:16.677648Z",
       "provider": "private-inference",
       "raw_base": "data/references/observations",
       "raw_path": "raw/private-inference-chat-html-72d7d2c8dd658377d088d1e596ce4f6255860c92bd66a53e8a4d67ea5f161c38.bin",
@@ -458,12 +477,12 @@
       "kind": "deployed_chat_entry_module",
       "last_success": {
         "bytes": 911293,
-        "observed_at": "2026-11-29T21:16:56.290036Z",
+        "observed_at": "2026-12-01T03:49:16.926495Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/private-inference-chat-main-4ed529979ee949a1f8c6cb27dc32885351b79f0ce6808d959a9a52e63c776310.bin",
         "sha256": "4ed529979ee949a1f8c6cb27dc32885351b79f0ce6808d959a9a52e63c776310"
       },
-      "observed_at": "2026-11-29T21:16:56.290036Z",
+      "observed_at": "2026-12-01T03:49:16.926495Z",
       "provider": "private-inference",
       "raw_base": "data/references/observations",
       "raw_path": "raw/private-inference-chat-main-4ed529979ee949a1f8c6cb27dc32885351b79f0ce6808d959a9a52e63c776310.bin",
@@ -480,12 +499,12 @@
       "kind": "deployed_private_verifier_module",
       "last_success": {
         "bytes": 66437,
-        "observed_at": "2026-11-29T21:16:56.443505Z",
+        "observed_at": "2026-12-01T03:49:18.164235Z",
         "raw_base": "data/references/observations",
         "raw_path": "raw/private-inference-browser-verifier-091dd1aea59fd62bd47658b17fade27615578a577304dd21ae5a25bb0d0c6e73.bin",
         "sha256": "091dd1aea59fd62bd47658b17fade27615578a577304dd21ae5a25bb0d0c6e73"
       },
-      "observed_at": "2026-11-29T21:16:56.443505Z",
+      "observed_at": "2026-12-01T03:49:18.164235Z",
       "provider": "private-inference",
       "raw_base": "data/references/observations",
       "raw_path": "raw/private-inference-browser-verifier-091dd1aea59fd62bd47658b17fade27615578a577304dd21ae5a25bb0d0c6e73.bin",

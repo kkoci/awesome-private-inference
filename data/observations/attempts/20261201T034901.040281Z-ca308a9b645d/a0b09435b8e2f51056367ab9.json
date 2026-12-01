@@ -1,0 +1,12 @@
+{
+  "model": "DeepSeek-V3.2-TEE",
+  "observation_id": "20261201T034901.040281Z-ca308a9b645d/a0b09435b8e2f51056367ab9",
+  "observer": "daily-probe",
+  "outcome": "not_checked",
+  "provider": "chutes",
+  "reason": "pending",
+  "route_id": "chutes/DeepSeek-V3.2-TEE",
+  "run_id": "20261201T034901.040281Z-ca308a9b645d",
+  "schema_version": "1",
+  "started_at": "2026-12-01T03:49:01.040324Z"
+}
