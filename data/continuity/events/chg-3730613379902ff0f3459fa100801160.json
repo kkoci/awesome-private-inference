@@ -1,0 +1,25 @@
+{
+  "affected_routes": [
+    "aci-gateway/api.redpill.ai",
+    "aci-gateway/inference.phala.com",
+    "aci-gateway/tee.redpill.ai"
+  ],
+  "component_id": "aci-gateway/shared-workload",
+  "event_id": "chg-3730613379902ff0f3459fa100801160",
+  "field": "compose_hash",
+  "first_seen_at": "2026-12-02T11:46:28Z",
+  "kind": "untrusted_identity_reported",
+  "last_seen_at": "2026-12-02T11:46:28Z",
+  "new_observation_id": "20261202T114625.488686Z-672a40d82e57/4437789d9406a763a912f52a",
+  "new_observation_path": "observations/records/20261202T114625.488686Z-672a40d82e57/4437789d9406a763a912f52a.json",
+  "new_raw_evidence_ref": "observations/evidence/sha256/6274c8230137ac89ee5991cf1cca7293d93406920d70d5056dbc706f16b210ca.json",
+  "new_value": "e5b009c0d5c3dd7bb543d890b935463f49d892deadc6bda341c80ba9e1ae2e08",
+  "old_observation_id": "20261201T034901.040281Z-ca308a9b645d/4437789d9406a763a912f52a",
+  "old_observation_path": "observations/records/20261201T034901.040281Z-ca308a9b645d/4437789d9406a763a912f52a.json",
+  "old_raw_evidence_ref": "observations/evidence/sha256/c3e26414e80e8093c553fc4e6dfdc7ff812e93e07fd703211149796d81ee9a62.json",
+  "old_value": "f7136328f40a78a102ecebf9ccdbfd5cdf7f446fb42ddfe0b41e3dc8ddd7ace1",
+  "priority": "high",
+  "route_id": "aci-gateway/inference.phala.com",
+  "trust": "untrusted_report",
+  "uncertainty": null
+}

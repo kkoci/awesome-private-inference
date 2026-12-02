@@ -1,0 +1,23 @@
+{
+  "affected_routes": [
+    "aci-gateway/inference.phala.com"
+  ],
+  "component_id": null,
+  "event_id": "chg-a6b4977dfaf4b2d0d4466b8786b8e8b4",
+  "field": "prod_os_image",
+  "first_seen_at": "2026-12-02T11:46:28Z",
+  "kind": "untrusted_cell_reported",
+  "last_seen_at": "2026-12-02T11:46:28Z",
+  "new_observation_id": "20261202T114625.488686Z-672a40d82e57/4437789d9406a763a912f52a",
+  "new_observation_path": "observations/records/20261202T114625.488686Z-672a40d82e57/4437789d9406a763a912f52a.json",
+  "new_raw_evidence_ref": "observations/evidence/sha256/6274c8230137ac89ee5991cf1cca7293d93406920d70d5056dbc706f16b210ca.json",
+  "new_value": false,
+  "old_observation_id": "20261201T034901.040281Z-ca308a9b645d/4437789d9406a763a912f52a",
+  "old_observation_path": "observations/records/20261201T034901.040281Z-ca308a9b645d/4437789d9406a763a912f52a.json",
+  "old_raw_evidence_ref": "observations/evidence/sha256/c3e26414e80e8093c553fc4e6dfdc7ff812e93e07fd703211149796d81ee9a62.json",
+  "old_value": true,
+  "priority": "normal",
+  "route_id": "aci-gateway/inference.phala.com",
+  "trust": "untrusted_report",
+  "uncertainty": null
+}
