@@ -1,0 +1,23 @@
+{
+  "affected_routes": [
+    "aci-gateway/api.redpill.ai"
+  ],
+  "component_id": null,
+  "event_id": "chg-170d99912e55473ba52eb0581a5c8810",
+  "field": "catalog_nonempty",
+  "first_seen_at": "2026-12-03T15:50:43Z",
+  "kind": "untrusted_cell_reported",
+  "last_seen_at": "2026-12-03T15:50:43Z",
+  "new_observation_id": "20261203T155042.352098Z-0f53217dc7a5/00d71b240a1e65dce0fd7c79",
+  "new_observation_path": "observations/records/20261203T155042.352098Z-0f53217dc7a5/00d71b240a1e65dce0fd7c79.json",
+  "new_raw_evidence_ref": null,
+  "new_value": null,
+  "old_observation_id": "20261202T114625.488686Z-672a40d82e57/00d71b240a1e65dce0fd7c79",
+  "old_observation_path": "observations/records/20261202T114625.488686Z-672a40d82e57/00d71b240a1e65dce0fd7c79.json",
+  "old_raw_evidence_ref": "observations/evidence/sha256/afe59570c0bc14d9030e0a670963c708b2d635689c4a7d2c534317099b4f638f.json",
+  "old_value": true,
+  "priority": "normal",
+  "route_id": "aci-gateway/api.redpill.ai",
+  "trust": "untrusted_report",
+  "uncertainty": null
+}

@@ -1,77 +1,65 @@
 {
-  "generated_at": "2026-12-02T11:46:25.488732Z",
+  "generated_at": "2026-12-03T15:50:42.352144Z",
   "window": {
     "first": "2026-04-21",
-    "last": "2026-12-02",
-    "days": 219
+    "last": "2026-12-03",
+    "days": 220
   },
   "calibration": {
-    "observations": 4207,
-    "pass": 2516,
-    "transport": 942,
-    "no-error-invalid": 585,
-    "verification-failure": 164,
-    "explicit_error_bucket": 164,
+    "observations": 4223,
+    "pass": 2517,
+    "transport": 945,
+    "no-error-invalid": 586,
+    "verification-failure": 175,
+    "explicit_error_bucket": 175,
     "interpretation": "Historical adapter outcomes, not a security failure rate or independent trials",
     "no_error_invalid_by_provider": {
       "aci-gateway": 166,
       "chutes": 178,
       "near-ai": 37,
       "redpill": 123,
-      "venice": 81
+      "venice": 82
     },
-    "note": "585 of 4207 observations were invalid with no error attached: aci-gateway 166, chutes 178, near-ai 37, redpill 123, venice 81. Read these carefully. A row lands here when a required layer came back False without an exception, which is a genuine failure \u2014 but until 2026-08-18 it also caught a failed call to Phala's appraisal service, because the helper read an error body as `verified: false`. That is fixed (the call now raises, so it is recorded as transport), and counts from earlier snapshots mix the two. Error-string classes are not a calibrated detector. Retired providers stay in this history; removing an integration must not improve the registry's grade."
+    "note": "586 of 4223 observations were invalid with no error attached: aci-gateway 166, chutes 178, near-ai 37, redpill 123, venice 82. Read these carefully. A row lands here when a required layer came back False without an exception, which is a genuine failure \u2014 but until 2026-08-18 it also caught a failed call to Phala's appraisal service, because the helper read an error body as `verified: false`. That is fixed (the call now raises, so it is recorded as transport), and counts from earlier snapshots mix the two. Error-string classes are not a calibrated detector. Retired providers stay in this history; removing an integration must not improve the registry's grade."
   },
   "coverage": [
     {
       "provider": "aci-gateway",
       "model": "api.redpill.ai",
-      "shape": "aci-gateway",
-      "status": "invalid",
-      "proven": 5,
-      "required": 8,
-      "missing": [
-        "prod_os_image",
-        "tee_boot_config",
-        "tee_hardware_config"
-      ],
+      "shape": "error",
+      "status": "unreachable",
+      "proven": 0,
+      "required": 0,
+      "missing": [],
       "version_identity": "content-hash",
       "version_source": "control-plane",
-      "error": null,
+      "error": "KeyError: 'tee_only_domains'",
       "hidden_layers": []
     },
     {
       "provider": "aci-gateway",
       "model": "inference.phala.com",
-      "shape": "aci-gateway",
-      "status": "invalid",
-      "proven": 5,
-      "required": 8,
-      "missing": [
-        "prod_os_image",
-        "tee_boot_config",
-        "tee_hardware_config"
-      ],
+      "shape": "error",
+      "status": "unreachable",
+      "proven": 0,
+      "required": 0,
+      "missing": [],
       "version_identity": "content-hash",
       "version_source": "control-plane",
-      "error": null,
+      "error": "KeyError: 'tee_only_domains'",
       "hidden_layers": []
     },
     {
       "provider": "aci-gateway",
       "model": "tee.redpill.ai",
-      "shape": "aci-gateway",
-      "status": "invalid",
-      "proven": 5,
-      "required": 8,
-      "missing": [
-        "prod_os_image",
-        "tee_boot_config",
-        "tee_hardware_config"
-      ],
+      "shape": "error",
+      "status": "unreachable",
+      "proven": 0,
+      "required": 0,
+      "missing": [],
       "version_identity": "content-hash",
       "version_source": "control-plane",
-      "error": null,
+      "error": "KeyError: 'tee_only_domains'",
       "hidden_layers": []
     },
     {
@@ -346,9 +334,9 @@
     }
   ],
   "coverage_summary": {
-    "invalid": 5,
+    "unreachable": 9,
     "not_checked": 7,
-    "unreachable": 6,
+    "invalid": 2,
     "partial": 1
   },
   "unmeasurable_providers": [
@@ -359,7 +347,7 @@
     "builds_reviewed": 7,
     "backlog": 108,
     "last_audit": "2026-09-02",
-    "days_since_last_audit": 91,
+    "days_since_last_audit": 92,
     "by_provider": {
       "near-ai": {
         "builds_observed": 38,
@@ -383,9 +371,9 @@
   },
   "density": {
     "published_cells": 532,
-    "carrying_signal": 52,
-    "dashes": 480,
-    "signal_fraction": 0.098
+    "carrying_signal": 22,
+    "dashes": 510,
+    "signal_fraction": 0.041
   },
   "hidden_layer_targets": [],
   "cadence": [
@@ -639,14 +627,14 @@
     {
       "provider": "tinfoil",
       "model": "router",
-      "observations": 214,
-      "span_days": 220,
+      "observations": 215,
+      "span_days": 221,
       "distinct": 63,
       "novel": 62,
       "revisit": 0,
       "version_source": "control-plane",
       "retired": false,
-      "observed_days_per_new_identity": 3.5,
+      "observed_days_per_new_identity": 3.6,
       "sampling_limit": "Newly observed identity, not confirmed deployment; gaps and fleet sampling remain unidentifiable"
     }
   ]

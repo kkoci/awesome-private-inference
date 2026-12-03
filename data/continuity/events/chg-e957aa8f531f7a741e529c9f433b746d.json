@@ -1,0 +1,23 @@
+{
+  "affected_routes": [
+    "aci-gateway/inference.phala.com"
+  ],
+  "component_id": null,
+  "event_id": "chg-e957aa8f531f7a741e529c9f433b746d",
+  "field": "compose_hash_committed",
+  "first_seen_at": "2026-12-03T15:50:43Z",
+  "kind": "untrusted_cell_reported",
+  "last_seen_at": "2026-12-03T15:50:43Z",
+  "new_observation_id": "20261203T155042.352098Z-0f53217dc7a5/4437789d9406a763a912f52a",
+  "new_observation_path": "observations/records/20261203T155042.352098Z-0f53217dc7a5/4437789d9406a763a912f52a.json",
+  "new_raw_evidence_ref": null,
+  "new_value": null,
+  "old_observation_id": "20261202T114625.488686Z-672a40d82e57/4437789d9406a763a912f52a",
+  "old_observation_path": "observations/records/20261202T114625.488686Z-672a40d82e57/4437789d9406a763a912f52a.json",
+  "old_raw_evidence_ref": "observations/evidence/sha256/6274c8230137ac89ee5991cf1cca7293d93406920d70d5056dbc706f16b210ca.json",
+  "old_value": true,
+  "priority": "normal",
+  "route_id": "aci-gateway/inference.phala.com",
+  "trust": "untrusted_report",
+  "uncertainty": null
+}
