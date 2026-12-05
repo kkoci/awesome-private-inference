@@ -1,0 +1,20 @@
+{
+  "affected_routes": [
+    "maple-tinfoil",
+    "maple-privatemode"
+  ],
+  "current_sha256": "491b15136edf5a81528eb8df23146b1bb84d4e43e0efde4840ade60b51742049",
+  "current_status": "observed",
+  "event_id": "4d5ef720e8b9c7d30d3e3b778aabdb4b7d291e8a47055a4eda347b099c96cb13",
+  "kind": "publication_changed",
+  "previous_sha256": "7c29883ac3594e4664c291690c063ae248587103984f54490dfcd88fc01b5f05",
+  "previous_status": "observed",
+  "priority": "medium",
+  "provider": "maple",
+  "route_id": "publication/maple-rust-pcr-policy",
+  "source_id": "maple-rust-pcr-policy",
+  "timestamp": "2026-12-05T21:16:14.644407Z",
+  "type": "publication_changed",
+  "url": "https://raw.githubusercontent.com/MaplePrivacyLabs/Maple/master/sdk/rust/src/pcr.rs",
+  "verification": "not_performed"
+}

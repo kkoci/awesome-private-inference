@@ -1,0 +1,12 @@
+{
+  "model": "router",
+  "observation_id": "20261205T211604.195993Z-8714ed8b0edd/fbec6b27aeb17348d9938dcb",
+  "observer": "daily-probe",
+  "outcome": "not_checked",
+  "provider": "tinfoil",
+  "reason": "pending",
+  "route_id": "tinfoil/router",
+  "run_id": "20261205T211604.195993Z-8714ed8b0edd",
+  "schema_version": "1",
+  "started_at": "2026-12-05T21:16:04.196038Z"
+}
