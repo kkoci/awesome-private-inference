@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T21:15:42.565393Z",
+  "generated_at": "2026-12-08T02:57:08.861427Z",
   "window": {
     "first": "2026-04-21",
-    "last": "2026-12-06",
-    "days": 223
+    "last": "2026-12-08",
+    "days": 224
   },
   "calibration": {
-    "observations": 4271,
-    "pass": 2519,
-    "transport": 954,
-    "no-error-invalid": 588,
-    "verification-failure": 210,
-    "explicit_error_bucket": 210,
+    "observations": 4287,
+    "pass": 2520,
+    "transport": 957,
+    "no-error-invalid": 589,
+    "verification-failure": 221,
+    "explicit_error_bucket": 221,
     "interpretation": "Historical adapter outcomes, not a security failure rate or independent trials",
     "no_error_invalid_by_provider": {
       "aci-gateway": 166,
       "chutes": 178,
       "near-ai": 37,
       "redpill": 123,
-      "venice": 84
+      "venice": 85
     },
-    "note": "588 of 4271 observations were invalid with no error attached: aci-gateway 166, chutes 178, near-ai 37, redpill 123, venice 84. Read these carefully. A row lands here when a required layer came back False without an exception, which is a genuine failure \u2014 but until 2026-08-18 it also caught a failed call to Phala's appraisal service, because the helper read an error body as `verified: false`. That is fixed (the call now raises, so it is recorded as transport), and counts from earlier snapshots mix the two. Error-string classes are not a calibrated detector. Retired providers stay in this history; removing an integration must not improve the registry's grade."
+    "note": "589 of 4287 observations were invalid with no error attached: aci-gateway 166, chutes 178, near-ai 37, redpill 123, venice 85. Read these carefully. A row lands here when a required layer came back False without an exception, which is a genuine failure \u2014 but until 2026-08-18 it also caught a failed call to Phala's appraisal service, because the helper read an error body as `verified: false`. That is fixed (the call now raises, so it is recorded as transport), and counts from earlier snapshots mix the two. Error-string classes are not a calibrated detector. Retired providers stay in this history; removing an integration must not improve the registry's grade."
   },
   "coverage": [
     {
@@ -33,7 +33,7 @@
       "missing": [],
       "version_identity": "content-hash",
       "version_source": "control-plane",
-      "error": "HTTPError: 525 Server Error: <none> for url: https://cloud-api.phala.network/api",
+      "error": "KeyError: 'tee_only_domains'",
       "hidden_layers": []
     },
     {
@@ -46,7 +46,7 @@
       "missing": [],
       "version_identity": "content-hash",
       "version_source": "control-plane",
-      "error": "HTTPError: 525 Server Error: <none> for url: https://cloud-api.phala.network/api",
+      "error": "KeyError: 'tee_only_domains'",
       "hidden_layers": []
     },
     {
@@ -59,7 +59,7 @@
       "missing": [],
       "version_identity": "content-hash",
       "version_source": "control-plane",
-      "error": "HTTPError: 525 Server Error: <none> for url: https://cloud-api.phala.network/api",
+      "error": "KeyError: 'tee_only_domains'",
       "hidden_layers": []
     },
     {
@@ -296,44 +296,58 @@
     {
       "provider": "venice",
       "model": "e2ee-qwen3-6-35b-a3b",
-      "shape": "error",
-      "status": "unreachable",
-      "proven": 0,
-      "required": 0,
-      "missing": [],
+      "shape": "venice",
+      "status": "partial",
+      "proven": 8,
+      "required": 14,
+      "missing": [
+        "code_measurement_reproducible",
+        "event_log_replayed",
+        "prod_os_image",
+        "serving_code_attested",
+        "tee_boot_config",
+        "tee_hardware_config"
+      ],
       "version_identity": "absent",
       "version_source": "none",
-      "error": "HTTPError: 525 Server Error: <none> for url: https://cloud-api.phala.network/api",
+      "error": null,
       "hidden_layers": []
     },
     {
       "provider": "venice",
       "model": "e2ee-qwen3-6-35b-a3b-uncensored-p",
-      "shape": "error",
-      "status": "unreachable",
-      "proven": 0,
-      "required": 0,
-      "missing": [],
+      "shape": "venice",
+      "status": "invalid",
+      "proven": 9,
+      "required": 14,
+      "missing": [
+        "code_measurement_reproducible",
+        "prod_os_image",
+        "serving_code_attested",
+        "tee_boot_config",
+        "tee_hardware_config"
+      ],
       "version_identity": "absent",
       "version_source": "none",
-      "error": "HTTPError: 525 Server Error: <none> for url: https://cloud-api.phala.network/api",
+      "error": null,
       "hidden_layers": []
     }
   ],
   "coverage_summary": {
-    "unreachable": 11,
+    "unreachable": 9,
     "not_checked": 7,
-    "invalid": 1
+    "invalid": 2,
+    "partial": 1
   },
   "unmeasurable_providers": [
     "venice"
   ],
   "audit_debt": {
-    "builds_observed": 115,
+    "builds_observed": 116,
     "builds_reviewed": 7,
-    "backlog": 108,
+    "backlog": 109,
     "last_audit": "2026-09-02",
-    "days_since_last_audit": 95,
+    "days_since_last_audit": 97,
     "by_provider": {
       "near-ai": {
         "builds_observed": 38,
@@ -342,9 +356,9 @@
         "last_audit": "2026-09-02"
       },
       "tinfoil": {
-        "builds_observed": 75,
+        "builds_observed": 76,
         "builds_reviewed": 1,
-        "backlog": 74,
+        "backlog": 75,
         "last_audit": "2026-09-02"
       },
       "chutes": {
@@ -357,9 +371,9 @@
   },
   "density": {
     "published_cells": 532,
-    "carrying_signal": 2,
-    "dashes": 530,
-    "signal_fraction": 0.004
+    "carrying_signal": 22,
+    "dashes": 510,
+    "signal_fraction": 0.041
   },
   "hidden_layer_targets": [],
   "cadence": [
@@ -613,10 +627,10 @@
     {
       "provider": "tinfoil",
       "model": "router",
-      "observations": 218,
-      "span_days": 224,
-      "distinct": 63,
-      "novel": 62,
+      "observations": 219,
+      "span_days": 226,
+      "distinct": 64,
+      "novel": 63,
       "revisit": 0,
       "version_source": "control-plane",
       "retired": false,

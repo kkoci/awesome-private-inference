@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>(function(){try{var t=localStorage.getItem("pi.theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<script>(function(){try{var r=document.documentElement;if(localStorage.getItem("pi.sidebar")==="closed")r.classList.add("pi-side-closed");if(localStorage.getItem("pi.chats")==="closed")r.classList.add("pi-chats-closed");}catch(e){}})();</script>
+<script>(function(){try{var r=document.documentElement;if(localStorage.getItem("pi.sidebar")==="closed")r.classList.add("pi-side-closed");if(localStorage.getItem("pi.chats")==="closed")r.classList.add("pi-chats-closed");if(localStorage.getItem("pi.products")==="open")r.classList.add("pi-products-open");}catch(e){}})();</script>
 <script>(function(){
 var left=3;
 var send=function(text){if(left<=0)return;left--;
@@ -28,7 +28,7 @@ addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="SCRIPT"&&
 <meta property="og:site_name" content="Private Inference">
 <meta property="og:title" content="Private Inference">
 <meta property="og:description" content="Chat with any model through Private Inference. Pay once from your wallet and keep going; private on Aztec, USDC on Base.">
-<meta property="og:url" content="https://privateinference.gg/">
+<meta property="og:url" content="https://privateinference.gg/chat">
 <meta property="og:image" content="https://privateinference.gg/og.png?v=c7ab8545e92a">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="675">
@@ -38,14 +38,14 @@ addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="SCRIPT"&&
 <meta name="twitter:title" content="Private Inference">
 <meta name="twitter:description" content="Chat with any model through Private Inference. Pay once from your wallet and keep going; private on Aztec, USDC on Base.">
 <meta name="twitter:image" content="https://privateinference.gg/og.png?v=c7ab8545e92a">
-<link rel="canonical" href="https://privateinference.gg/">
+<link rel="canonical" href="https://privateinference.gg/chat">
 <link rel="icon" href="/favicon.svg?v=c6e78a01e3b7" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@300;400&display=swap"></noscript>
-<link rel="stylesheet" href="/chat/app.css?v=f10e4288a2e7">
-<link rel="modulepreload" href="/chat/js/main-e05jj8sw.js">
+<link rel="stylesheet" href="/chat/app.css?v=93b2144a4714">
+<link rel="modulepreload" href="/chat/js/main-hn54wj66.js">
 </head>
 <body class="bg-bg text-fg-2 antialiased">
 <aside id="sidebar" aria-label="Menu" class="pi-sidebar fixed inset-y-0 left-0 z-40 flex flex-col justify-between gap-6 overflow-hidden rounded-r-[1.875rem] border border-l-0 border-side-line bg-side py-5">
@@ -72,22 +72,86 @@ addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="SCRIPT"&&
 <path d="M209.679 24.98C209.454 25.5 209.168 25.9853 208.821 26.436C208.492 26.8693 208.102 27.2507 207.651 27.58C207.2 27.892 206.68 28.1433 206.091 28.334C205.502 28.5247 204.852 28.62 204.141 28.62C203.222 28.62 202.373 28.4467 201.593 28.1C200.813 27.7533 200.137 27.2767 199.565 26.67C199.01 26.0633 198.568 25.3527 198.239 24.538C197.927 23.706 197.771 22.8047 197.771 21.834C197.771 20.8633 197.927 19.9707 198.239 19.156C198.568 18.324 199.01 17.6047 199.565 16.998C200.137 16.3913 200.813 15.9147 201.593 15.568C202.373 15.2213 203.222 15.048 204.141 15.048C204.852 15.048 205.493 15.1433 206.065 15.334C206.654 15.5073 207.174 15.7587 207.625 16.088C208.093 16.4173 208.492 16.7987 208.821 17.232C209.15 17.6653 209.419 18.142 209.627 18.662L208.145 19.312C207.764 18.428 207.235 17.752 206.559 17.284C205.883 16.7987 205.051 16.556 204.063 16.556C203.474 16.556 202.902 16.686 202.347 16.946C201.792 17.1887 201.298 17.544 200.865 18.012C200.432 18.4627 200.085 19.0173 199.825 19.676C199.565 20.3173 199.435 21.0367 199.435 21.834C199.435 22.6313 199.565 23.3593 199.825 24.018C200.085 24.6593 200.432 25.214 200.865 25.682C201.298 26.1327 201.792 26.488 202.347 26.748C202.902 26.9907 203.474 27.112 204.063 27.112C205.051 27.112 205.892 26.878 206.585 26.41C207.278 25.9247 207.816 25.24 208.197 24.356L209.679 24.98Z" fill="currentColor"/>
 <path d="M222.388 25.188C222.163 25.656 221.877 26.098 221.53 26.514C221.183 26.93 220.776 27.294 220.308 27.606C219.857 27.918 219.337 28.1607 218.748 28.334C218.159 28.5247 217.509 28.62 216.798 28.62C215.879 28.62 215.03 28.4553 214.25 28.126C213.47 27.7793 212.794 27.3027 212.222 26.696C211.667 26.0893 211.234 25.3787 210.922 24.564C210.61 23.732 210.454 22.822 210.454 21.834C210.454 20.9153 210.593 20.0487 210.87 19.234C211.165 18.402 211.581 17.6827 212.118 17.076C212.655 16.452 213.305 15.958 214.068 15.594C214.831 15.23 215.689 15.048 216.642 15.048C217.561 15.048 218.384 15.2127 219.112 15.542C219.857 15.854 220.49 16.3047 221.01 16.894C221.53 17.466 221.929 18.1593 222.206 18.974C222.501 19.7887 222.648 20.69 222.648 21.678C222.648 21.73 222.648 21.782 222.648 21.834C222.631 21.886 222.622 21.9293 222.622 21.964V22.12H212.144C212.161 23.004 212.317 23.758 212.612 24.382C212.907 25.006 213.279 25.526 213.73 25.942C214.181 26.3407 214.683 26.6353 215.238 26.826C215.793 27.0167 216.33 27.112 216.85 27.112C217.925 27.112 218.774 26.8693 219.398 26.384C220.022 25.8813 220.542 25.2487 220.958 24.486L222.388 25.188ZM220.906 20.716C220.889 20.3 220.802 19.8493 220.646 19.364C220.49 18.8787 220.247 18.428 219.918 18.012C219.589 17.596 219.147 17.2493 218.592 16.972C218.055 16.6947 217.387 16.556 216.59 16.556C216.07 16.556 215.567 16.6513 215.082 16.842C214.597 17.0153 214.155 17.2753 213.756 17.622C213.375 17.9687 213.045 18.402 212.768 18.922C212.508 19.442 212.335 20.04 212.248 20.716H220.906Z" fill="currentColor"/>
 </svg></a>
-        <button type="button" data-sidebar-fold aria-controls="sidebar" aria-label="Hide menu" title="Hide menu" class="pi-press hidden size-8 shrink-0 cursor-pointer place-items-center rounded-lg text-fg-3 transition-colors hover:text-fg lg:grid"><svg class="h-4.75 w-5.5" aria-hidden="true" focusable="false" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <button type="button" data-sidebar-fold aria-controls="sidebar" aria-label="Hide menu" title="Hide menu" class="pi-press hidden size-8 shrink-0 cursor-pointer place-items-center rounded-lg text-fg-3 transition-colors hover:text-fg light:text-fg-2 light:hover:text-fg lg:grid"><svg class="h-4.75 w-5.5" aria-hidden="true" focusable="false" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M5.1875 1.3125H2.625C1.88672 1.3125 1.3125 1.88672 1.3125 2.625V15.875C1.3125 16.6133 1.88672 17.1875 2.625 17.1875H5.1875V1.3125ZM19.375 0.25C20.8105 0.25 22 1.43945 22 2.875V16.125C22 17.5605 20.8105 18.75 19.375 18.75L2.625 18.5C1.18945 18.5 0 17.3105 0 15.875V2.625C0 1.18945 1.18945 0 2.625 0L19.375 0.25ZM6.5 1.3125V17.1875L19.375 17.4375C20.1133 17.4375 20.6875 16.8633 20.6875 16.125V2.875C20.6875 2.13672 20.1133 1.5625 19.375 1.5625L6.5 1.3125ZM2.28125 3.9375C2.28125 3.56836 2.56836 3.28125 2.9375 3.28125H3.5625C3.93164 3.28125 4.21875 3.56836 4.21875 3.9375C4.21875 4.30664 3.93164 4.59375 3.5625 4.59375H2.9375C2.56836 4.59375 2.28125 4.30664 2.28125 3.9375ZM2.28125 6.5625C2.28125 6.19336 2.56836 5.90625 2.9375 5.90625H3.5625C3.93164 5.90625 4.21875 6.19336 4.21875 6.5625C4.21875 6.93164 3.93164 7.21875 3.5625 7.21875H2.9375C2.56836 7.21875 2.28125 6.93164 2.28125 6.5625ZM2.28125 9.1875C2.28125 8.81836 2.56836 8.53125 2.9375 8.53125H3.5625C3.93164 8.53125 4.21875 8.81836 4.21875 9.1875C4.21875 9.55664 3.93164 9.84375 3.5625 9.84375H2.9375C2.56836 9.84375 2.28125 9.55664 2.28125 9.1875Z" fill="currentColor"/>
 </svg></button>
       </div>
-      <div data-ref-code hidden class="flex h-10 w-full items-center gap-2 rounded-xl bg-field pr-1.5 pl-2.5 text-sm">
-        <span class="min-w-0 flex-1 truncate whitespace-nowrap text-fg-3">Your referral code</span>
+      <div data-ref-code hidden class="flex h-10 w-full items-center gap-2 rounded-xl bg-field light:ring-1 light:ring-line light:ring-inset pr-1.5 pl-2.5 text-sm">
+        <span class="min-w-0 flex-1 truncate whitespace-nowrap text-fg-3 light:text-fg-2">Your referral code</span>
         <span data-ref-value class="shrink-0 whitespace-nowrap text-base text-accent-soft"></span>
         <button type="button" data-ref-copy aria-label="Copy your invite link" title="Copy your invite link" class="grid size-7 shrink-0 cursor-pointer place-items-center rounded-md text-fg-2 transition-colors hover:text-fg"><svg class="size-4" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M3.125 9.375C2.54257 9.375 2.25136 9.375 2.02165 9.27985C1.71536 9.15298 1.47202 8.90964 1.34515 8.60335C1.25 8.37364 1.25 8.08243 1.25 7.5V3.25C1.25 2.54993 1.25 2.1999 1.38624 1.93251C1.50608 1.69731 1.69731 1.50608 1.93251 1.38624C2.1999 1.25 2.54993 1.25 3.25 1.25H7.5C8.08243 1.25 8.37364 1.25 8.60335 1.34515C8.90964 1.47202 9.15298 1.71536 9.27985 2.02165C9.375 2.25136 9.375 2.54257 9.375 3.125M7.625 13.75H11.75C12.4501 13.75 12.8001 13.75 13.0675 13.6138C13.3027 13.4939 13.4939 13.3027 13.6138 13.0675C13.75 12.8001 13.75 12.4501 13.75 11.75V7.625C13.75 6.92493 13.75 6.5749 13.6138 6.30751C13.4939 6.07231 13.3027 5.88108 13.0675 5.76124C12.8001 5.625 12.4501 5.625 11.75 5.625H7.625C6.92493 5.625 6.5749 5.625 6.30751 5.76124C6.07231 5.88108 5.88108 6.07231 5.76124 6.30751C5.625 6.5749 5.625 6.92493 5.625 7.625V11.75C5.625 12.4501 5.625 12.8001 5.76124 13.0675C5.88108 13.3027 6.07231 13.4939 6.30751 13.6138C6.5749 13.75 6.92493 13.75 7.625 13.75Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/>
 </svg></button>
       </div><script>(function(){try{var s=JSON.parse(localStorage.getItem("pi.refCode")||"null");var o=localStorage.getItem("pi.tenant")||localStorage.getItem("pi.apiKey");if(!s||!o||s.owner!==o||typeof s.code!=="string"||typeof s.link!=="string")return;var b=document.querySelector("[data-ref-code]");b.querySelector("[data-ref-value]").textContent=s.code;b.setAttribute("data-link",s.link);b.hidden=false;}catch(e){}})();</script>
     </div>
-    <nav aria-label="main" class="flex min-h-0 flex-1 flex-col gap-2.5">
-        <a href="/" aria-current="page" class="pi-side-link flex h-7 shrink-0 items-center justify-between rounded-lg font-display text-lg leading-[1.1] text-fg transition-colors hover:text-fg-2">Start<svg class="h-2.5 w-1.5 text-fg-3" aria-hidden="true" focusable="false" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M5.30206 5.32338L0.753376 9.87207C0.582801 10.0426 0.298508 10.0426 0.127932 9.87207C-0.0426435 9.70149 -0.0426435 9.4172 0.127932 9.24662L4.33547 5.01066L0.127932 0.774698C-0.0426439 0.604122 -0.0426439 0.319829 0.127932 0.149254C0.298507 -0.0497512 0.5828 -0.0497513 0.753376 0.149254L5.30206 4.69794C5.50107 4.86851 5.50107 5.15281 5.30206 5.32338Z" fill="currentColor"/>
-</svg></a>
+    <nav aria-label="main" class="pi-side-nav flex min-h-0 flex-1 flex-col gap-2.5">
+        <button type="button" data-products-toggle aria-controls="sidebar-products" aria-expanded="false" class="flex h-7 shrink-0 cursor-pointer items-center justify-between rounded-lg font-display text-lg leading-[1.1] text-fg transition-colors hover:text-fg-2"><span class="flex items-center gap-1">Products<svg class="-mt-1.5 size-3.75 text-accent-icon" aria-hidden="true" focusable="false" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.2082 2.21342L11.6664 1.66657L12.2133 0.182281C12.2654 0.0781203 12.3695 -5.04562e-07 12.4997 -5.04562e-07C12.6299 -5.04562e-07 12.7341 0.0781203 12.7862 0.182281L13.333 1.66657L14.8173 2.21342C14.9215 2.2655 14.9996 2.36966 14.9996 2.49986C14.9996 2.63006 14.9215 2.73422 14.8173 2.7863L13.333 3.33315L12.7862 4.81744C12.7341 4.9216 12.6299 4.99972 12.4997 4.99972C12.3695 4.99972 12.2654 4.9216 12.2133 4.81744L11.6664 3.33315L10.2082 2.7863C10.078 2.73422 9.99986 2.63006 9.99986 2.49986C9.99986 2.36966 10.078 2.2655 10.2082 2.21342ZM5.39074 2.73422H5.3647L6.77087 5.72885L9.7655 7.13502C9.8957 7.1871 9.99986 7.34334 9.99986 7.49959C9.99986 7.65583 9.8957 7.81207 9.7655 7.89019L6.77087 9.27032L5.3647 12.2649C5.31262 12.3952 5.15638 12.4993 5.00014 12.4993C4.8439 12.4993 4.68765 12.3952 4.60953 12.2649L3.2294 9.27032L0.234775 7.89019C0.104574 7.81207 0.000413236 7.65583 0.000413236 7.49959C0.000413236 7.34334 0.104574 7.1871 0.234775 7.10898L3.2294 5.72885L4.63557 2.73422C4.68765 2.60402 4.8439 2.49986 5.00014 2.49986C5.15638 2.49986 5.31262 2.60402 5.39074 2.73422ZM10.8332 11.666L11.38 10.2078C11.4321 10.0776 11.5362 9.99945 11.6664 9.99945C11.7966 9.99945 11.9008 10.0776 11.9529 10.2078L12.4997 11.666L13.984 12.2129C14.0882 12.2649 14.1663 12.3691 14.1663 12.4993C14.1663 12.6295 14.0882 12.7337 13.984 12.7858L12.4997 13.3326L11.9529 14.8169C11.9008 14.9211 11.7966 14.9992 11.6664 14.9992C11.5362 14.9992 11.4321 14.9211 11.38 14.8169L10.8332 13.3326L9.3749 12.7858C9.2447 12.7337 9.16657 12.6295 9.16657 12.4993C9.16657 12.3691 9.2447 12.2649 9.3749 12.2129L10.8332 11.666Z" fill="currentColor"/>
+</svg></span><svg class="pi-products-chevron h-1.5 w-2.5 text-fg-3 transition-transform" aria-hidden="true" focusable="false" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.32338 0.149254L9.87207 4.69794C10.0426 4.86851 10.0426 5.15281 9.87207 5.32338C9.70149 5.49396 9.4172 5.49396 9.24662 5.32338L5.01066 1.11585L0.774698 5.32338C0.604122 5.49396 0.319829 5.49396 0.149254 5.32338C-0.0497512 5.15281 -0.0497513 4.86851 0.149254 4.69794L4.69794 0.149254C4.86851 -0.0497512 5.15281 -0.0497512 5.32338 0.149254Z" fill="currentColor"/>
+</svg></button>
+        <div id="sidebar-products" class="pi-sidebar-products shrink-0 flex-col gap-2">
+      <a data-product href="/chat" class="flex items-start gap-1.5 rounded-xl bg-bg px-1.5 py-2.5 light:ring-1 light:ring-line light:ring-inset transition-colors hover:bg-surface-solid light:hover:bg-line"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="size-6.5" aria-hidden="true" focusable="false" width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_39_6099)">
+<rect x="0.000248225" width="38.0003" height="37.9133" rx="18.6447" fill="#FBD78E"/>
+<path d="M16.1036 -10.6647L21.6137 8.25066C22.4892 11.2563 25.5769 13.0389 28.6176 12.2943L47.7538 7.60853L28.8384 13.1186C25.8328 13.9942 24.0502 17.0818 24.7947 20.1225L29.4806 39.2588L23.9705 20.3434C23.0949 17.3377 20.0073 15.5551 16.9666 16.2997L-2.16967 20.9855L16.7457 15.4754C19.7513 14.5999 21.534 11.5122 20.7894 8.47152L16.1036 -10.6647Z" fill="#131313"/>
+</g>
+<defs>
+<clipPath id="clip0_39_6099">
+<rect width="37.3747" height="37.29" fill="white" transform="scale(1.01673)"/>
+</clipPath>
+</defs>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">Private Inference App</span>
+        <span class="text-sm leading-4.5 text-fg-3">Every model, in a chat or by API</span>
+      </span></a>
+      <a data-product role="link" aria-disabled="true" class="flex items-start gap-1.5 rounded-xl bg-bg px-1.5 py-2.5 light:ring-1 light:ring-line light:ring-inset cursor-default opacity-50"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="h-7.75 w-8" aria-hidden="true" focusable="false" width="32" height="31" viewBox="0 0 32 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.9561 29.3667C26.7602 27.1461 28.6908 24.1309 29.3258 20.6147C30.0177 16.7792 28.3678 13.0244 25.5618 10.3762C22.7467 7.71889 19.2231 6.17 15.3105 5.64881C19.5406 3.09791 24.3873 3.07222 28.1421 6.337C29.19 7.24908 29.9589 8.33367 30.5389 9.62013C31.5757 11.9178 32.1813 14.7384 31.9501 17.2857C31.5996 21.1395 29.7479 24.6447 26.885 27.225C25.9894 28.0655 25.0664 28.8088 23.9542 29.363L23.9561 29.3667Z" fill="currentColor"/>
+<path d="M17.875 9.5C20.1484 9.5 22 11.3516 22 13.625C22 15.8984 20.1484 17.75 17.875 17.75C17.0547 17.75 16.2812 17.5156 15.625 17.0938V19.25H13.375V21.5H10V18.6875L13.9141 14.7734C13.7969 14.4219 13.75 14.0234 13.75 13.625C13.75 11.3516 15.6016 9.5 17.875 9.5ZM16 13.625L17.875 15.5L19.75 13.625L17.875 11.75L16 13.625Z" fill="currentColor" fill-opacity="0.35"/>
+<path d="M25.3879 21.4552C24.573 23.8501 23.248 25.9679 21.5046 27.7021C19.9777 29.2216 18.1169 30.1612 16.0046 30.5466C11.9121 31.2954 7.93715 29.8731 4.8779 27.1112C2.2536 24.742 0.578081 21.5139 0 17.9958C0.456959 19.1061 0.904743 20.1412 1.6223 21.1322C4.38057 24.942 8.94099 26.9111 13.6335 26.4505C15.4962 26.267 17.2452 25.8816 18.9757 25.1916C21.2936 24.2868 23.3123 23.0775 25.3879 21.4552Z" fill="currentColor"/>
+<path d="M5.8862 19.9595C2.18831 17.1516 0.246694 12.6481 2.39018 8.22349C4.18866 4.50909 8.66833 1.60951 12.6158 0.524919C15.6328 -0.302746 18.782 -0.122899 21.7183 0.858922C20.1749 0.699261 18.8022 0.592821 17.2918 0.880944C14.2032 1.4682 11.3844 2.97488 9.27577 5.32024C5.88987 9.08236 4.42723 14.3144 5.80178 19.2346L5.8862 19.9595Z" fill="currentColor"/>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">Inference Money<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-selected text-accent-soft">New</span></span>
+        <span class="text-sm leading-4.5 text-fg-3">A private stablecoin on Aztec</span>
+      </span></a>
+      <a data-product href="https://alfredhandles.com" target="_blank" rel="noopener" class="flex items-start gap-1.5 rounded-xl bg-bg px-1.5 py-2.5 light:ring-1 light:ring-line light:ring-inset transition-colors hover:bg-surface-solid light:hover:bg-line"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="h-6 w-9.75 text-[#f6f2e6] light:text-fg" aria-hidden="true" focusable="false" width="39" height="24" viewBox="0 0 39 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.27927 10.9704L7.67349 5.84641C7.88385 5.39602 8.17892 4.92076 8.71796 4.8418C9.35924 4.74675 10.0122 4.83594 10.6681 4.94855C14.2836 5.57003 17.4944 7.17275 20.6482 9.12203C20.1019 9.59145 19.5832 9.95118 19.0457 10.3636L16.6909 12.1651L13.2186 14.812C14.0235 14.5049 14.637 14.1671 15.3338 13.7767L26.1655 7.70943C30.1374 5.48375 34.1984 3.38093 38.5354 1.9771C38.6538 1.93906 38.9021 1.99025 38.9576 2.07215C39.0132 2.15403 39.0175 2.35583 38.9532 2.48452C37.5494 5.32728 36.2348 8.16421 35.0515 11.1166C33.7032 14.4786 32.5535 17.8536 31.4594 21.2945C31.3747 21.5607 31.1993 21.7917 31.024 21.8852C30.7817 22.014 30.4617 21.9789 30.2294 21.8647L28.4079 20.9743C25.6456 19.5792 22.8043 18.6082 19.6037 18.0028L25.774 13.4842C24.4316 13.55 23.2294 13.8409 21.941 14.1305C19.9163 14.5839 18.0013 15.1921 16.0423 15.8985C12.0558 17.3374 8.26219 19.1185 4.56495 21.179L0 23.7527L5.27927 10.9704Z" fill="currentColor"/>
+<path d="M23.475 5.91803L22.3151 7.50612L22.2757 6.41084C22.2625 6.04379 22.1953 5.68698 22.1004 5.33018C21.8667 4.45132 20.3855 4.22465 19.3585 3.90586C20.2072 3.68066 21.0355 3.50079 21.8682 3.19371C23.4283 2.61902 24.1309 1.2956 25.0804 -0.00148455C25.1155 1.29268 24.7649 2.50349 25.8736 3.02847C26.5017 3.32532 27.1372 3.46716 27.8836 3.66019L25.8108 4.2846C25.0644 4.50981 24.3661 4.87831 23.8607 5.46617L23.475 5.91657V5.91803Z" fill="currentColor"/>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">Alfred<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-[#39c1ff]/8 text-[#39c1ff] light:bg-[#39c1ff]/15 light:text-[#0a5f86]">Open Beta</span></span>
+        <span class="text-sm leading-4.5 text-fg-3">Your private concierge</span>
+      </span></a>
+      <a data-product role="link" aria-disabled="true" class="flex items-start gap-1.5 rounded-xl bg-bg px-1.5 py-2.5 light:ring-1 light:ring-line light:ring-inset cursor-default opacity-50"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="h-7.5 w-8.5" aria-hidden="true" focusable="false" width="34" height="30" viewBox="0 0 34 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20.8102 24.9886C22.2113 23.1065 23.8555 21.7247 25.9282 20.8151C26.941 20.3708 28.0307 19.972 29.1502 19.965L33.6841 19.9335L33.6841 11.0443L29.152 11.0075C27.3381 10.9935 25.8145 9.94055 24.7091 8.55345C23.81 7.3028 23.1261 5.86323 23.1121 4.28198L23.0753 -0.00173227L13.9062 -0.00173307L13.9079 4.62482L14.0129 5.65858C14.1301 7.09639 14.4764 8.4625 15.1743 9.7149C16.1906 11.541 18.2057 12.9579 20.2784 12.9876L27.1562 13.0856C23.5616 14.0598 21.111 16.7903 20.8364 20.4408C20.7245 21.9346 20.8032 23.4266 20.8119 24.9886L20.8102 24.9886Z" fill="currentColor" fill-opacity="0.35"/>
+<path d="M10.6922 29.9932L19.7739 30.0002L19.7739 25.6202C19.7774 24.6792 19.571 23.7434 19.3488 22.8461C19.0287 21.5552 18.4743 20.4479 17.5717 19.4492C16.5712 18.3437 15.1211 17.5706 13.5836 17.5478L6.39974 17.4429C7.60142 16.9846 8.71564 16.6417 9.70567 15.8494C11.0805 14.7474 12.1038 13.2554 12.5533 11.5447C12.7055 10.9674 12.8944 10.3885 12.8927 9.80075L12.8787 5.17944C11.5878 7.00033 10.0205 8.27197 8.0737 9.15005C6.88776 9.6853 5.60212 10.0596 4.278 10.0666L0.00128262 10.0859L0.00478124 19.1133L4.79576 19.1536C5.87674 19.1623 6.87377 19.757 7.73961 20.2923L8.42878 20.9465C10.0625 22.4927 10.8689 25.1007 10.701 27.3397C10.6362 28.1968 10.6572 28.9541 10.6922 29.9967L10.6922 29.9932Z" fill="currentColor"/>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">Private x402<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-selected text-accent-soft">New</span></span>
+        <span class="text-sm leading-4.5 text-fg-3">Private payments for people and agents</span>
+      </span></a>
+      <a data-product role="link" aria-disabled="true" class="flex items-start gap-1.5 rounded-xl bg-bg px-1.5 py-2.5 light:ring-1 light:ring-line light:ring-inset cursor-default opacity-50"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="h-8 w-8.5" aria-hidden="true" focusable="false" width="34" height="32" viewBox="0 0 34 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.1626 0L17.2522 4.08763C17.2989 6.21609 19.0342 7.93055 21.1886 7.97666L25.326 8.06521L21.1886 8.15375C19.0342 8.19986 17.2989 9.91432 17.2522 12.0428L17.1626 16.1304L17.073 12.0428C17.0263 9.91432 15.291 8.19986 13.1366 8.15375L8.99922 8.06521L13.1366 7.97666C15.291 7.93055 17.0263 6.21609 17.073 4.08763L17.1626 0Z" fill="currentColor"/>
+<path d="M15.7235 31.5708L15.7191 19.1713C15.7191 18.3044 15.4087 17.5135 15.0689 16.7462C14.2444 14.8936 12.7346 13.5097 10.9201 12.6369C10.0444 12.2152 9.1789 11.915 8.20064 11.8095L8.19186 16.5177L5.63639 14.6198L3.08532 16.5294V11.5386L1.28844 11.5767L-0.000275636 11.6528V27.2243L2.59034 27.0164C3.87319 26.9139 5.14287 26.9344 6.42573 27.0193C9.22869 27.2038 11.5967 27.9873 13.8139 29.6861C14.4773 30.266 14.9913 30.8181 15.725 31.5708H15.7235Z" fill="currentColor" fill-opacity="0.35"/>
+<path d="M31.7156 11.5327C29.5629 11.379 27.4626 11.4738 25.3596 11.9791C22.8086 12.5912 20.599 13.9386 19.2868 16.2128C18.5986 17.4048 18.3771 18.5896 18.3815 19.9661L18.4078 31.5296L19.153 30.7766H19.155L19.8757 30.1105C20.9623 29.106 22.3228 28.5491 23.7081 28.0205C27.0806 26.9398 30.4327 26.9795 33.9971 27.3163L34 11.6968L31.7156 11.5327Z" fill="currentColor"/>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">zkAPI<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-selected text-accent-soft">New</span></span>
+        <span class="text-sm leading-4.5 text-fg-3">Pay per request with a ZK proof</span>
+      </span></a>
+      <a data-product href="https://ur.io" target="_blank" rel="noopener" class="pi-partner relative flex items-center gap-3 overflow-hidden rounded-xl border border-[#b3b4d6]/25 p-1.5">
+      <img src="/products/ur-logo.webp" alt="" width="50" height="50" loading="lazy" class="size-12.5 shrink-0">
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-white">URnetwork<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-[#fbd78e] text-[#1a1a1a]">Partner</span></span>
+        <span class="text-sm leading-4.5 text-white/60">Peer-to-peer privacy network</span>
+      </span>
+      <svg class="top-1.75 right-1.75 size-3.5 text-[#fbd78e]" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.2222 0C13.6597 0 14 0.340278 14 0.777778V13.2222C14 13.6597 13.6597 14 13.2222 14C12.7847 14 12.4444 13.6597 12.4444 13.2222V2.67361L1.83102 13.2384C1.53935 13.5787 1.05324 13.5787 0.761574 13.2384C0.421296 12.9468 0.421296 12.4606 0.761574 12.169L11.3264 1.55556H0.777778C0.340278 1.55556 0 1.21528 0 0.777778C0 0.340278 0.340278 0 0.777778 0H13.2222Z" fill="currentColor"/>
+</svg>
+    </a>
+    </div>
         <hr class="shrink-0 border-side-line">
         <a href="/rewards" class="pi-side-link flex h-7 shrink-0 items-center justify-between rounded-lg font-display text-lg leading-[1.1] text-fg transition-colors hover:text-fg-2">My Rewards<svg class="h-2.5 w-1.5 text-fg-3" aria-hidden="true" focusable="false" viewBox="0 0 6 10" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M5.30206 5.32338L0.753376 9.87207C0.582801 10.0426 0.298508 10.0426 0.127932 9.87207C-0.0426435 9.70149 -0.0426435 9.4172 0.127932 9.24662L4.33547 5.01066L0.127932 0.774698C-0.0426439 0.604122 -0.0426439 0.319829 0.127932 0.149254C0.298507 -0.0497512 0.5828 -0.0497513 0.753376 0.149254L5.30206 4.69794C5.50107 4.86851 5.50107 5.15281 5.30206 5.32338Z" fill="currentColor"/>
@@ -125,7 +189,7 @@ addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="SCRIPT"&&
 <path d="M18.1071 1.35714H18.0714C20.4643 4.82143 21.6071 8.75 21.1786 13.2857C21.1786 13.3214 21.1786 13.3214 21.1786 13.3214C21.1786 13.3214 21.1786 13.3214 21.1429 13.3571C19.5714 14.5357 17.7857 15.4286 15.8929 16C15.8929 16 15.8929 16 15.8571 16C15.8571 16 15.8571 15.9643 15.8214 15.9643C15.4286 15.4286 15.0714 14.8214 14.75 14.2143C14.75 14.1786 14.75 14.1786 14.75 14.1786C14.75 14.1429 14.75 14.1429 14.7857 14.1429C15.3571 13.9286 15.9286 13.6429 16.4286 13.3571C16.4286 13.3571 16.4643 13.3571 16.4643 13.3214C16.4643 13.3214 16.4643 13.3214 16.4643 13.2857C16.4643 13.2857 16.4643 13.2857 16.4643 13.25C16.4643 13.25 16.4643 13.25 16.4286 13.25C16.3214 13.1429 16.2143 13.0714 16.1071 13C16.1071 12.9643 16.1071 12.9643 16.0714 12.9643C16.0714 12.9643 16.0714 12.9643 16.0357 12.9643C12.6429 14.5357 8.92857 14.5357 5.5 12.9643H5.46429C5.46429 12.9643 5.42857 12.9643 5.42857 13C5.32143 13.0714 5.21429 13.1429 5.10714 13.25H5.07143C5.07143 13.2857 5.07143 13.2857 5.07143 13.2857C5.07143 13.3214 5.07143 13.3214 5.07143 13.3214C5.10714 13.3214 5.10714 13.3571 5.10714 13.3571C5.64286 13.6429 6.17857 13.9286 6.75 14.1429C6.75 14.1429 6.75 14.1429 6.78571 14.1429C6.78571 14.1429 6.78571 14.1429 6.78571 14.1786C6.78571 14.1786 6.78571 14.1786 6.78571 14.2143C6.46429 14.8214 6.10714 15.4286 5.71429 15.9643L5.67857 16H5.64286C3.75 15.4286 2 14.5357 0.392857 13.3571C0.392857 13.3214 0.392857 13.3214 0.392857 13.3214C0.357143 13.3214 0.357143 13.3214 0.357143 13.2857C0 9.39286 0.75 5.42857 3.46429 1.35714C3.5 1.32143 3.5 1.32143 3.5 1.32143C4.85714 0.714286 6.32143 0.25 7.78571 0H7.82143L7.85714 0.0357143C8.03571 0.392857 8.21429 0.75 8.39286 1.14286C9.96429 0.892857 11.6071 0.892857 13.1786 1.14286C13.3571 0.75 13.5357 0.392857 13.7143 0.0357143L13.75 0H13.7857C15.25 0.25 16.7143 0.714286 18.0714 1.32143C18.0714 1.32143 18.0714 1.35714 18.1071 1.35714ZM7.32143 10.9286C8.35714 10.9286 9.17857 9.96429 9.17857 8.78571C9.21429 7.64286 8.35714 6.67857 7.32143 6.67857C6.25 6.67857 5.42857 7.64286 5.42857 8.78571C5.42857 9.96429 6.28571 10.9286 7.32143 10.9286ZM14.2857 10.9286C15.3571 10.9286 16.1786 9.96429 16.1786 8.78571C16.1786 7.64286 15.3571 6.67857 14.2857 6.67857C13.25 6.67857 12.3929 7.64286 12.3929 8.78571C12.3929 9.96429 13.25 10.9286 14.2857 10.9286Z" fill="currentColor"/>
 </svg></a></div>
     </div>
-    <p class="text-xs leading-[1.3] text-fg-4">Private payments on Aztec, USDC on Base. Models from 0G, CheaperInference, OpenRouter and NEAR AI Cloud.</p>
+    <p class="text-xs leading-[1.3] text-fg-4 light:text-fg-3">Private payments on Aztec, USDC on Base. Models from 0G, CheaperInference, OpenRouter and NEAR AI Cloud.</p>
   </div>
 </aside>
 <div data-sidebar-close class="pi-backdrop fixed inset-0 z-30 bg-overlay" aria-hidden="true"></div>
@@ -162,12 +226,81 @@ addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="SCRIPT"&&
 </clipPath>
 </defs>
 </svg></a>
-    <button type="button" data-sidebar-fold aria-controls="sidebar" aria-label="Show menu" title="Show menu" class="pi-press hidden size-8 shrink-0 cursor-pointer place-items-center rounded-lg text-fg-4 transition-colors hover:text-fg-2 lg:grid"><svg class="h-4.75 w-5.5" aria-hidden="true" focusable="false" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <button type="button" data-sidebar-fold aria-controls="sidebar" aria-label="Show menu" title="Show menu" class="pi-press hidden size-8 shrink-0 cursor-pointer place-items-center rounded-lg text-fg-4 transition-colors hover:text-fg-2 light:text-fg-2 light:hover:text-fg lg:grid"><svg class="h-4.75 w-5.5" aria-hidden="true" focusable="false" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M5.1875 1.3125H2.625C1.88672 1.3125 1.3125 1.88672 1.3125 2.625V15.875C1.3125 16.6133 1.88672 17.1875 2.625 17.1875H5.1875V1.3125ZM19.375 0.25C20.8105 0.25 22 1.43945 22 2.875V16.125C22 17.5605 20.8105 18.75 19.375 18.75L2.625 18.5C1.18945 18.5 0 17.3105 0 15.875V2.625C0 1.18945 1.18945 0 2.625 0L19.375 0.25ZM6.5 1.3125V17.1875L19.375 17.4375C20.1133 17.4375 20.6875 16.8633 20.6875 16.125V2.875C20.6875 2.13672 20.1133 1.5625 19.375 1.5625L6.5 1.3125ZM2.28125 3.9375C2.28125 3.56836 2.56836 3.28125 2.9375 3.28125H3.5625C3.93164 3.28125 4.21875 3.56836 4.21875 3.9375C4.21875 4.30664 3.93164 4.59375 3.5625 4.59375H2.9375C2.56836 4.59375 2.28125 4.30664 2.28125 3.9375ZM2.28125 6.5625C2.28125 6.19336 2.56836 5.90625 2.9375 5.90625H3.5625C3.93164 5.90625 4.21875 6.19336 4.21875 6.5625C4.21875 6.93164 3.93164 7.21875 3.5625 7.21875H2.9375C2.56836 7.21875 2.28125 6.93164 2.28125 6.5625ZM2.28125 9.1875C2.28125 8.81836 2.56836 8.53125 2.9375 8.53125H3.5625C3.93164 8.53125 4.21875 8.81836 4.21875 9.1875C4.21875 9.55664 3.93164 9.84375 3.5625 9.84375H2.9375C2.56836 9.84375 2.28125 9.55664 2.28125 9.1875Z" fill="currentColor"/>
 </svg></button>
   </div>
   <div id="chat-bar" class="hidden min-w-0 items-center justify-between gap-3 px-8 lg:flex"></div>
   <div data-account-top class="pi-topbar-edge hidden min-w-0 items-center justify-end lg:flex lg:pr-5"></div>
+  <nav aria-label="products and pages" class="pi-topnav hidden items-center gap-0.5">
+    <button type="button" data-products-panel aria-controls="top-products" aria-expanded="false" class="flex h-9.5 items-center gap-2 rounded-lg px-4 font-display text-lg leading-[1.1] text-fg transition-colors hover:text-fg-2 aria-[current=page]:text-accent-soft aria-expanded:text-accent-soft cursor-pointer">Products<svg class="h-1.5 w-2.5 rotate-180" aria-hidden="true" focusable="false" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.32338 0.149254L9.87207 4.69794C10.0426 4.86851 10.0426 5.15281 9.87207 5.32338C9.70149 5.49396 9.4172 5.49396 9.24662 5.32338L5.01066 1.11585L0.774698 5.32338C0.604122 5.49396 0.319829 5.49396 0.149254 5.32338C-0.0497512 5.15281 -0.0497513 4.86851 0.149254 4.69794L4.69794 0.149254C4.86851 -0.0497512 5.15281 -0.0497512 5.32338 0.149254Z" fill="currentColor"/>
+</svg></button><a href="/changelog" class="flex h-9.5 items-center gap-2 rounded-lg px-4 font-display text-lg leading-[1.1] text-fg transition-colors hover:text-fg-2 aria-[current=page]:text-accent-soft aria-expanded:text-accent-soft">Changelog</a><a href="/how-it-works" class="flex h-9.5 items-center gap-2 rounded-lg px-4 font-display text-lg leading-[1.1] text-fg transition-colors hover:text-fg-2 aria-[current=page]:text-accent-soft aria-expanded:text-accent-soft">How it works</a>
+    <div id="top-products" hidden class="absolute top-[calc(100%-0.3125rem)] left-1/2 z-30 w-192.5 max-w-[calc(100vw-2rem)] -translate-x-1/2 rounded-2xl border border-line bg-bar p-3 shadow-[0_24px_64px_rgb(0_0_0/0.35)]">
+    <div class="grid grid-flow-col grid-cols-2 grid-rows-[auto_auto_auto] gap-x-3 gap-y-2">
+      <a data-product href="/chat" class="flex items-start gap-1.5 rounded-xl min-h-18 px-4 py-3 transition-colors hover:bg-surface-solid light:hover:bg-line"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="size-6.5" aria-hidden="true" focusable="false" width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_39_6099)">
+<rect x="0.000248225" width="38.0003" height="37.9133" rx="18.6447" fill="#FBD78E"/>
+<path d="M16.1036 -10.6647L21.6137 8.25066C22.4892 11.2563 25.5769 13.0389 28.6176 12.2943L47.7538 7.60853L28.8384 13.1186C25.8328 13.9942 24.0502 17.0818 24.7947 20.1225L29.4806 39.2588L23.9705 20.3434C23.0949 17.3377 20.0073 15.5551 16.9666 16.2997L-2.16967 20.9855L16.7457 15.4754C19.7513 14.5999 21.534 11.5122 20.7894 8.47152L16.1036 -10.6647Z" fill="#131313"/>
+</g>
+<defs>
+<clipPath id="clip0_39_6099">
+<rect width="37.3747" height="37.29" fill="white" transform="scale(1.01673)"/>
+</clipPath>
+</defs>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">Private Inference App</span>
+        <span class="text-sm leading-4.5 text-fg-3">Every model, in a chat or by API</span>
+      </span></a>
+      <a data-product role="link" aria-disabled="true" class="flex items-start gap-1.5 rounded-xl min-h-18 px-4 py-3 cursor-default opacity-50"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="h-7.75 w-8" aria-hidden="true" focusable="false" width="32" height="31" viewBox="0 0 32 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M23.9561 29.3667C26.7602 27.1461 28.6908 24.1309 29.3258 20.6147C30.0177 16.7792 28.3678 13.0244 25.5618 10.3762C22.7467 7.71889 19.2231 6.17 15.3105 5.64881C19.5406 3.09791 24.3873 3.07222 28.1421 6.337C29.19 7.24908 29.9589 8.33367 30.5389 9.62013C31.5757 11.9178 32.1813 14.7384 31.9501 17.2857C31.5996 21.1395 29.7479 24.6447 26.885 27.225C25.9894 28.0655 25.0664 28.8088 23.9542 29.363L23.9561 29.3667Z" fill="currentColor"/>
+<path d="M17.875 9.5C20.1484 9.5 22 11.3516 22 13.625C22 15.8984 20.1484 17.75 17.875 17.75C17.0547 17.75 16.2812 17.5156 15.625 17.0938V19.25H13.375V21.5H10V18.6875L13.9141 14.7734C13.7969 14.4219 13.75 14.0234 13.75 13.625C13.75 11.3516 15.6016 9.5 17.875 9.5ZM16 13.625L17.875 15.5L19.75 13.625L17.875 11.75L16 13.625Z" fill="currentColor" fill-opacity="0.35"/>
+<path d="M25.3879 21.4552C24.573 23.8501 23.248 25.9679 21.5046 27.7021C19.9777 29.2216 18.1169 30.1612 16.0046 30.5466C11.9121 31.2954 7.93715 29.8731 4.8779 27.1112C2.2536 24.742 0.578081 21.5139 0 17.9958C0.456959 19.1061 0.904743 20.1412 1.6223 21.1322C4.38057 24.942 8.94099 26.9111 13.6335 26.4505C15.4962 26.267 17.2452 25.8816 18.9757 25.1916C21.2936 24.2868 23.3123 23.0775 25.3879 21.4552Z" fill="currentColor"/>
+<path d="M5.8862 19.9595C2.18831 17.1516 0.246694 12.6481 2.39018 8.22349C4.18866 4.50909 8.66833 1.60951 12.6158 0.524919C15.6328 -0.302746 18.782 -0.122899 21.7183 0.858922C20.1749 0.699261 18.8022 0.592821 17.2918 0.880944C14.2032 1.4682 11.3844 2.97488 9.27577 5.32024C5.88987 9.08236 4.42723 14.3144 5.80178 19.2346L5.8862 19.9595Z" fill="currentColor"/>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">Inference Money<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-selected text-accent-soft">New</span></span>
+        <span class="text-sm leading-4.5 text-fg-3">A private stablecoin on Aztec</span>
+      </span></a>
+      <a data-product href="https://alfredhandles.com" target="_blank" rel="noopener" class="flex items-start gap-1.5 rounded-xl min-h-18 px-4 py-3 transition-colors hover:bg-surface-solid light:hover:bg-line"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="h-6 w-9.75 text-[#f6f2e6] light:text-fg" aria-hidden="true" focusable="false" width="39" height="24" viewBox="0 0 39 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5.27927 10.9704L7.67349 5.84641C7.88385 5.39602 8.17892 4.92076 8.71796 4.8418C9.35924 4.74675 10.0122 4.83594 10.6681 4.94855C14.2836 5.57003 17.4944 7.17275 20.6482 9.12203C20.1019 9.59145 19.5832 9.95118 19.0457 10.3636L16.6909 12.1651L13.2186 14.812C14.0235 14.5049 14.637 14.1671 15.3338 13.7767L26.1655 7.70943C30.1374 5.48375 34.1984 3.38093 38.5354 1.9771C38.6538 1.93906 38.9021 1.99025 38.9576 2.07215C39.0132 2.15403 39.0175 2.35583 38.9532 2.48452C37.5494 5.32728 36.2348 8.16421 35.0515 11.1166C33.7032 14.4786 32.5535 17.8536 31.4594 21.2945C31.3747 21.5607 31.1993 21.7917 31.024 21.8852C30.7817 22.014 30.4617 21.9789 30.2294 21.8647L28.4079 20.9743C25.6456 19.5792 22.8043 18.6082 19.6037 18.0028L25.774 13.4842C24.4316 13.55 23.2294 13.8409 21.941 14.1305C19.9163 14.5839 18.0013 15.1921 16.0423 15.8985C12.0558 17.3374 8.26219 19.1185 4.56495 21.179L0 23.7527L5.27927 10.9704Z" fill="currentColor"/>
+<path d="M23.475 5.91803L22.3151 7.50612L22.2757 6.41084C22.2625 6.04379 22.1953 5.68698 22.1004 5.33018C21.8667 4.45132 20.3855 4.22465 19.3585 3.90586C20.2072 3.68066 21.0355 3.50079 21.8682 3.19371C23.4283 2.61902 24.1309 1.2956 25.0804 -0.00148455C25.1155 1.29268 24.7649 2.50349 25.8736 3.02847C26.5017 3.32532 27.1372 3.46716 27.8836 3.66019L25.8108 4.2846C25.0644 4.50981 24.3661 4.87831 23.8607 5.46617L23.475 5.91657V5.91803Z" fill="currentColor"/>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">Alfred<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-[#39c1ff]/8 text-[#39c1ff] light:bg-[#39c1ff]/15 light:text-[#0a5f86]">Open Beta</span></span>
+        <span class="text-sm leading-4.5 text-fg-3">Your private concierge</span>
+      </span></a>
+      <a data-product role="link" aria-disabled="true" class="flex items-start gap-1.5 rounded-xl min-h-18 px-4 py-3 cursor-default opacity-50"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="h-7.5 w-8.5" aria-hidden="true" focusable="false" width="34" height="30" viewBox="0 0 34 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20.8102 24.9886C22.2113 23.1065 23.8555 21.7247 25.9282 20.8151C26.941 20.3708 28.0307 19.972 29.1502 19.965L33.6841 19.9335L33.6841 11.0443L29.152 11.0075C27.3381 10.9935 25.8145 9.94055 24.7091 8.55345C23.81 7.3028 23.1261 5.86323 23.1121 4.28198L23.0753 -0.00173227L13.9062 -0.00173307L13.9079 4.62482L14.0129 5.65858C14.1301 7.09639 14.4764 8.4625 15.1743 9.7149C16.1906 11.541 18.2057 12.9579 20.2784 12.9876L27.1562 13.0856C23.5616 14.0598 21.111 16.7903 20.8364 20.4408C20.7245 21.9346 20.8032 23.4266 20.8119 24.9886L20.8102 24.9886Z" fill="currentColor" fill-opacity="0.35"/>
+<path d="M10.6922 29.9932L19.7739 30.0002L19.7739 25.6202C19.7774 24.6792 19.571 23.7434 19.3488 22.8461C19.0287 21.5552 18.4743 20.4479 17.5717 19.4492C16.5712 18.3437 15.1211 17.5706 13.5836 17.5478L6.39974 17.4429C7.60142 16.9846 8.71564 16.6417 9.70567 15.8494C11.0805 14.7474 12.1038 13.2554 12.5533 11.5447C12.7055 10.9674 12.8944 10.3885 12.8927 9.80075L12.8787 5.17944C11.5878 7.00033 10.0205 8.27197 8.0737 9.15005C6.88776 9.6853 5.60212 10.0596 4.278 10.0666L0.00128262 10.0859L0.00478124 19.1133L4.79576 19.1536C5.87674 19.1623 6.87377 19.757 7.73961 20.2923L8.42878 20.9465C10.0625 22.4927 10.8689 25.1007 10.701 27.3397C10.6362 28.1968 10.6572 28.9541 10.6922 29.9967L10.6922 29.9932Z" fill="currentColor"/>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">Private x402<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-selected text-accent-soft">New</span></span>
+        <span class="text-sm leading-4.5 text-fg-3">Private payments for people and agents</span>
+      </span></a>
+      <a data-product role="link" aria-disabled="true" class="flex items-start gap-1.5 rounded-xl min-h-18 px-4 py-3 cursor-default opacity-50"><span class="grid h-7.5 w-12.5 shrink-0 place-items-center text-accent-icon" aria-hidden="true"><svg class="h-8 w-8.5" aria-hidden="true" focusable="false" width="34" height="32" viewBox="0 0 34 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.1626 0L17.2522 4.08763C17.2989 6.21609 19.0342 7.93055 21.1886 7.97666L25.326 8.06521L21.1886 8.15375C19.0342 8.19986 17.2989 9.91432 17.2522 12.0428L17.1626 16.1304L17.073 12.0428C17.0263 9.91432 15.291 8.19986 13.1366 8.15375L8.99922 8.06521L13.1366 7.97666C15.291 7.93055 17.0263 6.21609 17.073 4.08763L17.1626 0Z" fill="currentColor"/>
+<path d="M15.7235 31.5708L15.7191 19.1713C15.7191 18.3044 15.4087 17.5135 15.0689 16.7462C14.2444 14.8936 12.7346 13.5097 10.9201 12.6369C10.0444 12.2152 9.1789 11.915 8.20064 11.8095L8.19186 16.5177L5.63639 14.6198L3.08532 16.5294V11.5386L1.28844 11.5767L-0.000275636 11.6528V27.2243L2.59034 27.0164C3.87319 26.9139 5.14287 26.9344 6.42573 27.0193C9.22869 27.2038 11.5967 27.9873 13.8139 29.6861C14.4773 30.266 14.9913 30.8181 15.725 31.5708H15.7235Z" fill="currentColor" fill-opacity="0.35"/>
+<path d="M31.7156 11.5327C29.5629 11.379 27.4626 11.4738 25.3596 11.9791C22.8086 12.5912 20.599 13.9386 19.2868 16.2128C18.5986 17.4048 18.3771 18.5896 18.3815 19.9661L18.4078 31.5296L19.153 30.7766H19.155L19.8757 30.1105C20.9623 29.106 22.3228 28.5491 23.7081 28.0205C27.0806 26.9398 30.4327 26.9795 33.9971 27.3163L34 11.6968L31.7156 11.5327Z" fill="currentColor"/>
+</svg></span>
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-fg">zkAPI<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-selected text-accent-soft">New</span></span>
+        <span class="text-sm leading-4.5 text-fg-3">Pay per request with a ZK proof</span>
+      </span></a>
+      <a data-product href="https://ur.io" target="_blank" rel="noopener" class="pi-partner relative flex items-center gap-3 overflow-hidden rounded-xl border border-[#b3b4d6]/25 min-h-18 px-4 py-3">
+      <img src="/products/ur-logo.webp" alt="" width="50" height="50" loading="lazy" class="size-12.5 shrink-0">
+      <span class="flex min-w-0 flex-1 flex-col gap-0.5">
+        <span class="flex items-center gap-2 text-base leading-7 font-medium text-white">URnetwork<span class="shrink-0 rounded-full px-2 text-xs leading-6 font-medium whitespace-nowrap bg-[#fbd78e] text-[#1a1a1a]">Partner</span></span>
+        <span class="text-sm leading-4.5 text-white/60">Peer-to-peer privacy network</span>
+      </span>
+      <svg class="top-1.75 right-1.75 size-3.5 text-[#fbd78e]" aria-hidden="true" focusable="false" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.2222 0C13.6597 0 14 0.340278 14 0.777778V13.2222C14 13.6597 13.6597 14 13.2222 14C12.7847 14 12.4444 13.6597 12.4444 13.2222V2.67361L1.83102 13.2384C1.53935 13.5787 1.05324 13.5787 0.761574 13.2384C0.421296 12.9468 0.421296 12.4606 0.761574 12.169L11.3264 1.55556H0.777778C0.340278 1.55556 0 1.21528 0 0.777778C0 0.340278 0.340278 0 0.777778 0H13.2222Z" fill="currentColor"/>
+</svg>
+    </a>
+    </div>
+  </div>
+  </nav>
   <button type="button" data-sidebar-menu aria-controls="sidebar" aria-expanded="false" aria-label="Menu" class="pi-press relative z-50 grid size-11 shrink-0 cursor-pointer place-items-center rounded-lg bg-bg text-fg lg:hidden"><svg class="pi-menu-open h-4.25 w-5" aria-hidden="true" focusable="false" width="20" height="17" viewBox="0 0 20 17" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M0 0.708333C0 0.309896 0.309896 0 0.708333 0H19.125C19.5234 0 19.8333 0.309896 19.8333 0.708333C19.8333 1.10677 19.5234 1.41667 19.125 1.41667H0.708333C0.309896 1.41667 0 1.10677 0 0.708333ZM0 8.5C0 8.10156 0.309896 7.79167 0.708333 7.79167H19.125C19.5234 7.79167 19.8333 8.10156 19.8333 8.5C19.8333 8.89844 19.5234 9.20833 19.125 9.20833H0.708333C0.309896 9.20833 0 8.89844 0 8.5ZM19.8333 16.2917C19.8333 16.6901 19.5234 17 19.125 17H0.708333C0.309896 17 0 16.6901 0 16.2917C0 15.8932 0.309896 15.5833 0.708333 15.5833H19.125C19.5234 15.5833 19.8333 15.8932 19.8333 16.2917Z" fill="currentColor"/>
 </svg><svg class="pi-menu-close size-5.5" aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -177,9 +310,9 @@ addEventListener("error",function(e){var t=e.target;if(t&&t.tagName==="SCRIPT"&&
 </header>
 <div id="app" data-title="Private Inference" class="flex min-h-0 flex-1 flex-col">
 <main class="app-main flex min-h-0 flex-1 flex-col">
-<div class="pi-start-bg" aria-hidden="true" style="background-image:url(/start-bg.jpg?v=b5a037ee6af4);background-image:image-set(url(/start-bg.webp?v=fd00a15f1c88) type(&quot;image/webp&quot;),url(/start-bg.jpg?v=b5a037ee6af4) type(&quot;image/jpeg&quot;))"></div><div id="chat-root" data-config="{&#34;rails&#34;:{&#34;min_topup_usd&#34;:0.25,&#34;rails&#34;:[{&#34;network&#34;:&#34;aztec:mainnet&#34;,&#34;label&#34;:&#34;cUSDC on Aztec&#34;,&#34;pay_to&#34;:&#34;0x13472af301c760d69d72517466a0b9da8cde94084780d0d9c14dac81d4df07ea&#34;,&#34;asset&#34;:&#34;0x30112e52178143b74cf6037d047bbba924f4b0db8aab587a340aacfc6ecb4f38&#34;,&#34;faucet&#34;:&#34;&#34;,&#34;artifacts&#34;:{&#34;asset&#34;:&#34;/chat/aztec/artifacts/token&#34;,&#34;faucet&#34;:&#34;/chat/aztec/artifacts/dripper&#34;},&#34;unavailable&#34;:null,&#34;token&#34;:&#34;aip20&#34;},{&#34;network&#34;:&#34;aztec:mainnet&#34;,&#34;label&#34;:&#34;Inference Money USDC on Aztec&#34;,&#34;pay_to&#34;:&#34;0x13472af301c760d69d72517466a0b9da8cde94084780d0d9c14dac81d4df07ea&#34;,&#34;asset&#34;:&#34;0x1028cce2c0d549fb964df15109650cadc7fbe55e0f7c44dfa04a187c58205388&#34;,&#34;faucet&#34;:null,&#34;artifacts&#34;:null,&#34;unavailable&#34;:null,&#34;token&#34;:&#34;inference-money&#34;},{&#34;network&#34;:&#34;eip155:1&#34;,&#34;label&#34;:&#34;USDC from Ethereum&#34;,&#34;pay_to&#34;:&#34;0x13472af301c760d69d72517466a0b9da8cde94084780d0d9c14dac81d4df07ea&#34;,&#34;asset&#34;:&#34;0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48&#34;,&#34;faucet&#34;:null,&#34;artifacts&#34;:null,&#34;unavailable&#34;:null,&#34;token&#34;:&#34;split&#34;},{&#34;network&#34;:&#34;eip155:8453&#34;,&#34;label&#34;:&#34;USDC on Base&#34;,&#34;pay_to&#34;:&#34;0x265F718619135b21aBf1a9407512DC45E91FA533&#34;,&#34;asset&#34;:&#34;0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913&#34;,&#34;faucet&#34;:null,&#34;artifacts&#34;:null,&#34;unavailable&#34;:null}],&#34;deposits&#34;:[{&#34;code&#34;:&#34;zec&#34;,&#34;name&#34;:&#34;ZEC&#34;,&#34;chain&#34;:&#34;Zcash&#34;,&#34;decimals&#34;:8}],&#34;vault_sessions&#34;:&#34;preview&#34;,&#34;vault_page&#34;:&#34;https://pi-vault-v6.unfz.to&#34;},&#34;providers&#34;:[{&#34;name&#34;:&#34;0g&#34;,&#34;configured&#34;:true},{&#34;name&#34;:&#34;cheaperinference&#34;,&#34;configured&#34;:true},{&#34;name&#34;:&#34;openrouter&#34;,&#34;configured&#34;:true},{&#34;name&#34;:&#34;near&#34;,&#34;configured&#34;:true}],&#34;privy_app_id&#34;:&#34;cmu72d72101x10cl874lft0xb&#34;,&#34;aztec_signin&#34;:&#34;&#34;,&#34;view&#34;:&#34;chat&#34;,&#34;default_model&#34;:&#34;moonshotai/kimi-k2.7-code&#34;,&#34;invite_only&#34;:false,&#34;launch_at&#34;:null,&#34;landing&#34;:true,&#34;security_badge&#34;:false}"></div>
+<div class="pi-start-bg" aria-hidden="true" style="background-image:url(/start-bg.jpg?v=b5a037ee6af4);background-image:image-set(url(/start-bg.webp?v=fd00a15f1c88) type(&quot;image/webp&quot;),url(/start-bg.jpg?v=b5a037ee6af4) type(&quot;image/jpeg&quot;))"></div><div id="chat-root" data-config="{&#34;rails&#34;:{&#34;min_topup_usd&#34;:0.25,&#34;rails&#34;:[{&#34;network&#34;:&#34;aztec:mainnet&#34;,&#34;label&#34;:&#34;cUSDC on Aztec&#34;,&#34;pay_to&#34;:&#34;0x13472af301c760d69d72517466a0b9da8cde94084780d0d9c14dac81d4df07ea&#34;,&#34;asset&#34;:&#34;0x30112e52178143b74cf6037d047bbba924f4b0db8aab587a340aacfc6ecb4f38&#34;,&#34;faucet&#34;:&#34;&#34;,&#34;artifacts&#34;:{&#34;asset&#34;:&#34;/chat/aztec/artifacts/token&#34;,&#34;faucet&#34;:&#34;/chat/aztec/artifacts/dripper&#34;},&#34;unavailable&#34;:null,&#34;token&#34;:&#34;aip20&#34;},{&#34;network&#34;:&#34;aztec:mainnet&#34;,&#34;label&#34;:&#34;Inference Money USDC on Aztec&#34;,&#34;pay_to&#34;:&#34;0x13472af301c760d69d72517466a0b9da8cde94084780d0d9c14dac81d4df07ea&#34;,&#34;asset&#34;:&#34;0x1028cce2c0d549fb964df15109650cadc7fbe55e0f7c44dfa04a187c58205388&#34;,&#34;faucet&#34;:null,&#34;artifacts&#34;:null,&#34;unavailable&#34;:null,&#34;token&#34;:&#34;inference-money&#34;},{&#34;network&#34;:&#34;eip155:1&#34;,&#34;label&#34;:&#34;USDC from Ethereum&#34;,&#34;pay_to&#34;:&#34;0x13472af301c760d69d72517466a0b9da8cde94084780d0d9c14dac81d4df07ea&#34;,&#34;asset&#34;:&#34;0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48&#34;,&#34;faucet&#34;:null,&#34;artifacts&#34;:null,&#34;unavailable&#34;:null,&#34;token&#34;:&#34;split&#34;},{&#34;network&#34;:&#34;eip155:8453&#34;,&#34;label&#34;:&#34;USDC on Base&#34;,&#34;pay_to&#34;:&#34;0x265F718619135b21aBf1a9407512DC45E91FA533&#34;,&#34;asset&#34;:&#34;0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913&#34;,&#34;faucet&#34;:null,&#34;artifacts&#34;:null,&#34;unavailable&#34;:null}],&#34;deposits&#34;:[{&#34;code&#34;:&#34;zec&#34;,&#34;name&#34;:&#34;ZEC&#34;,&#34;chain&#34;:&#34;Zcash&#34;,&#34;decimals&#34;:8}],&#34;vault_sessions&#34;:&#34;preview&#34;,&#34;vault_page&#34;:&#34;https://pi-vault-v6.unfz.to&#34;},&#34;providers&#34;:[{&#34;name&#34;:&#34;0g&#34;,&#34;configured&#34;:true},{&#34;name&#34;:&#34;cheaperinference&#34;,&#34;configured&#34;:true},{&#34;name&#34;:&#34;openrouter&#34;,&#34;configured&#34;:true},{&#34;name&#34;:&#34;near&#34;,&#34;configured&#34;:true}],&#34;privy_app_id&#34;:&#34;cmu72d72101x10cl874lft0xb&#34;,&#34;aztec_signin&#34;:&#34;&#34;,&#34;view&#34;:&#34;chat&#34;,&#34;default_model&#34;:&#34;moonshotai/kimi-k2.7-code&#34;,&#34;invite_only&#34;:false,&#34;launch_at&#34;:null,&#34;landing&#34;:false,&#34;security_badge&#34;:false}"></div>
 </main>
-<script type="module" src="/chat/js/main-e05jj8sw.js"></script>
+<script type="module" src="/chat/js/main-hn54wj66.js"></script>
 <script>window.piMount&&window.piMount()</script>
 </div>
 </div>
@@ -224,19 +357,47 @@ document.addEventListener("click", function (e) {
     var t = document.querySelector("[data-chats-toggle]");
     if (t) t.setAttribute("aria-expanded", String(open));
   };
+  var products = function (open) {
+    root.classList.toggle("pi-products-open", open);
+    save("pi.products", open ? "open" : "closed");
+    var t = document.querySelector("[data-products-toggle]");
+    if (t) t.setAttribute("aria-expanded", String(open));
+  };
+  // The same products under the top bar, while the menu is folded away.
+  var panel = function (open) {
+    var p = document.getElementById("top-products");
+    var b = document.querySelector("[data-products-panel]");
+    if (!p || !b) return;
+    p.hidden = !open;
+    b.setAttribute("aria-expanded", String(open));
+  };
   document.addEventListener("click", function (e) {
     var t = e.target;
     if (!t || !t.closest) return;
+    if (t.closest("a[aria-disabled=true]")) return;
+    if (t.closest("[data-products-panel]")) return panel(document.getElementById("top-products").hidden);
+    if (!t.closest("#top-products") || t.closest("#top-products a")) panel(false);
+    if (t.closest("[data-products-toggle]")) return products(!root.classList.contains("pi-products-open"));
     if (t.closest("[data-sidebar-fold]")) return fold(!root.classList.contains("pi-side-closed"));
     if (t.closest("[data-sidebar-menu]")) return drawer(!root.classList.contains("pi-side-open"));
     if (t.closest("[data-chats-toggle]")) return chats(root.classList.contains("pi-chats-closed"));
     if (t.closest("[data-sidebar-close]") || t.closest("#sidebar a") || t.closest("#sidebar [data-account-home] button:not([aria-haspopup])"))
       drawer(false);
   });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && root.classList.contains("pi-side-open")) drawer(false); });
-  if (wide.addEventListener) wide.addEventListener("change", function () { drawer(false); place(); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (root.classList.contains("pi-side-open")) drawer(false);
+    var p = document.getElementById("top-products");
+    if (!p || p.hidden) return;
+    panel(false);
+    document.querySelector("[data-products-panel]").focus();
+  });
+  document.addEventListener("focusin", function (e) {
+    if (e.target.closest && !e.target.closest("#top-products, [data-products-panel]")) panel(false);
+  });
+  if (wide.addEventListener) wide.addEventListener("change", function () { drawer(false); panel(false); place(); });
   window.piSidebarMark = function () {
-    document.querySelectorAll("#sidebar nav[aria-label=main] a").forEach(function (a) {
+    document.querySelectorAll("#sidebar a.pi-side-link, .pi-topnav > a").forEach(function (a) {
       if (a.getAttribute("href") === location.pathname) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
     });
@@ -244,6 +405,8 @@ document.addEventListener("click", function (e) {
   };
   var t = document.querySelector("[data-chats-toggle]");
   if (t) t.setAttribute("aria-expanded", String(!root.classList.contains("pi-chats-closed")));
+  var pt = document.querySelector("[data-products-toggle]");
+  if (pt) pt.setAttribute("aria-expanded", String(root.classList.contains("pi-products-open")));
   place();
 })();
 </script>
@@ -282,7 +445,6 @@ document.addEventListener("click", function (e) {
     var app = document.getElementById("app");
     app.replaceWith(next);
     if (window.piRefCode) window.piRefCode();
-    if (window.piSidebarMark) window.piSidebarMark();
     document.title = next.dataset.title || document.title;
     next.querySelectorAll("script").forEach(function (old) {
       var s = document.createElement("script");
@@ -291,6 +453,8 @@ document.addEventListener("click", function (e) {
       old.replaceWith(s);
     });
     if (push) history.pushState({ pi: url }, "", url + (hash || ""));
+    // After the address has changed: the mark is read from it.
+    if (window.piSidebarMark) window.piSidebarMark();
     shown = url;
     var part = push ? hash : location.hash;
     var target = part && document.getElementById(decodeURIComponent(part.slice(1)));
@@ -316,6 +480,8 @@ document.addEventListener("click", function (e) {
     if (url === shown) return;
     load(url, true).then(function (html) { swap(html, url, false); }).catch(function () { location.reload(); });
   });
+  // A page that turned into another in place (the landing into the chat) names the one now shown.
+  window.piShown = function (url) { shown = url; };
   history.replaceState({ pi: location.pathname }, "", location.href);
   // The menu's pages, fetched while the browser is idle, so the first click is instant too.
   var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 1500); };

@@ -1,0 +1,12 @@
+{
+  "model": "z-ai/glm-5.3-flash",
+  "observation_id": "20261208T025708.861381Z-5d3a4f8323c3/c6c0aa8db6389321c609e8e4",
+  "observer": "daily-probe",
+  "outcome": "not_checked",
+  "provider": "near-ai",
+  "reason": "pending",
+  "route_id": "near-ai/z-ai/glm-5.3-flash",
+  "run_id": "20261208T025708.861381Z-5d3a4f8323c3",
+  "schema_version": "1",
+  "started_at": "2026-12-08T02:57:08.861427Z"
+}
