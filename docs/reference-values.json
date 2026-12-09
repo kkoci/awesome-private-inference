@@ -83511,6 +83511,178 @@
         "removed": 1,
         "unit": "captured document lines, not deployed code LOC"
       }
+    },
+    {
+      "added": [
+        "e518dffa3f52e2b80ff76ed0971c9c00ab4b5023fc243431bc50f4d83ec6a62ec61cb6e40a267cdea3e6221ef230ef2a"
+      ],
+      "at": "2026-12-09T00:03:44.680189Z",
+      "code_delta": null,
+      "evidence": "data/snapshots/2026-12-09.json",
+      "id": "19adbc999a671eb71668",
+      "kind": "new set",
+      "lane": "tinfoil|tinfoil/router|measurement|reported workload",
+      "new": [
+        "e518dffa3f52e2b80ff76ed0971c9c00ab4b5023fc243431bc50f4d83ec6a62ec61cb6e40a267cdea3e6221ef230ef2a"
+      ],
+      "old": [
+        "bc87e90ff6f515a66f81d097f29f064029b6520137e42de9364aac8891550f6823325b9ce5c64ab7dc15498b2d407270"
+      ],
+      "previous_at": "2026-12-08T02:57:08.861427Z",
+      "previous_evidence": "data/snapshots/2026-12-08.json",
+      "provider": "tinfoil",
+      "removed": [
+        "bc87e90ff6f515a66f81d097f29f064029b6520137e42de9364aac8891550f6823325b9ce5c64ab7dc15498b2d407270"
+      ],
+      "reviews": [],
+      "scope": "historical adapter report; not independently verified",
+      "text_delta": null
+    },
+    {
+      "added": [
+        "9377e043a4710799853e2ed0384b971f0f1b7af51ae9d5939242cd956c4b0279"
+      ],
+      "at": "2026-12-09T00:03:44.680189Z",
+      "code_delta": null,
+      "evidence": "data/snapshots/2026-12-09.json",
+      "id": "95b101c71bbca90098d8",
+      "kind": "new set",
+      "lane": "tinfoil|tinfoil/router|bundle_digest|reported workload",
+      "new": [
+        "9377e043a4710799853e2ed0384b971f0f1b7af51ae9d5939242cd956c4b0279"
+      ],
+      "old": [
+        "a11b3a1db7d75282e9bd3fbde08163b82c3d3c92c1c325cbf1a710a0b4e9b943"
+      ],
+      "previous_at": "2026-12-08T02:57:08.861427Z",
+      "previous_evidence": "data/snapshots/2026-12-08.json",
+      "provider": "tinfoil",
+      "removed": [
+        "a11b3a1db7d75282e9bd3fbde08163b82c3d3c92c1c325cbf1a710a0b4e9b943"
+      ],
+      "reviews": [],
+      "scope": "historical adapter report; not independently verified",
+      "text_delta": null
+    },
+    {
+      "added": [
+        "daa4e57f0d193d7d6d18981266dc9c6b9c93169dda9a58c27627984c0082cd3c"
+      ],
+      "at": "2026-12-09T00:04:04.968915Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/confidential-ai-releases-daa4e57f0d193d7d6d18981266dc9c6b9c93169dda9a58c27627984c0082cd3c.bin",
+      "id": "99654555aea9517ddb0f",
+      "kind": "new set",
+      "lane": "confidential-ai|confidential-ai-releases|document SHA-256|published document",
+      "new": [
+        "daa4e57f0d193d7d6d18981266dc9c6b9c93169dda9a58c27627984c0082cd3c"
+      ],
+      "old": [
+        "5b3d8f50c9b9dcee55d259b54e3676793ea9096e9c768f4351c5c7c7d11d033f"
+      ],
+      "previous_at": "2026-12-08T02:57:26.102895Z",
+      "previous_evidence": "data/references/observations/raw/confidential-ai-releases-5b3d8f50c9b9dcee55d259b54e3676793ea9096e9c768f4351c5c7c7d11d033f.bin",
+      "provider": "confidential-ai",
+      "removed": [
+        "5b3d8f50c9b9dcee55d259b54e3676793ea9096e9c768f4351c5c7c7d11d033f"
+      ],
+      "reviews": [],
+      "scope": "publication bytes only; no signature or runtime verification",
+      "text_delta": {
+        "added": 1,
+        "removed": 1,
+        "unit": "captured document lines, not deployed code LOC"
+      }
+    },
+    {
+      "added": [
+        "bdb5692dc24cfd2fe0dd2ad7f8320b5c837808a83a27c0797d9e67501fa5fe35"
+      ],
+      "at": "2026-12-09T00:04:06.366490Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/private-inference-chat-html-bdb5692dc24cfd2fe0dd2ad7f8320b5c837808a83a27c0797d9e67501fa5fe35.bin",
+      "id": "2aaca61602b439460366",
+      "kind": "new set",
+      "lane": "private-inference|private-inference-chat-html|document SHA-256|published document",
+      "new": [
+        "bdb5692dc24cfd2fe0dd2ad7f8320b5c837808a83a27c0797d9e67501fa5fe35"
+      ],
+      "old": [
+        "d728d566b067e66bf00aa18101e801b01038ae5abdefd5acdb8257205c769a6b"
+      ],
+      "previous_at": "2026-12-08T02:57:27.276319Z",
+      "previous_evidence": "data/references/observations/raw/private-inference-chat-html-d728d566b067e66bf00aa18101e801b01038ae5abdefd5acdb8257205c769a6b.bin",
+      "provider": "private-inference",
+      "removed": [
+        "d728d566b067e66bf00aa18101e801b01038ae5abdefd5acdb8257205c769a6b"
+      ],
+      "reviews": [],
+      "scope": "publication bytes only; no signature or runtime verification",
+      "text_delta": {
+        "added": 7,
+        "removed": 4,
+        "unit": "captured document lines, not deployed code LOC"
+      }
+    },
+    {
+      "added": [
+        "4192263dfc90e11d9f5445a7d8075adedc30f0c08eaae487351d56c505e2adef"
+      ],
+      "at": "2026-12-09T00:04:06.651000Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/private-inference-chat-main-4192263dfc90e11d9f5445a7d8075adedc30f0c08eaae487351d56c505e2adef.bin",
+      "id": "46dcee680135aff16b3d",
+      "kind": "new set",
+      "lane": "private-inference|private-inference-chat-main|document SHA-256|published document",
+      "new": [
+        "4192263dfc90e11d9f5445a7d8075adedc30f0c08eaae487351d56c505e2adef"
+      ],
+      "old": [
+        "5a2bb35ce390a0c0fe3a555ed87c12cf5dc3f214a440b0a87d312be5c1eb70b3"
+      ],
+      "previous_at": "2026-12-08T02:57:27.638318Z",
+      "previous_evidence": "data/references/observations/raw/private-inference-chat-main-5a2bb35ce390a0c0fe3a555ed87c12cf5dc3f214a440b0a87d312be5c1eb70b3.bin",
+      "provider": "private-inference",
+      "removed": [
+        "5a2bb35ce390a0c0fe3a555ed87c12cf5dc3f214a440b0a87d312be5c1eb70b3"
+      ],
+      "reviews": [],
+      "scope": "publication bytes only; no signature or runtime verification",
+      "text_delta": {
+        "added": 138,
+        "removed": 138,
+        "unit": "captured document lines, not deployed code LOC"
+      }
+    },
+    {
+      "added": [
+        "f0c599707475e81221cc683a1171e59379ed4d2907cef15156fa881801090065"
+      ],
+      "at": "2026-12-09T00:04:07.742048Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/private-inference-browser-verifier-f0c599707475e81221cc683a1171e59379ed4d2907cef15156fa881801090065.bin",
+      "id": "334caf2ebed3665849fa",
+      "kind": "new set",
+      "lane": "private-inference|private-inference-browser-verifier|document SHA-256|published document",
+      "new": [
+        "f0c599707475e81221cc683a1171e59379ed4d2907cef15156fa881801090065"
+      ],
+      "old": [
+        "a604ff2c1eb65ed8bbb18370aacdec0df72117455c1dc661e2c0377810eb33d4"
+      ],
+      "previous_at": "2026-12-08T02:57:28.750226Z",
+      "previous_evidence": "data/references/observations/raw/private-inference-browser-verifier-a604ff2c1eb65ed8bbb18370aacdec0df72117455c1dc661e2c0377810eb33d4.bin",
+      "provider": "private-inference",
+      "removed": [
+        "a604ff2c1eb65ed8bbb18370aacdec0df72117455c1dc661e2c0377810eb33d4"
+      ],
+      "reviews": [],
+      "scope": "publication bytes only; no signature or runtime verification",
+      "text_delta": {
+        "added": 5,
+        "removed": 5,
+        "unit": "captured document lines, not deployed code LOC"
+      }
     }
   ],
   "evidence_base": "https://github.com/amiller/awesome-private-inference/blob/main/",
@@ -83527,7 +83699,7 @@
     "venice"
   ],
   "kind": "reference-observations",
-  "last_observed_at": "2026-12-08T02:57:28.750226Z",
+  "last_observed_at": "2026-12-09T00:04:07.742048Z",
   "limits": [
     "All extracted tracked values, not all provider values or models.",
     "First observed is not deployment time; absence is not retirement.",
@@ -85440,7 +85612,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:26.178325Z",
       "id": "confidential-ai|confidential-ai-allowlist|document SHA-256|published document",
-      "last": "2026-12-08T02:57:25.918349Z",
+      "last": "2026-12-09T00:04:04.780004Z",
       "latest": [
         "251eaf57d70dda5b2f6e292bf898cb339993a81a99381d195d45f580708da113"
       ],
@@ -85502,9 +85674,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 5
     },
@@ -85524,7 +85697,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:26.178325Z",
       "id": "confidential-ai|confidential-ai-allowlist|reference entries|published reference set",
-      "last": "2026-12-08T02:57:25.918349Z",
+      "last": "2026-12-09T00:04:04.780004Z",
       "latest": [
         "/workloads/armtls-mesh-7d136dc13d67-f02bdd3e/containers/*/digest=sha256:7d136dc13d675a17ba8f50c25eabdb3c16bad0180910e9be362b2960b777d17e",
         "/workloads/c8s-operator-38e2c52da58d-926442cd/containers/*/digest=sha256:38e2c52da58dc80e1e7591373b0881672c4412098394147bb44c0619b8552b75",
@@ -85603,9 +85776,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 81
     },
@@ -85624,7 +85798,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:25:42.248288Z",
       "id": "confidential-ai|confidential-ai-observed-release|document SHA-256|published document",
-      "last": "2026-12-08T02:57:26.464887Z",
+      "last": "2026-12-09T00:04:05.413829Z",
       "latest": [
         "12b8419030cb82f31adb6154bd893b95eaf57e467d19003cac2ad1d62e563f23"
       ],
@@ -85685,9 +85859,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 62,
+      "samples": 63,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 4
     },
@@ -85703,7 +85878,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:25:42.248288Z",
       "id": "confidential-ai|confidential-ai-observed-release|reference entries|published reference set",
-      "last": "2026-12-08T02:57:26.464887Z",
+      "last": "2026-12-09T00:04:05.413829Z",
       "latest": [
         "/assets/*/digest=sha256:4ea39bd42d892e974744f64cf65981f0258e70384de0e79b21db75d95d08dc25",
         "/assets/*/digest=sha256:82859291c495814e7fe6347d58d526bb5152cff88f520db1eba19cc6258a5586",
@@ -85767,14 +85942,15 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 62,
+      "samples": 63,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 4
     },
     {
-      "changes": 54,
+      "changes": 55,
       "client_acceptance": null,
       "component": "confidential-ai-releases",
       "events": [
@@ -85832,16 +86008,17 @@
         "9c1450e347eaec35883c",
         "ca4abaa64127247e5b8f",
         "0d5147ac97b27363c3f0",
-        "ead93fc6c716eeb5e37d"
+        "ead93fc6c716eeb5e37d",
+        "99654555aea9517ddb0f"
       ],
-      "evidence": "data/references/observations/raw/confidential-ai-releases-5b3d8f50c9b9dcee55d259b54e3676793ea9096e9c768f4351c5c7c7d11d033f.bin",
+      "evidence": "data/references/observations/raw/confidential-ai-releases-daa4e57f0d193d7d6d18981266dc9c6b9c93169dda9a58c27627984c0082cd3c.bin",
       "family": "published document",
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:26.453439Z",
       "id": "confidential-ai|confidential-ai-releases|document SHA-256|published document",
-      "last": "2026-12-08T02:57:26.102895Z",
+      "last": "2026-12-09T00:04:04.968915Z",
       "latest": [
-        "5b3d8f50c9b9dcee55d259b54e3676793ea9096e9c768f4351c5c7c7d11d033f"
+        "daa4e57f0d193d7d6d18981266dc9c6b9c93169dda9a58c27627984c0082cd3c"
       ],
       "provider": "confidential-ai",
       "provider_authorization": null,
@@ -85900,11 +86077,12 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 63,
+      "samples": 64,
       "scope": "publication bytes only; no signature or runtime verification",
-      "unique_values": 55
+      "unique_values": 56
     },
     {
       "changes": 21,
@@ -85934,12 +86112,12 @@
         "aa037960840e9357c8d1",
         "1836dfd3682a51047115"
       ],
-      "evidence": "data/references/observations/raw/confidential-ai-releases-5b3d8f50c9b9dcee55d259b54e3676793ea9096e9c768f4351c5c7c7d11d033f.bin",
+      "evidence": "data/references/observations/raw/confidential-ai-releases-daa4e57f0d193d7d6d18981266dc9c6b9c93169dda9a58c27627984c0082cd3c.bin",
       "family": "published reference set",
       "field": "reference entries",
       "first": "2026-10-14T01:24:26.453439Z",
       "id": "confidential-ai|confidential-ai-releases|reference entries|published reference set",
-      "last": "2026-12-08T02:57:26.102895Z",
+      "last": "2026-12-09T00:04:04.968915Z",
       "latest": [
         "/*/assets/*/digest=sha256:0986e6cb07e13c39475cb285bd8e53fc9fe1d08294a231906c22c3fa2ab10584",
         "/*/assets/*/digest=sha256:0e2b16ed45a89e9b022e08150521d3aecaab6466f9c0ff9b511051638c8f7154",
@@ -86064,9 +86242,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 63,
+      "samples": 64,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 527
     },
@@ -86105,7 +86284,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.524929Z",
       "id": "maple|maple-canonical-pcrDev.json|document SHA-256|published document",
-      "last": "2026-12-08T02:57:24.680857Z",
+      "last": "2026-12-09T00:04:03.350472Z",
       "latest": [
         "289d71e19c0cb61d6681c7bc79332971b77486db28ba719c70cad69f5127e3db"
       ],
@@ -86168,9 +86347,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 24
     },
@@ -86209,7 +86389,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.524929Z",
       "id": "maple|maple-canonical-pcrDev.json|reference entries|published reference set",
-      "last": "2026-12-08T02:57:24.680857Z",
+      "last": "2026-12-09T00:04:03.350472Z",
       "latest": [
         "/PCR0=e8adac091975361c720a567d636a2eaf4ad4923d58986b3b14ad4772110c3cb31335b699544fb11b3c4748eccfe1477d",
         "/PCR1=fd4f3c58b46537910b09bcc0a8de26f7032d166e9cd6d7ed443405981ec1d4216cbdbee32b5447fc2163622e8fa1734b",
@@ -86274,9 +86454,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 52
     },
@@ -86315,7 +86496,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.579166Z",
       "id": "maple|maple-canonical-pcrDevHistory.json|document SHA-256|published document",
-      "last": "2026-12-08T02:57:24.920793Z",
+      "last": "2026-12-09T00:04:03.584120Z",
       "latest": [
         "467090fc0e5ea218fa586321e4b07dffcb6a8421267120a2bdf11b74e4610666"
       ],
@@ -86378,9 +86559,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 24
     },
@@ -86419,7 +86601,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.579166Z",
       "id": "maple|maple-canonical-pcrDevHistory.json|reference entries|published reference set",
-      "last": "2026-12-08T02:57:24.920793Z",
+      "last": "2026-12-09T00:04:03.584120Z",
       "latest": [
         "/*/PCR0=01bc3b66d17e3c4683b9c0b7f7a62133cfb00676c539115b1cd78ce7da7cbad79ce241c359ccebe3c310150da69d4ace",
         "/*/PCR0=0212378a181f55e7c2a6d46abe3ed6f3311753b4cff71090722b5f759974a281cea7cb458124cf6b5ef9e9a3c371448a",
@@ -86867,9 +87049,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 386
     },
@@ -86903,7 +87086,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.250298Z",
       "id": "maple|maple-canonical-pcrProd.json|document SHA-256|published document",
-      "last": "2026-12-08T02:57:24.261191Z",
+      "last": "2026-12-09T00:04:02.831057Z",
       "latest": [
         "faddb469e26273514bd33e8ed52c242ab3d4bb0e836d1a87aec90b5c1769386f"
       ],
@@ -86966,9 +87149,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 19
     },
@@ -87002,7 +87186,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.250298Z",
       "id": "maple|maple-canonical-pcrProd.json|reference entries|published reference set",
-      "last": "2026-12-08T02:57:24.261191Z",
+      "last": "2026-12-09T00:04:02.831057Z",
       "latest": [
         "/PCR0=4587c0eb6968c6dddc8613e2d80bc737761fde2179f8086e773dc116b28e837d5ab3fa9469bb7f76bac48c058eb68625",
         "/PCR1=fd4f3c58b46537910b09bcc0a8de26f7032d166e9cd6d7ed443405981ec1d4216cbdbee32b5447fc2163622e8fa1734b",
@@ -87067,9 +87251,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 42
     },
@@ -87103,7 +87288,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.437053Z",
       "id": "maple|maple-canonical-pcrProdHistory.json|document SHA-256|published document",
-      "last": "2026-12-08T02:57:24.538196Z",
+      "last": "2026-12-09T00:04:03.083113Z",
       "latest": [
         "7159cf6dca5494b49155de99cbbd3c01c49ffbb4d417aab89e4a3721b6651984"
       ],
@@ -87166,9 +87351,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 19
     },
@@ -87202,7 +87388,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.437053Z",
       "id": "maple|maple-canonical-pcrProdHistory.json|reference entries|published reference set",
-      "last": "2026-12-08T02:57:24.538196Z",
+      "last": "2026-12-09T00:04:03.083113Z",
       "latest": [
         "/*/PCR0=01184a3d1334e46083545043ead8e6afadf8991252bd4e322bafa969d106184bf59d021a5b83a783565c024a5af3920e",
         "/*/PCR0=02a41da2df084fd1dee420d7717bef6dc0120f1d6a0b7fded3f4c7a539be4044b3061c71bc7156731db1fb66494097b0",
@@ -87634,9 +87820,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 370
     },
@@ -87669,7 +87856,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.552693Z",
       "id": "maple|maple-legacy-pcrDev.json|document SHA-256|published document",
-      "last": "2026-12-08T02:57:24.797201Z",
+      "last": "2026-12-09T00:04:03.475407Z",
       "latest": [
         "6a16d138d5f70f52f9e89ad4bbe6221bb4451f469b7c46b9de5b269ef66f4443"
       ],
@@ -87732,9 +87919,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 18
     },
@@ -87767,7 +87955,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.552693Z",
       "id": "maple|maple-legacy-pcrDev.json|reference entries|published reference set",
-      "last": "2026-12-08T02:57:24.797201Z",
+      "last": "2026-12-09T00:04:03.475407Z",
       "latest": [
         "/PCR0=6cfb8b4d03c028f3dfd140368b644ae6886a700314933add0db1b232c1cc375da741ac117b8009100bf3aa8c1115526e",
         "/PCR1=e83dc536d4cf82daf0e0821e7fdbddf25cd76090602cb67bef7c9d5ab2914417ee6a94bd0c9c1e7ed15a3c3c3bfcc0a3",
@@ -87832,9 +88020,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 39
     },
@@ -87867,7 +88056,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.612262Z",
       "id": "maple|maple-legacy-pcrDevHistory.json|document SHA-256|published document",
-      "last": "2026-12-08T02:57:25.023789Z",
+      "last": "2026-12-09T00:04:03.702774Z",
       "latest": [
         "3e0e9072dff8cb6d3fe7092ae84fb64c554f886c8ab4cb514ff463156ea8dd58"
       ],
@@ -87930,9 +88119,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 18
     },
@@ -87965,7 +88155,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.612262Z",
       "id": "maple|maple-legacy-pcrDevHistory.json|reference entries|published reference set",
-      "last": "2026-12-08T02:57:25.023789Z",
+      "last": "2026-12-09T00:04:03.702774Z",
       "latest": [
         "/*/PCR0=01bc3b66d17e3c4683b9c0b7f7a62133cfb00676c539115b1cd78ce7da7cbad79ce241c359ccebe3c310150da69d4ace",
         "/*/PCR0=0212378a181f55e7c2a6d46abe3ed6f3311753b4cff71090722b5f759974a281cea7cb458124cf6b5ef9e9a3c371448a",
@@ -88400,9 +88590,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 373
     },
@@ -88432,7 +88623,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.408990Z",
       "id": "maple|maple-legacy-pcrProd.json|document SHA-256|published document",
-      "last": "2026-12-08T02:57:24.412772Z",
+      "last": "2026-12-09T00:04:02.955736Z",
       "latest": [
         "987da06b13f76682df94b5b272e6f5d9253d696faaee5970d3b30597f1c5592f"
       ],
@@ -88495,9 +88686,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 15
     },
@@ -88527,7 +88719,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.408990Z",
       "id": "maple|maple-legacy-pcrProd.json|reference entries|published reference set",
-      "last": "2026-12-08T02:57:24.412772Z",
+      "last": "2026-12-09T00:04:02.955736Z",
       "latest": [
         "/PCR0=c0963d7af8aff8b65020ffddd8ed902a881838385073fb24d0d74b8b52eca7843a0288927a9eaa76e1193ac8cf767c95",
         "/PCR1=e83dc536d4cf82daf0e0821e7fdbddf25cd76090602cb67bef7c9d5ab2914417ee6a94bd0c9c1e7ed15a3c3c3bfcc0a3",
@@ -88592,9 +88784,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 33
     },
@@ -88624,7 +88817,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.486636Z",
       "id": "maple|maple-legacy-pcrProdHistory.json|document SHA-256|published document",
-      "last": "2026-12-08T02:57:24.572252Z",
+      "last": "2026-12-09T00:04:03.104458Z",
       "latest": [
         "a2c7a777bd8618ca723e7de57c6fac2ad2c6e3987e911d6481fa810abe9d36a9"
       ],
@@ -88687,9 +88880,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 15
     },
@@ -88719,7 +88913,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.486636Z",
       "id": "maple|maple-legacy-pcrProdHistory.json|reference entries|published reference set",
-      "last": "2026-12-08T02:57:24.572252Z",
+      "last": "2026-12-09T00:04:03.104458Z",
       "latest": [
         "/*/PCR0=01184a3d1334e46083545043ead8e6afadf8991252bd4e322bafa969d106184bf59d021a5b83a783565c024a5af3920e",
         "/*/PCR0=02a41da2df084fd1dee420d7717bef6dc0120f1d6a0b7fded3f4c7a539be4044b3061c71bc7156731db1fb66494097b0",
@@ -89140,9 +89334,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 359
     },
@@ -89159,7 +89354,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.696035Z",
       "id": "maple|maple-research-client-config|document SHA-256|published document",
-      "last": "2026-12-08T02:57:25.389795Z",
+      "last": "2026-12-09T00:04:04.108244Z",
       "latest": [
         "646fa8962420650e74df69efa9a5e4df480a56d9a4a23ab0fca5297b562d428f"
       ],
@@ -89222,9 +89417,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 2
     },
@@ -89243,7 +89439,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.674243Z",
       "id": "maple|maple-rust-pcr-policy|document SHA-256|published document",
-      "last": "2026-12-08T02:57:25.263405Z",
+      "last": "2026-12-09T00:04:03.980426Z",
       "latest": [
         "71039c13f83b6d8ec1fb8da2296be7cbe36b4eb0f89d97513c0fae0b024123d7"
       ],
@@ -89306,9 +89502,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 4
     },
@@ -89325,7 +89522,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.643317Z",
       "id": "maple|maple-typescript-pcr-policy|document SHA-256|published document",
-      "last": "2026-12-08T02:57:25.150999Z",
+      "last": "2026-12-09T00:04:03.854747Z",
       "latest": [
         "a284dc30df0611329c42d855d3322be5f3d5222bc3b5fce5bc98741ff45eeab4"
       ],
@@ -89388,9 +89585,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 2
     },
@@ -90098,7 +90296,7 @@
       "unique_values": 1
     },
     {
-      "changes": 8,
+      "changes": 9,
       "client_acceptance": null,
       "component": "private-inference-browser-verifier",
       "events": [
@@ -90110,16 +90308,17 @@
         "7c15b472bd3fb6397122",
         "cded0172745c75299439",
         "33f8247eea0db6d7ca68",
-        "cad879cb3003eb3c5d71"
+        "cad879cb3003eb3c5d71",
+        "334caf2ebed3665849fa"
       ],
-      "evidence": "data/references/observations/raw/private-inference-browser-verifier-a604ff2c1eb65ed8bbb18370aacdec0df72117455c1dc661e2c0377810eb33d4.bin",
+      "evidence": "data/references/observations/raw/private-inference-browser-verifier-f0c599707475e81221cc683a1171e59379ed4d2907cef15156fa881801090065.bin",
       "family": "published document",
       "field": "document SHA-256",
       "first": "2026-10-14T01:36:51.513651Z",
       "id": "private-inference|private-inference-browser-verifier|document SHA-256|published document",
-      "last": "2026-12-08T02:57:28.750226Z",
+      "last": "2026-12-09T00:04:07.742048Z",
       "latest": [
-        "a604ff2c1eb65ed8bbb18370aacdec0df72117455c1dc661e2c0377810eb33d4"
+        "f0c599707475e81221cc683a1171e59379ed4d2907cef15156fa881801090065"
       ],
       "provider": "private-inference",
       "provider_authorization": null,
@@ -90180,14 +90379,15 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 60,
+      "samples": 61,
       "scope": "publication bytes only; no signature or runtime verification",
-      "unique_values": 9
+      "unique_values": 10
     },
     {
-      "changes": 14,
+      "changes": 15,
       "client_acceptance": null,
       "component": "private-inference-chat-html",
       "events": [
@@ -90205,16 +90405,17 @@
         "7bbe7b09d734eaaa9597",
         "b304c1764e70c8e6c74a",
         "4c284e22710a11fb2b8b",
-        "0a36596eba63e7be5519"
+        "0a36596eba63e7be5519",
+        "2aaca61602b439460366"
       ],
-      "evidence": "data/references/observations/raw/private-inference-chat-html-d728d566b067e66bf00aa18101e801b01038ae5abdefd5acdb8257205c769a6b.bin",
+      "evidence": "data/references/observations/raw/private-inference-chat-html-bdb5692dc24cfd2fe0dd2ad7f8320b5c837808a83a27c0797d9e67501fa5fe35.bin",
       "family": "published document",
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:27.288380Z",
       "id": "private-inference|private-inference-chat-html|document SHA-256|published document",
-      "last": "2026-12-08T02:57:27.276319Z",
+      "last": "2026-12-09T00:04:06.366490Z",
       "latest": [
-        "d728d566b067e66bf00aa18101e801b01038ae5abdefd5acdb8257205c769a6b"
+        "bdb5692dc24cfd2fe0dd2ad7f8320b5c837808a83a27c0797d9e67501fa5fe35"
       ],
       "provider": "private-inference",
       "provider_authorization": null,
@@ -90275,14 +90476,15 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 63,
+      "samples": 64,
       "scope": "publication bytes only; no signature or runtime verification",
-      "unique_values": 15
+      "unique_values": 16
     },
     {
-      "changes": 11,
+      "changes": 12,
       "client_acceptance": null,
       "component": "private-inference-chat-main",
       "events": [
@@ -90297,16 +90499,17 @@
         "9494075420a13a5844ac",
         "14eba1ef6743f870a837",
         "826790fb32e361942ed8",
-        "b702e4789dc9778287dc"
+        "b702e4789dc9778287dc",
+        "46dcee680135aff16b3d"
       ],
-      "evidence": "data/references/observations/raw/private-inference-chat-main-5a2bb35ce390a0c0fe3a555ed87c12cf5dc3f214a440b0a87d312be5c1eb70b3.bin",
+      "evidence": "data/references/observations/raw/private-inference-chat-main-4192263dfc90e11d9f5445a7d8075adedc30f0c08eaae487351d56c505e2adef.bin",
       "family": "published document",
       "field": "document SHA-256",
       "first": "2026-10-14T01:36:51.358139Z",
       "id": "private-inference|private-inference-chat-main|document SHA-256|published document",
-      "last": "2026-12-08T02:57:27.638318Z",
+      "last": "2026-12-09T00:04:06.651000Z",
       "latest": [
-        "5a2bb35ce390a0c0fe3a555ed87c12cf5dc3f214a440b0a87d312be5c1eb70b3"
+        "4192263dfc90e11d9f5445a7d8075adedc30f0c08eaae487351d56c505e2adef"
       ],
       "provider": "private-inference",
       "provider_authorization": null,
@@ -90367,11 +90570,12 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 60,
+      "samples": 61,
       "scope": "publication bytes only; no signature or runtime verification",
-      "unique_values": 12
+      "unique_values": 13
     },
     {
       "changes": 7,
@@ -90392,7 +90596,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.730881Z",
       "id": "privatemode|privatemode-manifest|document SHA-256|published document",
-      "last": "2026-12-08T02:57:25.490551Z",
+      "last": "2026-12-09T00:04:04.234790Z",
       "latest": [
         "28bf838e62995e6296828ef78ae82c4f7aa25a189d177ded1c362d943a815c6c"
       ],
@@ -90456,9 +90660,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 8
     },
@@ -90481,7 +90686,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.730881Z",
       "id": "privatemode|privatemode-manifest|reference entries|published reference set",
-      "last": "2026-12-08T02:57:25.490551Z",
+      "last": "2026-12-09T00:04:04.234790Z",
       "latest": [
         "/Policies/policy-key=0b6baec2de1cca8949d2fd3a85bea59eed72cd7d959d813831be7f6be4f333e7",
         "/Policies/policy-key=4e6ad687c42f4a50f8d335562cc3e02fe6061c11e25dadd2e9c2efabf53ad10e",
@@ -90564,9 +90769,10 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 64,
+      "samples": 65,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 97
     },
@@ -91380,7 +91586,7 @@
       "unique_values": 3
     },
     {
-      "changes": 63,
+      "changes": 64,
       "client_acceptance": null,
       "component": "tinfoil/router",
       "events": [
@@ -91447,16 +91653,17 @@
         "de29c710870995b7737b",
         "e75907fd63aa0d734e12",
         "5801d1d73a210d486866",
-        "debcdb2306267d0ccdf9"
+        "debcdb2306267d0ccdf9",
+        "95b101c71bbca90098d8"
       ],
-      "evidence": "data/snapshots/2026-12-08.json",
+      "evidence": "data/snapshots/2026-12-09.json",
       "family": "reported workload",
       "field": "bundle_digest",
       "first": "2026-04-26T22:43:04Z",
       "id": "tinfoil|tinfoil/router|bundle_digest|reported workload",
-      "last": "2026-12-08T02:57:08.861427Z",
+      "last": "2026-12-09T00:03:44.680189Z",
       "latest": [
-        "a11b3a1db7d75282e9bd3fbde08163b82c3d3c92c1c325cbf1a710a0b4e9b943"
+        "9377e043a4710799853e2ed0384b971f0f1b7af51ae9d5939242cd956c4b0279"
       ],
       "provider": "tinfoil",
       "provider_authorization": null,
@@ -91682,14 +91889,15 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 226,
+      "samples": 227,
       "scope": "historical adapter report; not independently verified",
-      "unique_values": 64
+      "unique_values": 65
     },
     {
-      "changes": 63,
+      "changes": 64,
       "client_acceptance": null,
       "component": "tinfoil/router",
       "events": [
@@ -91756,16 +91964,17 @@
         "6a79e1e702723d1fe6c9",
         "34b159f3fb2491efc8b5",
         "14332cda12070d889683",
-        "cf64cea9bfb677e20e0d"
+        "cf64cea9bfb677e20e0d",
+        "19adbc999a671eb71668"
       ],
-      "evidence": "data/snapshots/2026-12-08.json",
+      "evidence": "data/snapshots/2026-12-09.json",
       "family": "reported workload",
       "field": "measurement",
       "first": "2026-04-26T22:43:04Z",
       "id": "tinfoil|tinfoil/router|measurement|reported workload",
-      "last": "2026-12-08T02:57:08.861427Z",
+      "last": "2026-12-09T00:03:44.680189Z",
       "latest": [
-        "bc87e90ff6f515a66f81d097f29f064029b6520137e42de9364aac8891550f6823325b9ce5c64ab7dc15498b2d407270"
+        "e518dffa3f52e2b80ff76ed0971c9c00ab4b5023fc243431bc50f4d83ec6a62ec61cb6e40a267cdea3e6221ef230ef2a"
       ],
       "provider": "tinfoil",
       "provider_authorization": null,
@@ -91991,11 +92200,12 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "samples": 226,
+      "samples": 227,
       "scope": "historical adapter report; not independently verified",
-      "unique_values": 64
+      "unique_values": 65
     }
   ]
 }
