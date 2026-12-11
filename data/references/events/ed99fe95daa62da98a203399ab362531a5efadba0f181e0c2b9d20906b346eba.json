@@ -1,0 +1,19 @@
+{
+  "affected_routes": [
+    "confidential-ai-api"
+  ],
+  "current_sha256": "affd7e628528bd155f9c0694398b8279c31123e4aee1e9c2dc15a5a8be83c6d6",
+  "current_status": "observed",
+  "event_id": "ed99fe95daa62da98a203399ab362531a5efadba0f181e0c2b9d20906b346eba",
+  "kind": "publication_changed",
+  "previous_sha256": "251eaf57d70dda5b2f6e292bf898cb339993a81a99381d195d45f580708da113",
+  "previous_status": "observed",
+  "priority": "medium",
+  "provider": "confidential-ai",
+  "route_id": "publication/confidential-ai-allowlist",
+  "source_id": "confidential-ai-allowlist",
+  "timestamp": "2026-12-11T06:34:16.753991Z",
+  "type": "publication_changed",
+  "url": "https://api.confidential.ai/allowlist",
+  "verification": "not_performed"
+}
