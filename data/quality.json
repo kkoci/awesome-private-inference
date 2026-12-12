@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-11T06:34:09.225640Z",
+  "generated_at": "2026-12-12T06:31:22.970460Z",
   "window": {
     "first": "2026-04-21",
-    "last": "2026-12-11",
-    "days": 227
+    "last": "2026-12-12",
+    "days": 228
   },
   "calibration": {
-    "observations": 4335,
-    "pass": 2523,
-    "transport": 966,
-    "no-error-invalid": 592,
-    "verification-failure": 254,
-    "explicit_error_bucket": 254,
+    "observations": 4351,
+    "pass": 2524,
+    "transport": 969,
+    "no-error-invalid": 593,
+    "verification-failure": 265,
+    "explicit_error_bucket": 265,
     "interpretation": "Historical adapter outcomes, not a security failure rate or independent trials",
     "no_error_invalid_by_provider": {
       "aci-gateway": 166,
       "chutes": 178,
       "near-ai": 37,
       "redpill": 123,
-      "venice": 88
+      "venice": 89
     },
-    "note": "592 of 4335 observations were invalid with no error attached: aci-gateway 166, chutes 178, near-ai 37, redpill 123, venice 88. Read these carefully. A row lands here when a required layer came back False without an exception, which is a genuine failure \u2014 but until 2026-08-18 it also caught a failed call to Phala's appraisal service, because the helper read an error body as `verified: false`. That is fixed (the call now raises, so it is recorded as transport), and counts from earlier snapshots mix the two. Error-string classes are not a calibrated detector. Retired providers stay in this history; removing an integration must not improve the registry's grade."
+    "note": "593 of 4351 observations were invalid with no error attached: aci-gateway 166, chutes 178, near-ai 37, redpill 123, venice 89. Read these carefully. A row lands here when a required layer came back False without an exception, which is a genuine failure \u2014 but until 2026-08-18 it also caught a failed call to Phala's appraisal service, because the helper read an error body as `verified: false`. That is fixed (the call now raises, so it is recorded as transport), and counts from earlier snapshots mix the two. Error-string classes are not a calibrated detector. Retired providers stay in this history; removing an integration must not improve the registry's grade."
   },
   "coverage": [
     {
@@ -347,7 +347,7 @@
     "builds_reviewed": 7,
     "backlog": 111,
     "last_audit": "2026-09-02",
-    "days_since_last_audit": 100,
+    "days_since_last_audit": 101,
     "by_provider": {
       "near-ai": {
         "builds_observed": 38,
@@ -627,8 +627,8 @@
     {
       "provider": "tinfoil",
       "model": "router",
-      "observations": 222,
-      "span_days": 229,
+      "observations": 223,
+      "span_days": 230,
       "distinct": 66,
       "novel": 65,
       "revisit": 0,
