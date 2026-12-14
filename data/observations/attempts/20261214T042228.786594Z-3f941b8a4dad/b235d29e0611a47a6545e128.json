@@ -1,0 +1,12 @@
+{
+  "model": "GLM-5.1-TEE",
+  "observation_id": "20261214T042228.786594Z-3f941b8a4dad/b235d29e0611a47a6545e128",
+  "observer": "daily-probe",
+  "outcome": "not_checked",
+  "provider": "chutes",
+  "reason": "pending",
+  "route_id": "chutes/GLM-5.1-TEE",
+  "run_id": "20261214T042228.786594Z-3f941b8a4dad",
+  "schema_version": "1",
+  "started_at": "2026-12-14T04:22:28.786642Z"
+}
