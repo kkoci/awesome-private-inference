@@ -1,0 +1,23 @@
+{
+  "affected_routes": [
+    "tinfoil/router"
+  ],
+  "component_id": "tinfoil/router",
+  "event_id": "chg-1c498cae64a847ddbb899bfbda98cdfa",
+  "field": "measurement",
+  "first_seen_at": "2026-12-15T10:46:39Z",
+  "kind": "untrusted_identity_reported",
+  "last_seen_at": "2026-12-15T10:46:39Z",
+  "new_observation_id": "20261215T104638.090923Z-5273d0645786/fbec6b27aeb17348d9938dcb",
+  "new_observation_path": "observations/records/20261215T104638.090923Z-5273d0645786/fbec6b27aeb17348d9938dcb.json",
+  "new_raw_evidence_ref": "observations/evidence/sha256/2c36018cdd7a81662801106e777329acba6dbfc696eeddc87514b53ccad55052.json",
+  "new_value": "0ba56fa52406b4d505ba3d161e217659b93f28b3b4378329e76cd993abd920b47cd5ba37a67ce201465f3c5bfa16e676",
+  "old_observation_id": "20261214T042228.786594Z-3f941b8a4dad/fbec6b27aeb17348d9938dcb",
+  "old_observation_path": "observations/records/20261214T042228.786594Z-3f941b8a4dad/fbec6b27aeb17348d9938dcb.json",
+  "old_raw_evidence_ref": "observations/evidence/sha256/faa8695f28bfb9f0b987413941b81addacc6c419c49e543813aae9379ce57ad7.json",
+  "old_value": "20311ea83553d4c04ad1c4e546da4134253c4b250eae002300e0c4d55a0702df90daa14e8735a46c91a6531a8806f4a8",
+  "priority": "high",
+  "route_id": "tinfoil/router",
+  "trust": "untrusted_report",
+  "uncertainty": null
+}

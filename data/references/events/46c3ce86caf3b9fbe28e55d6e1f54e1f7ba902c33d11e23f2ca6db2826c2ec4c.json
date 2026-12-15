@@ -1,0 +1,21 @@
+{
+  "affected_routes": [
+    "private-inference-standard",
+    "private-inference-zdr",
+    "private-inference-private"
+  ],
+  "current_sha256": "de7747537aa33a5a69786b7c5c1aa3c65442531a299708d4721133447345c834",
+  "current_status": "observed",
+  "event_id": "46c3ce86caf3b9fbe28e55d6e1f54e1f7ba902c33d11e23f2ca6db2826c2ec4c",
+  "kind": "publication_changed",
+  "previous_sha256": "4192263dfc90e11d9f5445a7d8075adedc30f0c08eaae487351d56c505e2adef",
+  "previous_status": "observed",
+  "priority": "medium",
+  "provider": "private-inference",
+  "route_id": "publication/private-inference-chat-main",
+  "source_id": "private-inference-chat-main",
+  "timestamp": "2026-12-15T10:46:47.790660Z",
+  "type": "publication_changed",
+  "url": "https://privateinference.gg/chat/js/main-t4v9jb18.js",
+  "verification": "not_performed"
+}
