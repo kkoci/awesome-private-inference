@@ -1,0 +1,12 @@
+{
+  "model": "e2ee-qwen3-6-35b-a3b-uncensored-p",
+  "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/66573e9817f2d95025f0dec4",
+  "observer": "daily-probe",
+  "outcome": "not_checked",
+  "provider": "venice",
+  "reason": "pending",
+  "route_id": "venice/e2ee-qwen3-6-35b-a3b-uncensored-p",
+  "run_id": "20261216T063144.561872Z-b2e8d1616e8a",
+  "schema_version": "1",
+  "started_at": "2026-12-16T06:31:44.561915Z"
+}
