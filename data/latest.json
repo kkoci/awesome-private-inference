@@ -7,7 +7,7 @@
         "error": "KeyError: 'tee_only_domains'",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:45Z",
+          "last_attempt_at": "2026-12-16T21:41:32Z",
           "last_capture_at": "2026-12-02T11:46:28Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
@@ -15,7 +15,7 @@
         },
         "latency_s": 0.0,
         "model": "api.redpill.ai",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/00d71b240a1e65dce0fd7c79",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/00d71b240a1e65dce0fd7c79",
         "outcome": "unavailable",
         "outcome_reason": "probe_exception",
         "outcome_reason_detail": null,
@@ -55,7 +55,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:45Z"
+        "verified_at": "2026-12-16T21:41:32Z"
       },
       {
         "attestation_type": "error",
@@ -63,7 +63,7 @@
         "error": "KeyError: 'tee_only_domains'",
         "freshness": {
           "last_adapter_verified_at": "2026-12-01T03:49:04Z",
-          "last_attempt_at": "2026-12-16T06:31:45Z",
+          "last_attempt_at": "2026-12-16T21:41:32Z",
           "last_capture_at": "2026-12-02T11:46:28Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
@@ -71,7 +71,7 @@
         },
         "latency_s": 0.0,
         "model": "inference.phala.com",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/4437789d9406a763a912f52a",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/4437789d9406a763a912f52a",
         "outcome": "unavailable",
         "outcome_reason": "probe_exception",
         "outcome_reason_detail": null,
@@ -111,7 +111,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:45Z"
+        "verified_at": "2026-12-16T21:41:32Z"
       },
       {
         "attestation_type": "error",
@@ -119,7 +119,7 @@
         "error": "KeyError: 'tee_only_domains'",
         "freshness": {
           "last_adapter_verified_at": "2026-12-01T03:49:04Z",
-          "last_attempt_at": "2026-12-16T06:31:45Z",
+          "last_attempt_at": "2026-12-16T21:41:32Z",
           "last_capture_at": "2026-12-02T11:46:29Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
@@ -127,7 +127,7 @@
         },
         "latency_s": 0.0,
         "model": "tee.redpill.ai",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/3ffbae04915bf04dfe8f6ba0",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/3ffbae04915bf04dfe8f6ba0",
         "outcome": "unavailable",
         "outcome_reason": "probe_exception",
         "outcome_reason_detail": null,
@@ -167,7 +167,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:45Z"
+        "verified_at": "2026-12-16T21:41:32Z"
       }
     ],
     "chutes": [
@@ -177,7 +177,7 @@
         "error": "CHUTES_API_KEY not set",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:50Z",
+          "last_attempt_at": "2026-12-16T21:41:37Z",
           "last_capture_at": "2026-11-15T19:22:14Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
@@ -185,7 +185,7 @@
         },
         "latency_s": 0.0,
         "model": "DeepSeek-V3.2-TEE",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/a0b09435b8e2f51056367ab9",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/a0b09435b8e2f51056367ab9",
         "outcome": "not_checked",
         "outcome_reason": "missing_credentials",
         "outcome_reason_detail": null,
@@ -225,7 +225,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:50Z"
+        "verified_at": "2026-12-16T21:41:37Z"
       },
       {
         "attestation_type": "skipped",
@@ -233,7 +233,7 @@
         "error": "CHUTES_API_KEY not set",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:50Z",
+          "last_attempt_at": "2026-12-16T21:41:37Z",
           "last_capture_at": "2026-11-15T19:22:17Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
@@ -241,7 +241,7 @@
         },
         "latency_s": 0.0,
         "model": "GLM-5.1-TEE",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/b235d29e0611a47a6545e128",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/b235d29e0611a47a6545e128",
         "outcome": "not_checked",
         "outcome_reason": "missing_credentials",
         "outcome_reason_detail": null,
@@ -281,7 +281,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:50Z"
+        "verified_at": "2026-12-16T21:41:37Z"
       },
       {
         "attestation_type": "skipped",
@@ -289,7 +289,7 @@
         "error": "CHUTES_API_KEY not set",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:50Z",
+          "last_attempt_at": "2026-12-16T21:41:37Z",
           "last_capture_at": "2026-11-15T19:22:15Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
@@ -297,7 +297,7 @@
         },
         "latency_s": 0.0,
         "model": "GLM-5.2-TEE",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/741aa5a30354216131743478",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/741aa5a30354216131743478",
         "outcome": "not_checked",
         "outcome_reason": "missing_credentials",
         "outcome_reason_detail": null,
@@ -337,7 +337,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:50Z"
+        "verified_at": "2026-12-16T21:41:37Z"
       },
       {
         "attestation_type": "skipped",
@@ -345,7 +345,7 @@
         "error": "CHUTES_API_KEY not set",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:50Z",
+          "last_attempt_at": "2026-12-16T21:41:37Z",
           "last_capture_at": "2026-11-15T19:22:18Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
@@ -353,7 +353,7 @@
         },
         "latency_s": 0.0,
         "model": "Kimi-K2.6-TEE",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/5c27791fdcd8f01aa06a6ee2",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/5c27791fdcd8f01aa06a6ee2",
         "outcome": "not_checked",
         "outcome_reason": "missing_credentials",
         "outcome_reason_detail": null,
@@ -393,7 +393,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:50Z"
+        "verified_at": "2026-12-16T21:41:37Z"
       },
       {
         "attestation_type": "retired",
@@ -429,7 +429,7 @@
         "error": "CHUTES_API_KEY not set",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:50Z",
+          "last_attempt_at": "2026-12-16T21:41:37Z",
           "last_capture_at": "2026-11-15T19:22:16Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
@@ -437,7 +437,7 @@
         },
         "latency_s": 0.0,
         "model": "gemma-4-31B-TEE",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/bec27c693c1b775b82d4b459",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/bec27c693c1b775b82d4b459",
         "outcome": "not_checked",
         "outcome_reason": "missing_credentials",
         "outcome_reason_detail": null,
@@ -477,7 +477,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:50Z"
+        "verified_at": "2026-12-16T21:41:37Z"
       }
     ],
     "near-ai": [
@@ -487,14 +487,14 @@
         "error": "NEAR_API_KEY not set",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:45Z",
+          "last_attempt_at": "2026-12-16T21:41:32Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
           "last_triage_at": null
         },
         "latency_s": 0.0,
         "model": "Qwen/Qwen3.8-27B",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/dfb43c43177f843aa81b4884",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/dfb43c43177f843aa81b4884",
         "outcome": "not_checked",
         "outcome_reason": "missing_credentials",
         "outcome_reason_detail": null,
@@ -534,7 +534,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:45Z"
+        "verified_at": "2026-12-16T21:41:32Z"
       },
       {
         "attestation_type": "retired",
@@ -570,14 +570,14 @@
         "error": "NEAR_API_KEY not set",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:45Z",
+          "last_attempt_at": "2026-12-16T21:41:32Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
           "last_triage_at": null
         },
         "latency_s": 0.0,
         "model": "z-ai/glm-5.3-flash",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/c6c0aa8db6389321c609e8e4",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/c6c0aa8db6389321c609e8e4",
         "outcome": "not_checked",
         "outcome_reason": "missing_credentials",
         "outcome_reason_detail": null,
@@ -617,7 +617,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:45Z"
+        "verified_at": "2026-12-16T21:41:32Z"
       },
       {
         "attestation_type": "retired",
@@ -655,7 +655,7 @@
           "build_reproduction": "not_checked",
           "digest": "153e5155df8a8c0718fa13ec653530f995c7813e1d6b6d10760cde36204649b8",
           "digest_audited": false,
-          "domain": "inference.tinfoil.sh",
+          "domain": "router-0.tinfoil.sh",
           "encrypted_request_binding": "not_checked",
           "freshness": "not_checked: no authenticated session freshness test",
           "hardware_signature_verification": {
@@ -670,7 +670,7 @@
               "VCEK bl/tee/snp/ucode SPL == report reported_tcb",
               "ECDSA P-384/SHA-384 report signature over bytes [0x0, 0x2a0)"
             ],
-            "hwid_hex": "f5ae5e21401c09392abba1422bac36f12fc115e78beb51f13693e9282e0c2847463f47b0f4996ac33608a9c0490dbea37579f4d55219bef5f624aeb9dc905b5c",
+            "hwid_hex": "cfdce31f5c40fc4e6eef803f6b5ed77e88b22603a91337bacab58446ab05fb8ef7bb5221611dced98dfa01d1eac114ca9a7952c262705977a36d81b0a53f856e",
             "product_name": "Genoa",
             "spl": {
               "bl": 10,
@@ -684,14 +684,14 @@
               "captured_utc": "2026-11-05T13:35:00Z",
               "cross_checked_against": "PyPI package tinfoil==0.15.0 (tinfoil/attestation/genoa_cert_chain.py)"
             },
-            "vcek_der_sha256": "c17df9b234be477d88c30144c560cfb07b67f2276ff3a3201900cc2cbcc800c8"
+            "vcek_der_sha256": "6e8d4887d626da68dfea00253d2ce25678b34dede45b7bdb4b5cc8fea94dc731"
           },
           "models_pinned": 23,
           "models_served": 22,
           "models_unpinned": [],
           "predicate": "https://tinfoil.sh/predicate/sev-snp-guest/v2",
-          "raw_evidence_ref": "observations/evidence/sha256/814a7587fbaeee685a75f3272707792461e5acfea39deb856a68c15476ded67a.json",
-          "raw_evidence_sha256": "814a7587fbaeee685a75f3272707792461e5acfea39deb856a68c15476ded67a",
+          "raw_evidence_ref": "observations/evidence/sha256/cfccfeeefd9a565a47682e4006b7703018decae6942e436c2067f2eb177abcb9.json",
+          "raw_evidence_sha256": "cfccfeeefd9a565a47682e4006b7703018decae6942e436c2067f2eb177abcb9",
           "repo": "tinfoilsh/confidential-model-router",
           "repos": [
             "tinfoilsh/confidential-doc-upload",
@@ -710,7 +710,7 @@
             "measurement": "baa27c58adc1ae38cb8c940e6a74637b9e261df70279df74a422f6505b4f36c1458ffacc4634cc28bb1ffa5738a45507",
             "policy_hex": "0x30000",
             "product_name": "Genoa",
-            "report_data": "b751f853bf949b1786b5511a505c748ee268ac522aefdceca4d6b5645d96501c56039450771ddad394de979d4e5925d7809a82c75905119aff0ad4e0e2499278",
+            "report_data": "4d795a26eca10632552cfbb442fcdca1045f1ab4dd07346559db0091df88dc972453ffd51f997160b656652414fd8801baec26402366878292dc05279d3a445a",
             "reported_tcb": "581b00000000000a",
             "reported_tcb_parts": {
               "bl": 10,
@@ -747,15 +747,15 @@
         "error": "TCB below AMD-published minimum: {'snp': '0x1b < 0x1d'}",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:45Z",
-          "last_capture_at": "2026-12-16T06:31:45Z",
+          "last_attempt_at": "2026-12-16T21:41:33Z",
+          "last_capture_at": "2026-12-16T21:41:33Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
           "last_triage_at": null
         },
-        "latency_s": 0.01,
+        "latency_s": 0.0,
         "model": "router",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/fbec6b27aeb17348d9938dcb",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/fbec6b27aeb17348d9938dcb",
         "outcome": "rejected",
         "outcome_reason": "unspecified",
         "outcome_reason_detail": "TCB below AMD-published minimum: {'snp': '0x1b < 0x1d'}",
@@ -795,7 +795,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:45Z"
+        "verified_at": "2026-12-16T21:41:33Z"
       }
     ],
     "venice": [
@@ -805,15 +805,15 @@
         "error": "no TEE attestation available for this model (404)",
         "freshness": {
           "last_adapter_verified_at": null,
-          "last_attempt_at": "2026-12-16T06:31:48Z",
+          "last_attempt_at": "2026-12-16T21:41:35Z",
           "last_capture_at": "2026-10-13T19:51:41Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
           "last_triage_at": null
         },
-        "latency_s": 0.15,
+        "latency_s": 0.12,
         "model": "e2ee-gemma-4-31b",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/016d51929979d7ad52446170",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/016d51929979d7ad52446170",
         "outcome": "unavailable",
         "outcome_reason": "evidence_missing",
         "outcome_reason_detail": null,
@@ -853,7 +853,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:48Z"
+        "verified_at": "2026-12-16T21:41:35Z"
       },
       {
         "attestation_type": "venice",
@@ -861,15 +861,15 @@
         "error": "no TEE attestation available for this model (404)",
         "freshness": {
           "last_adapter_verified_at": "2026-11-15T19:22:05Z",
-          "last_attempt_at": "2026-12-16T06:31:46Z",
+          "last_attempt_at": "2026-12-16T21:41:33Z",
           "last_capture_at": "2026-11-24T00:48:21Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
           "last_triage_at": null
         },
-        "latency_s": 0.28,
+        "latency_s": 0.31,
         "model": "e2ee-glm-5-1",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/3f403121a4cef3606894d7fe",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/3f403121a4cef3606894d7fe",
         "outcome": "unavailable",
         "outcome_reason": "evidence_missing",
         "outcome_reason_detail": null,
@@ -909,7 +909,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:46Z"
+        "verified_at": "2026-12-16T21:41:33Z"
       },
       {
         "attestation_type": "venice",
@@ -917,15 +917,15 @@
         "error": "no TEE attestation available for this model (404)",
         "freshness": {
           "last_adapter_verified_at": "2026-11-15T19:22:08Z",
-          "last_attempt_at": "2026-12-16T06:31:48Z",
+          "last_attempt_at": "2026-12-16T21:41:35Z",
           "last_capture_at": "2026-11-25T22:28:48Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
           "last_triage_at": null
         },
-        "latency_s": 0.11,
+        "latency_s": 0.12,
         "model": "e2ee-gpt-oss-120b-p",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/7f665a507cb4da42f39d662c",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/7f665a507cb4da42f39d662c",
         "outcome": "unavailable",
         "outcome_reason": "evidence_missing",
         "outcome_reason_detail": null,
@@ -965,7 +965,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:48Z"
+        "verified_at": "2026-12-16T21:41:35Z"
       },
       {
         "attestation_type": "venice",
@@ -984,8 +984,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GH100",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "d1c7aed16fdb4d170a2e84d9a49cb287bd06981354b8e7493bd0ace6a1a0dc9a",
-                "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+                "jwt_sha256": "6e4dd895265e11105ebb19e1acda80ad249376b5de18780894d5e29cbada7a00",
+                "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -996,8 +996,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GH100",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "9a0d1be4420ead6d5a775e0fb0fe9d94847e6b05ae79b275db756b7dea0d4faf",
-                "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+                "jwt_sha256": "fe31e991d0662c81628659d3e6c53dfc749d83cca7cfc9f032be659b697ab2ba",
+                "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -1008,8 +1008,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GH100",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "8ce38cba31ca2bbb9d4f041f97f35ee65a048bc73e9772bdbf57405d39cf384e",
-                "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+                "jwt_sha256": "f8865499b870e847297f2ab29aa84f668d127dff1a524d5d26c8d7d02f93e3c0",
+                "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -1020,8 +1020,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GH100",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "5889eea33b99bf40dbccf3b58e76f39f7c0786371d88627ad48260b86de04ffb",
-                "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+                "jwt_sha256": "d97016099be8c18f9df77b3f53aa9c34d5b751683f4193afaee9918d000c3c17",
+                "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -1032,8 +1032,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GH100",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "50420b884b3240a7b0edab16d19a0f45b0864022462e1ea8770c30901b50e077",
-                "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+                "jwt_sha256": "8b5b8f557a2fb2e7f0b35bc4f0e05ffc70cdfdc170ba6a5d6bab046f2b6b162f",
+                "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -1044,8 +1044,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GH100",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "04b914569846a545f37400cddd1d171ee3a516d3a21571b29206fb8db0b14c3c",
-                "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+                "jwt_sha256": "0a5930cf48c22b4f07563f42bae209671bd917723763d2c6939fff41caa4f03f",
+                "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -1056,8 +1056,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GH100",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "02d307383665cbdcbd8de1b78cca52cddf8c1483f210749a7011258a353d51c6",
-                "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+                "jwt_sha256": "827371aed5f5e776cb86d7c965fa2cfd1cca3d79226b80cd20cbef6d055bb84b",
+                "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -1068,8 +1068,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GH100",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "76a8c74c6c9d96e6c90984967958953f54c49e4f2070f9e19d60a92642b6fbf1",
-                "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+                "jwt_sha256": "c31a143d4536c2df710ec67fb8ec7d8040afd1c669cd775d78efb42f1549bc85",
+                "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -1079,8 +1079,8 @@
             },
             "platform": {
               "iss": "https://nras.attestation.nvidia.com",
-              "jwt_sha256": "5d74bb9641ee27c6f2e418f46d79f3508df59ed5bcc8c76bd112dcd01115bfb8",
-              "kid": "nv-eat-kid-prod-20261215235235231-a09c53d4-e2a0-4b1f-8723-594b1eeef7f7",
+              "jwt_sha256": "55181637cc67a7b862ad9d4c8ba7936b71f4c820b73fa7597696b7986ce2a011",
+              "kid": "nv-eat-kid-prod-20261216212125717-d1c10905-1ef4-4315-b821-6620deb71020",
               "nonce_bound": true,
               "ok": true,
               "signature_verified": true,
@@ -1103,16 +1103,16 @@
         },
         "error": null,
         "freshness": {
-          "last_adapter_verified_at": "2026-12-16T06:31:48Z",
-          "last_attempt_at": "2026-12-16T06:31:48Z",
-          "last_capture_at": "2026-12-16T06:31:48Z",
+          "last_adapter_verified_at": "2026-12-16T21:41:35Z",
+          "last_attempt_at": "2026-12-16T21:41:35Z",
+          "last_capture_at": "2026-12-16T21:41:35Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
           "last_triage_at": null
         },
-        "latency_s": 1.8,
+        "latency_s": 1.55,
         "model": "e2ee-qwen3-6-35b-a3b",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/4f3fb84ea047d1d01d3bfbd4",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/4f3fb84ea047d1d01d3bfbd4",
         "outcome": "verified",
         "outcome_reason": "adapter_accepted",
         "outcome_reason_detail": null,
@@ -1152,7 +1152,7 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "046da5019dcc34e836adcf1d542cceee52f223fcd2359425f3b4b7c29bf31f2ecab8c4534912b038b75b0066816adb7680641f931dd67bbaef7a1e510a8e72510d",
         "valid": true,
-        "verified_at": "2026-12-16T06:31:48Z"
+        "verified_at": "2026-12-16T21:41:35Z"
       },
       {
         "attestation_type": "venice",
@@ -1175,8 +1175,8 @@
                 "dbgstat": "disabled",
                 "hwmodel": "GB110",
                 "iss": "https://nras.attestation.nvidia.com",
-                "jwt_sha256": "92db9dcebbb0bb7633c39a1458db8ab49bc322477483a5558e59f63ed10e839f",
-                "kid": "nv-eat-kid-prod-20261215235124554-9ccd4619-c97f-465c-b3f9-51d98173ea39",
+                "jwt_sha256": "1b04b4613ba388175d23a96f299c0dec1d7876d70746ef7ca259baead64cc25f",
+                "kid": "nv-eat-kid-prod-20261216211236491-e9634c76-fead-4423-8bc4-7254a2d9db40",
                 "nonce_bound": true,
                 "ok": true,
                 "signature_verified": true,
@@ -1186,8 +1186,8 @@
             },
             "platform": {
               "iss": "https://nras.attestation.nvidia.com",
-              "jwt_sha256": "b24de530a4ed844de33ce083c63105461ff4996e0c172ad213fa0970c8011e20",
-              "kid": "nv-eat-kid-prod-20261215235124554-9ccd4619-c97f-465c-b3f9-51d98173ea39",
+              "jwt_sha256": "5062a3af8fb8ea069d291e0318d039492fa9e1f5d0414a013d0ee88d24ac4fe8",
+              "kid": "nv-eat-kid-prod-20261216211236491-e9634c76-fead-4423-8bc4-7254a2d9db40",
               "nonce_bound": true,
               "ok": true,
               "signature_verified": true,
@@ -1254,15 +1254,15 @@
         "error": null,
         "freshness": {
           "last_adapter_verified_at": "2026-11-15T19:22:09Z",
-          "last_attempt_at": "2026-12-16T06:31:50Z",
-          "last_capture_at": "2026-12-16T06:31:50Z",
+          "last_attempt_at": "2026-12-16T21:41:37Z",
+          "last_capture_at": "2026-12-16T21:41:37Z",
           "last_cryptographic_verification_at": null,
           "last_policy_review_at": null,
           "last_triage_at": null
         },
         "latency_s": 1.69,
         "model": "e2ee-qwen3-6-35b-a3b-uncensored-p",
-        "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/66573e9817f2d95025f0dec4",
+        "observation_id": "20261216T214131.774703Z-048f687747b3/66573e9817f2d95025f0dec4",
         "outcome": "rejected",
         "outcome_reason": "adapter_rejected",
         "outcome_reason_detail": "gateway attestation does not cover the model host",
@@ -1302,24 +1302,24 @@
         "signing_algo": "ecdsa",
         "signing_public_key": "04c4201704005a835ae62f8bffea2100cdb059a5a5bd0e79e5306bd3fd1358b7ab854994006c40b075724b3681b5ddd3ac455a2e7ec5d8e57a28b90f97a2f99c1f",
         "valid": false,
-        "verified_at": "2026-12-16T06:31:50Z"
+        "verified_at": "2026-12-16T21:41:37Z"
       }
     ]
   },
-  "generated_at": "2026-12-16T06:31:44.561915Z",
-  "git_sha": "504c8234a991c4ecc7e4b4a7a77d8192631d3e22",
+  "generated_at": "2026-12-16T21:41:31.774747Z",
+  "git_sha": "13d831b36d34192c02acac33563510ea6931371f",
   "pricing": {},
   "route_observations": {
     "aci-gateway/api.redpill.ai": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:45Z",
+        "last_attempt_at": "2026-12-16T21:41:32Z",
         "last_capture_at": "2026-12-02T11:46:28Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/00d71b240a1e65dce0fd7c79",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/00d71b240a1e65dce0fd7c79",
       "outcome": "unavailable",
       "reason": "probe_exception",
       "row_status": "unknown"
@@ -1327,13 +1327,13 @@
     "aci-gateway/inference.phala.com": {
       "freshness": {
         "last_adapter_verified_at": "2026-12-01T03:49:04Z",
-        "last_attempt_at": "2026-12-16T06:31:45Z",
+        "last_attempt_at": "2026-12-16T21:41:32Z",
         "last_capture_at": "2026-12-02T11:46:28Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/4437789d9406a763a912f52a",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/4437789d9406a763a912f52a",
       "outcome": "unavailable",
       "reason": "probe_exception",
       "row_status": "unknown"
@@ -1341,13 +1341,13 @@
     "aci-gateway/tee.redpill.ai": {
       "freshness": {
         "last_adapter_verified_at": "2026-12-01T03:49:04Z",
-        "last_attempt_at": "2026-12-16T06:31:45Z",
+        "last_attempt_at": "2026-12-16T21:41:32Z",
         "last_capture_at": "2026-12-02T11:46:29Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": "2026-10-14T01:46:15.925973Z"
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/3ffbae04915bf04dfe8f6ba0",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/3ffbae04915bf04dfe8f6ba0",
       "outcome": "unavailable",
       "reason": "probe_exception",
       "row_status": "unknown"
@@ -1355,13 +1355,13 @@
     "chutes/DeepSeek-V3.2-TEE": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:50Z",
+        "last_attempt_at": "2026-12-16T21:41:37Z",
         "last_capture_at": "2026-11-15T19:22:14Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/a0b09435b8e2f51056367ab9",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/a0b09435b8e2f51056367ab9",
       "outcome": "not_checked",
       "reason": "missing_credentials",
       "row_status": "unknown"
@@ -1369,13 +1369,13 @@
     "chutes/GLM-5.1-TEE": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:50Z",
+        "last_attempt_at": "2026-12-16T21:41:37Z",
         "last_capture_at": "2026-11-15T19:22:17Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/b235d29e0611a47a6545e128",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/b235d29e0611a47a6545e128",
       "outcome": "not_checked",
       "reason": "missing_credentials",
       "row_status": "unknown"
@@ -1383,13 +1383,13 @@
     "chutes/GLM-5.2-TEE": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:50Z",
+        "last_attempt_at": "2026-12-16T21:41:37Z",
         "last_capture_at": "2026-11-15T19:22:15Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/741aa5a30354216131743478",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/741aa5a30354216131743478",
       "outcome": "not_checked",
       "reason": "missing_credentials",
       "row_status": "unknown"
@@ -1397,13 +1397,13 @@
     "chutes/Kimi-K2.6-TEE": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:50Z",
+        "last_attempt_at": "2026-12-16T21:41:37Z",
         "last_capture_at": "2026-11-15T19:22:18Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/5c27791fdcd8f01aa06a6ee2",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/5c27791fdcd8f01aa06a6ee2",
       "outcome": "not_checked",
       "reason": "missing_credentials",
       "row_status": "unknown"
@@ -1425,13 +1425,13 @@
     "chutes/gemma-4-31B-TEE": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:50Z",
+        "last_attempt_at": "2026-12-16T21:41:37Z",
         "last_capture_at": "2026-11-15T19:22:16Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/bec27c693c1b775b82d4b459",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/bec27c693c1b775b82d4b459",
       "outcome": "not_checked",
       "reason": "missing_credentials",
       "row_status": "unknown"
@@ -1439,12 +1439,12 @@
     "near-ai/Qwen/Qwen3.8-27B": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:45Z",
+        "last_attempt_at": "2026-12-16T21:41:32Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/dfb43c43177f843aa81b4884",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/dfb43c43177f843aa81b4884",
       "outcome": "not_checked",
       "reason": "missing_credentials",
       "row_status": "unknown"
@@ -1466,12 +1466,12 @@
     "near-ai/z-ai/glm-5.3-flash": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:45Z",
+        "last_attempt_at": "2026-12-16T21:41:32Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/c6c0aa8db6389321c609e8e4",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/c6c0aa8db6389321c609e8e4",
       "outcome": "not_checked",
       "reason": "missing_credentials",
       "row_status": "unknown"
@@ -1493,13 +1493,13 @@
     "tinfoil/router": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:45Z",
-        "last_capture_at": "2026-12-16T06:31:45Z",
+        "last_attempt_at": "2026-12-16T21:41:33Z",
+        "last_capture_at": "2026-12-16T21:41:33Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/fbec6b27aeb17348d9938dcb",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/fbec6b27aeb17348d9938dcb",
       "outcome": "rejected",
       "reason": "unspecified",
       "row_status": "unknown"
@@ -1507,13 +1507,13 @@
     "venice/e2ee-gemma-4-31b": {
       "freshness": {
         "last_adapter_verified_at": null,
-        "last_attempt_at": "2026-12-16T06:31:48Z",
+        "last_attempt_at": "2026-12-16T21:41:35Z",
         "last_capture_at": "2026-10-13T19:51:41Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/016d51929979d7ad52446170",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/016d51929979d7ad52446170",
       "outcome": "unavailable",
       "reason": "evidence_missing",
       "row_status": "unknown"
@@ -1521,13 +1521,13 @@
     "venice/e2ee-glm-5-1": {
       "freshness": {
         "last_adapter_verified_at": "2026-11-15T19:22:05Z",
-        "last_attempt_at": "2026-12-16T06:31:46Z",
+        "last_attempt_at": "2026-12-16T21:41:33Z",
         "last_capture_at": "2026-11-24T00:48:21Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/3f403121a4cef3606894d7fe",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/3f403121a4cef3606894d7fe",
       "outcome": "unavailable",
       "reason": "evidence_missing",
       "row_status": "unknown"
@@ -1535,27 +1535,27 @@
     "venice/e2ee-gpt-oss-120b-p": {
       "freshness": {
         "last_adapter_verified_at": "2026-11-15T19:22:08Z",
-        "last_attempt_at": "2026-12-16T06:31:48Z",
+        "last_attempt_at": "2026-12-16T21:41:35Z",
         "last_capture_at": "2026-11-25T22:28:48Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/7f665a507cb4da42f39d662c",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/7f665a507cb4da42f39d662c",
       "outcome": "unavailable",
       "reason": "evidence_missing",
       "row_status": "unknown"
     },
     "venice/e2ee-qwen3-6-35b-a3b": {
       "freshness": {
-        "last_adapter_verified_at": "2026-12-16T06:31:48Z",
-        "last_attempt_at": "2026-12-16T06:31:48Z",
-        "last_capture_at": "2026-12-16T06:31:48Z",
+        "last_adapter_verified_at": "2026-12-16T21:41:35Z",
+        "last_attempt_at": "2026-12-16T21:41:35Z",
+        "last_capture_at": "2026-12-16T21:41:35Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/4f3fb84ea047d1d01d3bfbd4",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/4f3fb84ea047d1d01d3bfbd4",
       "outcome": "verified",
       "reason": "adapter_accepted",
       "row_status": "current"
@@ -1563,19 +1563,19 @@
     "venice/e2ee-qwen3-6-35b-a3b-uncensored-p": {
       "freshness": {
         "last_adapter_verified_at": "2026-11-15T19:22:09Z",
-        "last_attempt_at": "2026-12-16T06:31:50Z",
-        "last_capture_at": "2026-12-16T06:31:50Z",
+        "last_attempt_at": "2026-12-16T21:41:37Z",
+        "last_capture_at": "2026-12-16T21:41:37Z",
         "last_cryptographic_verification_at": null,
         "last_policy_review_at": null,
         "last_triage_at": null
       },
-      "observation_id": "20261216T063144.561872Z-b2e8d1616e8a/66573e9817f2d95025f0dec4",
+      "observation_id": "20261216T214131.774703Z-048f687747b3/66573e9817f2d95025f0dec4",
       "outcome": "rejected",
       "reason": "adapter_rejected",
       "row_status": "unknown"
     }
   },
-  "run_id": "20261216T063144.561872Z-b2e8d1616e8a",
+  "run_id": "20261216T214131.774703Z-048f687747b3",
   "schema_version": "0.2",
   "view_completeness": "complete"
 }
