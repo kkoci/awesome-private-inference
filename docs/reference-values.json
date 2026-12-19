@@ -99772,6 +99772,250 @@
       "reviews": [],
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "text_delta": null
+    },
+    {
+      "added": [
+        "12741581689c43d695704a6f942e0a85149c592f36db5e91d3d3b7faf0bf739ad6eb094b9ffd17e053e20b137bdeae36"
+      ],
+      "at": "2026-12-19T17:36:27.276983Z",
+      "code_delta": null,
+      "evidence": "data/snapshots/2026-12-19.json",
+      "id": "0a6a80a88d305078e759",
+      "kind": "new set",
+      "lane": "tinfoil|tinfoil/router|measurement|reported workload",
+      "new": [
+        "12741581689c43d695704a6f942e0a85149c592f36db5e91d3d3b7faf0bf739ad6eb094b9ffd17e053e20b137bdeae36"
+      ],
+      "old": [
+        "baa27c58adc1ae38cb8c940e6a74637b9e261df70279df74a422f6505b4f36c1458ffacc4634cc28bb1ffa5738a45507"
+      ],
+      "previous_at": "2026-12-18T18:04:39.175798Z",
+      "previous_evidence": "data/snapshots/2026-12-18.json",
+      "provider": "tinfoil",
+      "removed": [
+        "baa27c58adc1ae38cb8c940e6a74637b9e261df70279df74a422f6505b4f36c1458ffacc4634cc28bb1ffa5738a45507"
+      ],
+      "reviews": [],
+      "scope": "historical adapter report; not independently verified",
+      "text_delta": null
+    },
+    {
+      "added": [
+        "2feec5a52b7e09545f31bbce39cd63e08c65fef55f83fb15cd41faf8a2164974"
+      ],
+      "at": "2026-12-19T17:36:27.276983Z",
+      "code_delta": null,
+      "evidence": "data/snapshots/2026-12-19.json",
+      "id": "98b4fc3280de8400bae4",
+      "kind": "new set",
+      "lane": "tinfoil|tinfoil/router|bundle_digest|reported workload",
+      "new": [
+        "2feec5a52b7e09545f31bbce39cd63e08c65fef55f83fb15cd41faf8a2164974"
+      ],
+      "old": [
+        "153e5155df8a8c0718fa13ec653530f995c7813e1d6b6d10760cde36204649b8"
+      ],
+      "previous_at": "2026-12-18T18:04:39.175798Z",
+      "previous_evidence": "data/snapshots/2026-12-18.json",
+      "provider": "tinfoil",
+      "removed": [
+        "153e5155df8a8c0718fa13ec653530f995c7813e1d6b6d10760cde36204649b8"
+      ],
+      "reviews": [],
+      "scope": "historical adapter report; not independently verified",
+      "text_delta": null
+    },
+    {
+      "added": [
+        "/*/assets/*/digest=sha256:4d5299db3eb4927cc10bc5274c980b991d8da1f62994188dc7cbdf19f9907614",
+        "/*/assets/*/digest=sha256:67e75e232b173e6be3f19d0b42eec45a849e4f1897911d42c55a847aab6755aa",
+        "/*/assets/*/digest=sha256:699c623684d0bb89a85e15307643606131418f7c8b592d457331242b9bf38a28",
+        "/*/assets/*/digest=sha256:92619a215ac08fba794a4ce88809d155478d182cc3b4b02e404c8c6fe4b8fa39",
+        "/*/assets/*/digest=sha256:a9de50b16fb427ac648916c329f0e4709b5ce8d196b3bb4dc5e0258bf1754ad0",
+        "/*/assets/*/digest=sha256:baca25454d6d7bd4944f77690ca2952dcda32eae311dc90d15dc9cfbf849f65b",
+        "/*/assets/*/digest=sha256:d3e5775d1234fdf95f0fc38ca24afe4395e480639f283e7d7b9567d0c4aa7d90",
+        "/*/target_commitish=b95fee603e33501cc6b2a72dc40a76f39392e7b3"
+      ],
+      "at": "2026-12-19T17:36:37.510928Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/confidential-ai-releases-f7085adc4d886159a597f0269b78996a5350057ec07f927267422453ab645bcf.bin",
+      "id": "12293485b23649a6f4c0",
+      "kind": "new set",
+      "lane": "confidential-ai|confidential-ai-releases|reference entries|published reference set",
+      "new": [
+        "/*/assets/*/digest=sha256:10fbe163c0f6c090e9a23ec7900dfb5d9910a218da6367bd7b1caba61074f2c7",
+        "/*/assets/*/digest=sha256:1286908dd43d06420c0fb6f5e5ef71f05b08266660e4b964ee652fd3b706044c",
+        "/*/assets/*/digest=sha256:155c3b1c981ede3ff6db0c49d3b0a13f516a9978303c8d2acef5c4e0189e9204",
+        "/*/assets/*/digest=sha256:17d717ae91e592b5ca7796193d1abdbb92ca8fdf76bdbeda8e0336696a690f0c",
+        "/*/assets/*/digest=sha256:1cb82500d0ad9bb69311924170ba134facf3a71030450dd7e1ccc7162744ac0c",
+        "/*/assets/*/digest=sha256:2b0c670a16d7928d27ddebfd68da964ddc9e0a82b2478c684114033b363dd9fb",
+        "/*/assets/*/digest=sha256:30bb819e668cebb2909c06b5c20287988468c2714debadb977ea9e49152eb5ec",
+        "/*/assets/*/digest=sha256:328f9599a6802445b23a3583c89a9debc801996b2caddd8664f2dcd5ee8b0b47",
+        "/*/assets/*/digest=sha256:349a82408d28971b921ee8f2a1b1ccbb199f0b14fdbb6228a1bae57c5cd82d57",
+        "/*/assets/*/digest=sha256:3a9e0d9beff72b29b0d07313a13a4db2793cffbd8348dcb3071e7abaf9b878f4",
+        "/*/assets/*/digest=sha256:3dcff220d2d2921c03a7ff201f8e3833e40fdc906edfef4e3809b866cf04ef35",
+        "/*/assets/*/digest=sha256:47d93c5776ef4d685e9e14eb2cb24eef462db12e3555e9bdfee488b7b4723a03",
+        "/*/assets/*/digest=sha256:49d1633104113ec52acff314737023a1ef5b0c7cead686b189914a0269f3a30f",
+        "/*/assets/*/digest=sha256:4d5299db3eb4927cc10bc5274c980b991d8da1f62994188dc7cbdf19f9907614",
+        "/*/assets/*/digest=sha256:526b73821155247d4e0fe6baf59d9953d43b1be5c6bfb7f2df23b484e7083425",
+        "/*/assets/*/digest=sha256:56ca7b0461e83dc5b779c96f839744caa8e30365e88b0ff46361d3ccd3bf29f4",
+        "/*/assets/*/digest=sha256:57f782f38023a600005348550bd7074bee7542464ab71bc75331e4494106e6c7",
+        "/*/assets/*/digest=sha256:5922c3eb8a45c322f3b8962116d5be38d3c3defa76d0996ee39f9aec436a226f",
+        "/*/assets/*/digest=sha256:5efcc2b394a54531d5b729de8bd0fa7176379079d50e48126d8946bce8835e85",
+        "/*/assets/*/digest=sha256:63851b69c0612e4d5e08fbab843ea3726647d215338f1555d89a4a2c9f68ae51",
+        "/*/assets/*/digest=sha256:66dc8efdfc93eb77a06b060f141eec08d887ea9fd893f5f44dbfa8db76046108",
+        "/*/assets/*/digest=sha256:67e75e232b173e6be3f19d0b42eec45a849e4f1897911d42c55a847aab6755aa",
+        "/*/assets/*/digest=sha256:699c623684d0bb89a85e15307643606131418f7c8b592d457331242b9bf38a28",
+        "/*/assets/*/digest=sha256:700215add4b9c65c1d9e1fc2e9ebe83716749b182d231ac138a8d7995ac0dd41",
+        "/*/assets/*/digest=sha256:70c20b694ac0fb9929a62aeeba85421aab0761da414b099730d8dece39aead8a",
+        "/*/assets/*/digest=sha256:814a9e30a176ea965137863a8a89436203e7e6dec29d13c433a8c3427ab915be",
+        "/*/assets/*/digest=sha256:81540f4af03811fa21e89f4fe95f5c1af6c73745f109488d2b829137a7aa880c",
+        "/*/assets/*/digest=sha256:88dea863374a307b31e1123a3f8312124b7edbee1c5b862d2b6338a96b781e88",
+        "/*/assets/*/digest=sha256:89b1c343e57cc93927ba8d3ee352e311d8c8ba19da90f561850f6eba402110e3",
+        "/*/assets/*/digest=sha256:8f1eb3f3eceda3f809fe2705acc107e36a4bd477203530bdd0e0691ffb938fe0",
+        "/*/assets/*/digest=sha256:92619a215ac08fba794a4ce88809d155478d182cc3b4b02e404c8c6fe4b8fa39",
+        "/*/assets/*/digest=sha256:9262db7926e87adbf1a3b36c2db997e3b14acbadd975b132a8f0b7d12c6e3e9f",
+        "/*/assets/*/digest=sha256:92dbce215953a10e3f46cd0cd0a811524c34779741f2544592e8ac13b2c40fc0",
+        "/*/assets/*/digest=sha256:94384482e22b500bc0ab8cf7469dac57f6849d7b68a172ca54c456133fd0481b",
+        "/*/assets/*/digest=sha256:98236f3d165604c12e79ddcb2c7501137e670260d428506b61990e37417df87d",
+        "/*/assets/*/digest=sha256:9ff53b5c58f885d55e79ee751289a731a529856a20298e40ec366327e7fd2ab8",
+        "/*/assets/*/digest=sha256:a9de50b16fb427ac648916c329f0e4709b5ce8d196b3bb4dc5e0258bf1754ad0",
+        "/*/assets/*/digest=sha256:ae5744cd3c0460d2f92131ae6074960e1d99cf987558f21102da5b9047ea945e",
+        "/*/assets/*/digest=sha256:af164cc75097ae71713c43d132184496f6bc87769201fe43ad3fcb223b256bc0",
+        "/*/assets/*/digest=sha256:b8542b068eece842931c9a54fa09bf932d4e511103f1c5c6a7da8a34c3dd9ccb",
+        "/*/assets/*/digest=sha256:baca25454d6d7bd4944f77690ca2952dcda32eae311dc90d15dc9cfbf849f65b",
+        "/*/assets/*/digest=sha256:c1f6e4640b143f59731689a9b9f8f554f35b341601703635dc7da6cc90f35837",
+        "/*/assets/*/digest=sha256:cf8bcea02f8d24d0feb62f6084836bec2e78709b2713603513842ab66513bbc5",
+        "/*/assets/*/digest=sha256:d3e5775d1234fdf95f0fc38ca24afe4395e480639f283e7d7b9567d0c4aa7d90",
+        "/*/assets/*/digest=sha256:d5dc2abb69a6f193c997241264b71b93b2bef172ca2fb95177ac1ae96d2fafb1",
+        "/*/assets/*/digest=sha256:e540794182f0da8ddc8e97f6bcc35354b15259bdbcf0954e7491ca9eb6557dd9",
+        "/*/assets/*/digest=sha256:f429b4bca7bd931baf9e869d33197f61d49ee07f2d3865d062a7007a2cb48000",
+        "/*/assets/*/digest=sha256:f47e6ea4f1e9c368fa5a75a5122169e310953efa00b92d93121cd5fadae3a3c4",
+        "/*/assets/*/digest=sha256:f5bfe1cafa91662e3e7b151918956b08b1ad358e5c1218a0f239bb5add311ca1",
+        "/*/assets/*/digest=sha256:f74e44d196aae930309f1fb55afdcdc0752710c310a802478dc4aba161135fae",
+        "/*/assets/*/digest=sha256:f90994cebe5abf015c987947649f0435ead0a5aa1ebdab588ff8288e9ca8abd9",
+        "/*/assets/*/digest=sha256:f9d4466cea9b4c74cd2b516f65b0d35c404c43e5557e9168515d616ffb7353b7",
+        "/*/assets/*/digest=sha256:fe9316f240229a7e03a1a6bc7bd3dcf354018d0e4e358ed78c364fbb0701ad5a",
+        "/*/target_commitish=0d5d1e7fbad9a7e067d34c79f098fc6b16cfae42",
+        "/*/target_commitish=138eba81ec8564dc1c71222b7bb18c96acc5fbe7",
+        "/*/target_commitish=22fd673a23f7f9df67450ad0d372f1f92bed047f",
+        "/*/target_commitish=33ba8d348e30bb77a1e20aac78c4da98f3206a97",
+        "/*/target_commitish=3c8071d4d43a200d91e374f13f82f34dd2517767",
+        "/*/target_commitish=574d3ef474510ea9ea08ed3f8243f55ed9f36b93",
+        "/*/target_commitish=656d08f4330c3bf072ecb887a143fd96e0a671fc",
+        "/*/target_commitish=6bc5f7ecc8a5f68812fdc634156d8f6aa3c33fb9",
+        "/*/target_commitish=b95fee603e33501cc6b2a72dc40a76f39392e7b3",
+        "/*/target_commitish=c239a71b6e8cce8cc5970277341bbaedb6858a7a"
+      ],
+      "old": [
+        "/*/assets/*/digest=sha256:08d0b106d81a5e43b05f10668e22b6c6c755ecfa499464d8614f31f3e6995d82",
+        "/*/assets/*/digest=sha256:10fbe163c0f6c090e9a23ec7900dfb5d9910a218da6367bd7b1caba61074f2c7",
+        "/*/assets/*/digest=sha256:1286908dd43d06420c0fb6f5e5ef71f05b08266660e4b964ee652fd3b706044c",
+        "/*/assets/*/digest=sha256:155c3b1c981ede3ff6db0c49d3b0a13f516a9978303c8d2acef5c4e0189e9204",
+        "/*/assets/*/digest=sha256:17d717ae91e592b5ca7796193d1abdbb92ca8fdf76bdbeda8e0336696a690f0c",
+        "/*/assets/*/digest=sha256:1853dc6cd678f658280ab7c5a1f7e7ea1bf260bf9586421085e1d5e19e9229f6",
+        "/*/assets/*/digest=sha256:1cb82500d0ad9bb69311924170ba134facf3a71030450dd7e1ccc7162744ac0c",
+        "/*/assets/*/digest=sha256:2b0c670a16d7928d27ddebfd68da964ddc9e0a82b2478c684114033b363dd9fb",
+        "/*/assets/*/digest=sha256:30bb819e668cebb2909c06b5c20287988468c2714debadb977ea9e49152eb5ec",
+        "/*/assets/*/digest=sha256:328f9599a6802445b23a3583c89a9debc801996b2caddd8664f2dcd5ee8b0b47",
+        "/*/assets/*/digest=sha256:349a82408d28971b921ee8f2a1b1ccbb199f0b14fdbb6228a1bae57c5cd82d57",
+        "/*/assets/*/digest=sha256:3a9e0d9beff72b29b0d07313a13a4db2793cffbd8348dcb3071e7abaf9b878f4",
+        "/*/assets/*/digest=sha256:3dcff220d2d2921c03a7ff201f8e3833e40fdc906edfef4e3809b866cf04ef35",
+        "/*/assets/*/digest=sha256:47d93c5776ef4d685e9e14eb2cb24eef462db12e3555e9bdfee488b7b4723a03",
+        "/*/assets/*/digest=sha256:49d1633104113ec52acff314737023a1ef5b0c7cead686b189914a0269f3a30f",
+        "/*/assets/*/digest=sha256:526b73821155247d4e0fe6baf59d9953d43b1be5c6bfb7f2df23b484e7083425",
+        "/*/assets/*/digest=sha256:56ca7b0461e83dc5b779c96f839744caa8e30365e88b0ff46361d3ccd3bf29f4",
+        "/*/assets/*/digest=sha256:57f782f38023a600005348550bd7074bee7542464ab71bc75331e4494106e6c7",
+        "/*/assets/*/digest=sha256:5922c3eb8a45c322f3b8962116d5be38d3c3defa76d0996ee39f9aec436a226f",
+        "/*/assets/*/digest=sha256:5efcc2b394a54531d5b729de8bd0fa7176379079d50e48126d8946bce8835e85",
+        "/*/assets/*/digest=sha256:63851b69c0612e4d5e08fbab843ea3726647d215338f1555d89a4a2c9f68ae51",
+        "/*/assets/*/digest=sha256:66dc8efdfc93eb77a06b060f141eec08d887ea9fd893f5f44dbfa8db76046108",
+        "/*/assets/*/digest=sha256:700215add4b9c65c1d9e1fc2e9ebe83716749b182d231ac138a8d7995ac0dd41",
+        "/*/assets/*/digest=sha256:70c20b694ac0fb9929a62aeeba85421aab0761da414b099730d8dece39aead8a",
+        "/*/assets/*/digest=sha256:814a9e30a176ea965137863a8a89436203e7e6dec29d13c433a8c3427ab915be",
+        "/*/assets/*/digest=sha256:81540f4af03811fa21e89f4fe95f5c1af6c73745f109488d2b829137a7aa880c",
+        "/*/assets/*/digest=sha256:88dea863374a307b31e1123a3f8312124b7edbee1c5b862d2b6338a96b781e88",
+        "/*/assets/*/digest=sha256:89b1c343e57cc93927ba8d3ee352e311d8c8ba19da90f561850f6eba402110e3",
+        "/*/assets/*/digest=sha256:8f1eb3f3eceda3f809fe2705acc107e36a4bd477203530bdd0e0691ffb938fe0",
+        "/*/assets/*/digest=sha256:9262db7926e87adbf1a3b36c2db997e3b14acbadd975b132a8f0b7d12c6e3e9f",
+        "/*/assets/*/digest=sha256:92dbce215953a10e3f46cd0cd0a811524c34779741f2544592e8ac13b2c40fc0",
+        "/*/assets/*/digest=sha256:94384482e22b500bc0ab8cf7469dac57f6849d7b68a172ca54c456133fd0481b",
+        "/*/assets/*/digest=sha256:98236f3d165604c12e79ddcb2c7501137e670260d428506b61990e37417df87d",
+        "/*/assets/*/digest=sha256:997a08435c5095d18830debb6973fb5ba5fd5b5eec9545c91892212423949f3c",
+        "/*/assets/*/digest=sha256:9ff53b5c58f885d55e79ee751289a731a529856a20298e40ec366327e7fd2ab8",
+        "/*/assets/*/digest=sha256:ae5744cd3c0460d2f92131ae6074960e1d99cf987558f21102da5b9047ea945e",
+        "/*/assets/*/digest=sha256:af164cc75097ae71713c43d132184496f6bc87769201fe43ad3fcb223b256bc0",
+        "/*/assets/*/digest=sha256:b8542b068eece842931c9a54fa09bf932d4e511103f1c5c6a7da8a34c3dd9ccb",
+        "/*/assets/*/digest=sha256:c1f6e4640b143f59731689a9b9f8f554f35b341601703635dc7da6cc90f35837",
+        "/*/assets/*/digest=sha256:cf8bcea02f8d24d0feb62f6084836bec2e78709b2713603513842ab66513bbc5",
+        "/*/assets/*/digest=sha256:d5dc2abb69a6f193c997241264b71b93b2bef172ca2fb95177ac1ae96d2fafb1",
+        "/*/assets/*/digest=sha256:db503b3840fc76ce6e51c2bb8ed0cea348c410f607667f41d3987de0539b5bfc",
+        "/*/assets/*/digest=sha256:de106b970580baa4317112ad0bbdf731eb22ebebc1cc4cc0b9ebfdfcc57eda21",
+        "/*/assets/*/digest=sha256:e540794182f0da8ddc8e97f6bcc35354b15259bdbcf0954e7491ca9eb6557dd9",
+        "/*/assets/*/digest=sha256:f429b4bca7bd931baf9e869d33197f61d49ee07f2d3865d062a7007a2cb48000",
+        "/*/assets/*/digest=sha256:f47e6ea4f1e9c368fa5a75a5122169e310953efa00b92d93121cd5fadae3a3c4",
+        "/*/assets/*/digest=sha256:f5bfe1cafa91662e3e7b151918956b08b1ad358e5c1218a0f239bb5add311ca1",
+        "/*/assets/*/digest=sha256:f74e44d196aae930309f1fb55afdcdc0752710c310a802478dc4aba161135fae",
+        "/*/assets/*/digest=sha256:f90994cebe5abf015c987947649f0435ead0a5aa1ebdab588ff8288e9ca8abd9",
+        "/*/assets/*/digest=sha256:f9d4466cea9b4c74cd2b516f65b0d35c404c43e5557e9168515d616ffb7353b7",
+        "/*/assets/*/digest=sha256:fa7a7f958c6ca39723d4354b1b0fe123e825f60a2e130780343b90e937413265",
+        "/*/assets/*/digest=sha256:fe9316f240229a7e03a1a6bc7bd3dcf354018d0e4e358ed78c364fbb0701ad5a",
+        "/*/target_commitish=0042a4d7c38c64e57fea9b1129dec2edffeae519",
+        "/*/target_commitish=0d5d1e7fbad9a7e067d34c79f098fc6b16cfae42",
+        "/*/target_commitish=138eba81ec8564dc1c71222b7bb18c96acc5fbe7",
+        "/*/target_commitish=22fd673a23f7f9df67450ad0d372f1f92bed047f",
+        "/*/target_commitish=33ba8d348e30bb77a1e20aac78c4da98f3206a97",
+        "/*/target_commitish=3c8071d4d43a200d91e374f13f82f34dd2517767",
+        "/*/target_commitish=574d3ef474510ea9ea08ed3f8243f55ed9f36b93",
+        "/*/target_commitish=656d08f4330c3bf072ecb887a143fd96e0a671fc",
+        "/*/target_commitish=6bc5f7ecc8a5f68812fdc634156d8f6aa3c33fb9",
+        "/*/target_commitish=c239a71b6e8cce8cc5970277341bbaedb6858a7a"
+      ],
+      "previous_at": "2026-12-18T18:04:48.285464Z",
+      "previous_evidence": "data/references/observations/raw/confidential-ai-releases-f7bbf808acef360e3bf7c7c38bdfb2999f9cd074bb1f91f5ff414973a7c2f890.bin",
+      "provider": "confidential-ai",
+      "removed": [
+        "/*/assets/*/digest=sha256:08d0b106d81a5e43b05f10668e22b6c6c755ecfa499464d8614f31f3e6995d82",
+        "/*/assets/*/digest=sha256:1853dc6cd678f658280ab7c5a1f7e7ea1bf260bf9586421085e1d5e19e9229f6",
+        "/*/assets/*/digest=sha256:997a08435c5095d18830debb6973fb5ba5fd5b5eec9545c91892212423949f3c",
+        "/*/assets/*/digest=sha256:db503b3840fc76ce6e51c2bb8ed0cea348c410f607667f41d3987de0539b5bfc",
+        "/*/assets/*/digest=sha256:de106b970580baa4317112ad0bbdf731eb22ebebc1cc4cc0b9ebfdfcc57eda21",
+        "/*/assets/*/digest=sha256:fa7a7f958c6ca39723d4354b1b0fe123e825f60a2e130780343b90e937413265",
+        "/*/target_commitish=0042a4d7c38c64e57fea9b1129dec2edffeae519"
+      ],
+      "reviews": [],
+      "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
+      "text_delta": null
+    },
+    {
+      "added": [
+        "f7085adc4d886159a597f0269b78996a5350057ec07f927267422453ab645bcf"
+      ],
+      "at": "2026-12-19T17:36:37.510928Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/confidential-ai-releases-f7085adc4d886159a597f0269b78996a5350057ec07f927267422453ab645bcf.bin",
+      "id": "13a7f34f47c09c658eb4",
+      "kind": "new set",
+      "lane": "confidential-ai|confidential-ai-releases|document SHA-256|published document",
+      "new": [
+        "f7085adc4d886159a597f0269b78996a5350057ec07f927267422453ab645bcf"
+      ],
+      "old": [
+        "f7bbf808acef360e3bf7c7c38bdfb2999f9cd074bb1f91f5ff414973a7c2f890"
+      ],
+      "previous_at": "2026-12-18T18:04:48.285464Z",
+      "previous_evidence": "data/references/observations/raw/confidential-ai-releases-f7bbf808acef360e3bf7c7c38bdfb2999f9cd074bb1f91f5ff414973a7c2f890.bin",
+      "provider": "confidential-ai",
+      "removed": [
+        "f7bbf808acef360e3bf7c7c38bdfb2999f9cd074bb1f91f5ff414973a7c2f890"
+      ],
+      "reviews": [],
+      "scope": "publication bytes only; no signature or runtime verification",
+      "text_delta": {
+        "added": 1,
+        "removed": 1,
+        "unit": "captured document lines, not deployed code LOC"
+      }
     }
   ],
   "evidence_base": "https://github.com/amiller/awesome-private-inference/blob/main/",
@@ -99788,7 +100032,7 @@
     "venice"
   ],
   "kind": "reference-observations",
-  "last_observed_at": "2026-12-18T18:04:51.457401Z",
+  "last_observed_at": "2026-12-19T17:36:40.217878Z",
   "limits": [
     "All extracted tracked values, not all provider values or models.",
     "First observed is not deployment time; absence is not retirement.",
@@ -101705,7 +101949,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:26.178325Z",
       "id": "confidential-ai|confidential-ai-allowlist|document SHA-256|published document",
-      "last": "2026-12-18T18:04:48.123992Z",
+      "last": "2026-12-19T17:36:37.042303Z",
       "latest": [
         "5a74dd0696e6573977989a8672fe1d2699fe2d604be1e9ad4bbfb1c4d9204c0c"
       ],
@@ -101777,9 +102021,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 9
     },
@@ -101803,7 +102048,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:26.178325Z",
       "id": "confidential-ai|confidential-ai-allowlist|reference entries|published reference set",
-      "last": "2026-12-18T18:04:48.123992Z",
+      "last": "2026-12-19T17:36:37.042303Z",
       "latest": [
         "/components/0.137.4/entries/c8s-acme/containers/*/digest=sha256:c67708a534a56f40cdbe66f9039a7542a7d4f8d89b73fac2d9760f191d98d83d",
         "/components/0.137.4/entries/c8s-allowlist-proxy/containers/*/digest=sha256:c67708a534a56f40cdbe66f9039a7542a7d4f8d89b73fac2d9760f191d98d83d",
@@ -101912,9 +102157,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 124
     },
@@ -101934,7 +102180,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:25:42.248288Z",
       "id": "confidential-ai|confidential-ai-observed-release|document SHA-256|published document",
-      "last": "2026-12-18T18:04:48.627360Z",
+      "last": "2026-12-19T17:36:37.800148Z",
       "latest": [
         "6871e59b42dc37bd70510a1d146c62ad3cf2cdfdf38475155aa065d41056b9fe"
       ],
@@ -102005,9 +102251,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 73,
+      "samples": 74,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 5
     },
@@ -102023,7 +102270,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:25:42.248288Z",
       "id": "confidential-ai|confidential-ai-observed-release|reference entries|published reference set",
-      "last": "2026-12-18T18:04:48.627360Z",
+      "last": "2026-12-19T17:36:37.800148Z",
       "latest": [
         "/assets/*/digest=sha256:4ea39bd42d892e974744f64cf65981f0258e70384de0e79b21db75d95d08dc25",
         "/assets/*/digest=sha256:82859291c495814e7fe6347d58d526bb5152cff88f520db1eba19cc6258a5586",
@@ -102097,14 +102344,15 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 73,
+      "samples": 74,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 4
     },
     {
-      "changes": 65,
+      "changes": 66,
       "client_acceptance": null,
       "component": "confidential-ai-releases",
       "events": [
@@ -102173,16 +102421,17 @@
         "9cd3902e07a0d771b59b",
         "efe9ae68fb2deacdf492",
         "ce97ac469077a5618b13",
-        "7d7b4d8106d76b389311"
+        "7d7b4d8106d76b389311",
+        "13a7f34f47c09c658eb4"
       ],
-      "evidence": "data/references/observations/raw/confidential-ai-releases-f7bbf808acef360e3bf7c7c38bdfb2999f9cd074bb1f91f5ff414973a7c2f890.bin",
+      "evidence": "data/references/observations/raw/confidential-ai-releases-f7085adc4d886159a597f0269b78996a5350057ec07f927267422453ab645bcf.bin",
       "family": "published document",
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:26.453439Z",
       "id": "confidential-ai|confidential-ai-releases|document SHA-256|published document",
-      "last": "2026-12-18T18:04:48.285464Z",
+      "last": "2026-12-19T17:36:37.510928Z",
       "latest": [
-        "f7bbf808acef360e3bf7c7c38bdfb2999f9cd074bb1f91f5ff414973a7c2f890"
+        "f7085adc4d886159a597f0269b78996a5350057ec07f927267422453ab645bcf"
       ],
       "provider": "confidential-ai",
       "provider_authorization": null,
@@ -102251,14 +102500,15 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 74,
+      "samples": 75,
       "scope": "publication bytes only; no signature or runtime verification",
-      "unique_values": 66
+      "unique_values": 67
     },
     {
-      "changes": 27,
+      "changes": 28,
       "client_acceptance": null,
       "component": "confidential-ai-releases",
       "events": [
@@ -102289,21 +102539,20 @@
         "3ed59e20960e38a3d92e",
         "2fb79bd18f12c45fddf3",
         "c8ade726b5d1ca7718f7",
-        "deac695357801ecfaf75"
+        "deac695357801ecfaf75",
+        "12293485b23649a6f4c0"
       ],
-      "evidence": "data/references/observations/raw/confidential-ai-releases-f7bbf808acef360e3bf7c7c38bdfb2999f9cd074bb1f91f5ff414973a7c2f890.bin",
+      "evidence": "data/references/observations/raw/confidential-ai-releases-f7085adc4d886159a597f0269b78996a5350057ec07f927267422453ab645bcf.bin",
       "family": "published reference set",
       "field": "reference entries",
       "first": "2026-10-14T01:24:26.453439Z",
       "id": "confidential-ai|confidential-ai-releases|reference entries|published reference set",
-      "last": "2026-12-18T18:04:48.285464Z",
+      "last": "2026-12-19T17:36:37.510928Z",
       "latest": [
-        "/*/assets/*/digest=sha256:08d0b106d81a5e43b05f10668e22b6c6c755ecfa499464d8614f31f3e6995d82",
         "/*/assets/*/digest=sha256:10fbe163c0f6c090e9a23ec7900dfb5d9910a218da6367bd7b1caba61074f2c7",
         "/*/assets/*/digest=sha256:1286908dd43d06420c0fb6f5e5ef71f05b08266660e4b964ee652fd3b706044c",
         "/*/assets/*/digest=sha256:155c3b1c981ede3ff6db0c49d3b0a13f516a9978303c8d2acef5c4e0189e9204",
         "/*/assets/*/digest=sha256:17d717ae91e592b5ca7796193d1abdbb92ca8fdf76bdbeda8e0336696a690f0c",
-        "/*/assets/*/digest=sha256:1853dc6cd678f658280ab7c5a1f7e7ea1bf260bf9586421085e1d5e19e9229f6",
         "/*/assets/*/digest=sha256:1cb82500d0ad9bb69311924170ba134facf3a71030450dd7e1ccc7162744ac0c",
         "/*/assets/*/digest=sha256:2b0c670a16d7928d27ddebfd68da964ddc9e0a82b2478c684114033b363dd9fb",
         "/*/assets/*/digest=sha256:30bb819e668cebb2909c06b5c20287988468c2714debadb977ea9e49152eb5ec",
@@ -102313,6 +102562,7 @@
         "/*/assets/*/digest=sha256:3dcff220d2d2921c03a7ff201f8e3833e40fdc906edfef4e3809b866cf04ef35",
         "/*/assets/*/digest=sha256:47d93c5776ef4d685e9e14eb2cb24eef462db12e3555e9bdfee488b7b4723a03",
         "/*/assets/*/digest=sha256:49d1633104113ec52acff314737023a1ef5b0c7cead686b189914a0269f3a30f",
+        "/*/assets/*/digest=sha256:4d5299db3eb4927cc10bc5274c980b991d8da1f62994188dc7cbdf19f9907614",
         "/*/assets/*/digest=sha256:526b73821155247d4e0fe6baf59d9953d43b1be5c6bfb7f2df23b484e7083425",
         "/*/assets/*/digest=sha256:56ca7b0461e83dc5b779c96f839744caa8e30365e88b0ff46361d3ccd3bf29f4",
         "/*/assets/*/digest=sha256:57f782f38023a600005348550bd7074bee7542464ab71bc75331e4494106e6c7",
@@ -102320,6 +102570,8 @@
         "/*/assets/*/digest=sha256:5efcc2b394a54531d5b729de8bd0fa7176379079d50e48126d8946bce8835e85",
         "/*/assets/*/digest=sha256:63851b69c0612e4d5e08fbab843ea3726647d215338f1555d89a4a2c9f68ae51",
         "/*/assets/*/digest=sha256:66dc8efdfc93eb77a06b060f141eec08d887ea9fd893f5f44dbfa8db76046108",
+        "/*/assets/*/digest=sha256:67e75e232b173e6be3f19d0b42eec45a849e4f1897911d42c55a847aab6755aa",
+        "/*/assets/*/digest=sha256:699c623684d0bb89a85e15307643606131418f7c8b592d457331242b9bf38a28",
         "/*/assets/*/digest=sha256:700215add4b9c65c1d9e1fc2e9ebe83716749b182d231ac138a8d7995ac0dd41",
         "/*/assets/*/digest=sha256:70c20b694ac0fb9929a62aeeba85421aab0761da414b099730d8dece39aead8a",
         "/*/assets/*/digest=sha256:814a9e30a176ea965137863a8a89436203e7e6dec29d13c433a8c3427ab915be",
@@ -102327,20 +102579,21 @@
         "/*/assets/*/digest=sha256:88dea863374a307b31e1123a3f8312124b7edbee1c5b862d2b6338a96b781e88",
         "/*/assets/*/digest=sha256:89b1c343e57cc93927ba8d3ee352e311d8c8ba19da90f561850f6eba402110e3",
         "/*/assets/*/digest=sha256:8f1eb3f3eceda3f809fe2705acc107e36a4bd477203530bdd0e0691ffb938fe0",
+        "/*/assets/*/digest=sha256:92619a215ac08fba794a4ce88809d155478d182cc3b4b02e404c8c6fe4b8fa39",
         "/*/assets/*/digest=sha256:9262db7926e87adbf1a3b36c2db997e3b14acbadd975b132a8f0b7d12c6e3e9f",
         "/*/assets/*/digest=sha256:92dbce215953a10e3f46cd0cd0a811524c34779741f2544592e8ac13b2c40fc0",
         "/*/assets/*/digest=sha256:94384482e22b500bc0ab8cf7469dac57f6849d7b68a172ca54c456133fd0481b",
         "/*/assets/*/digest=sha256:98236f3d165604c12e79ddcb2c7501137e670260d428506b61990e37417df87d",
-        "/*/assets/*/digest=sha256:997a08435c5095d18830debb6973fb5ba5fd5b5eec9545c91892212423949f3c",
         "/*/assets/*/digest=sha256:9ff53b5c58f885d55e79ee751289a731a529856a20298e40ec366327e7fd2ab8",
+        "/*/assets/*/digest=sha256:a9de50b16fb427ac648916c329f0e4709b5ce8d196b3bb4dc5e0258bf1754ad0",
         "/*/assets/*/digest=sha256:ae5744cd3c0460d2f92131ae6074960e1d99cf987558f21102da5b9047ea945e",
         "/*/assets/*/digest=sha256:af164cc75097ae71713c43d132184496f6bc87769201fe43ad3fcb223b256bc0",
         "/*/assets/*/digest=sha256:b8542b068eece842931c9a54fa09bf932d4e511103f1c5c6a7da8a34c3dd9ccb",
+        "/*/assets/*/digest=sha256:baca25454d6d7bd4944f77690ca2952dcda32eae311dc90d15dc9cfbf849f65b",
         "/*/assets/*/digest=sha256:c1f6e4640b143f59731689a9b9f8f554f35b341601703635dc7da6cc90f35837",
         "/*/assets/*/digest=sha256:cf8bcea02f8d24d0feb62f6084836bec2e78709b2713603513842ab66513bbc5",
+        "/*/assets/*/digest=sha256:d3e5775d1234fdf95f0fc38ca24afe4395e480639f283e7d7b9567d0c4aa7d90",
         "/*/assets/*/digest=sha256:d5dc2abb69a6f193c997241264b71b93b2bef172ca2fb95177ac1ae96d2fafb1",
-        "/*/assets/*/digest=sha256:db503b3840fc76ce6e51c2bb8ed0cea348c410f607667f41d3987de0539b5bfc",
-        "/*/assets/*/digest=sha256:de106b970580baa4317112ad0bbdf731eb22ebebc1cc4cc0b9ebfdfcc57eda21",
         "/*/assets/*/digest=sha256:e540794182f0da8ddc8e97f6bcc35354b15259bdbcf0954e7491ca9eb6557dd9",
         "/*/assets/*/digest=sha256:f429b4bca7bd931baf9e869d33197f61d49ee07f2d3865d062a7007a2cb48000",
         "/*/assets/*/digest=sha256:f47e6ea4f1e9c368fa5a75a5122169e310953efa00b92d93121cd5fadae3a3c4",
@@ -102348,9 +102601,7 @@
         "/*/assets/*/digest=sha256:f74e44d196aae930309f1fb55afdcdc0752710c310a802478dc4aba161135fae",
         "/*/assets/*/digest=sha256:f90994cebe5abf015c987947649f0435ead0a5aa1ebdab588ff8288e9ca8abd9",
         "/*/assets/*/digest=sha256:f9d4466cea9b4c74cd2b516f65b0d35c404c43e5557e9168515d616ffb7353b7",
-        "/*/assets/*/digest=sha256:fa7a7f958c6ca39723d4354b1b0fe123e825f60a2e130780343b90e937413265",
         "/*/assets/*/digest=sha256:fe9316f240229a7e03a1a6bc7bd3dcf354018d0e4e358ed78c364fbb0701ad5a",
-        "/*/target_commitish=0042a4d7c38c64e57fea9b1129dec2edffeae519",
         "/*/target_commitish=0d5d1e7fbad9a7e067d34c79f098fc6b16cfae42",
         "/*/target_commitish=138eba81ec8564dc1c71222b7bb18c96acc5fbe7",
         "/*/target_commitish=22fd673a23f7f9df67450ad0d372f1f92bed047f",
@@ -102359,6 +102610,7 @@
         "/*/target_commitish=574d3ef474510ea9ea08ed3f8243f55ed9f36b93",
         "/*/target_commitish=656d08f4330c3bf072ecb887a143fd96e0a671fc",
         "/*/target_commitish=6bc5f7ecc8a5f68812fdc634156d8f6aa3c33fb9",
+        "/*/target_commitish=b95fee603e33501cc6b2a72dc40a76f39392e7b3",
         "/*/target_commitish=c239a71b6e8cce8cc5970277341bbaedb6858a7a"
       ],
       "provider": "confidential-ai",
@@ -102428,11 +102680,12 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 74,
+      "samples": 75,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
-      "unique_values": 600
+      "unique_values": 608
     },
     {
       "changes": 31,
@@ -102477,7 +102730,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.524929Z",
       "id": "maple|maple-canonical-pcrDev.json|document SHA-256|published document",
-      "last": "2026-12-18T18:04:46.524963Z",
+      "last": "2026-12-19T17:36:35.767960Z",
       "latest": [
         "880048ab36e567383d8a62954bf161dcc10dd6a3bd805a57b5e3e32e6d132e14"
       ],
@@ -102550,9 +102803,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 32
     },
@@ -102599,7 +102853,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.524929Z",
       "id": "maple|maple-canonical-pcrDev.json|reference entries|published reference set",
-      "last": "2026-12-18T18:04:46.524963Z",
+      "last": "2026-12-19T17:36:35.767960Z",
       "latest": [
         "/PCR0=5ac225b42074b42881f8d6d3da9a4c75d9d171dd7567aaaaa8ac569bd679a846ded69a551c8ad892054138db72dcd1be",
         "/PCR1=fd4f3c58b46537910b09bcc0a8de26f7032d166e9cd6d7ed443405981ec1d4216cbdbee32b5447fc2163622e8fa1734b",
@@ -102674,9 +102928,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 68
     },
@@ -102723,7 +102978,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.579166Z",
       "id": "maple|maple-canonical-pcrDevHistory.json|document SHA-256|published document",
-      "last": "2026-12-18T18:04:46.784863Z",
+      "last": "2026-12-19T17:36:35.986677Z",
       "latest": [
         "542556f435b018ed8c55d197d5294eb9536eef3336e6c62df5c844442361045c"
       ],
@@ -102796,9 +103051,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 32
     },
@@ -102845,7 +103101,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.579166Z",
       "id": "maple|maple-canonical-pcrDevHistory.json|reference entries|published reference set",
-      "last": "2026-12-18T18:04:46.784863Z",
+      "last": "2026-12-19T17:36:35.986677Z",
       "latest": [
         "/*/PCR0=01a87c326a77c336fccf7340282ecd488b467eee46870fd2dfc7b66ac3f45f9440827dd4a4b4178e884fca7f984f21be",
         "/*/PCR0=01bc3b66d17e3c4683b9c0b7f7a62133cfb00676c539115b1cd78ce7da7cbad79ce241c359ccebe3c310150da69d4ace",
@@ -103329,9 +103585,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 412
     },
@@ -103372,7 +103629,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.250298Z",
       "id": "maple|maple-canonical-pcrProd.json|document SHA-256|published document",
-      "last": "2026-12-18T18:04:46.053110Z",
+      "last": "2026-12-19T17:36:35.374786Z",
       "latest": [
         "6f85b0cae6e25ba1bd3dbceed9197dc7ddb807117a2295f356f216cbef6e77f5"
       ],
@@ -103445,9 +103702,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 26
     },
@@ -103488,7 +103746,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.250298Z",
       "id": "maple|maple-canonical-pcrProd.json|reference entries|published reference set",
-      "last": "2026-12-18T18:04:46.053110Z",
+      "last": "2026-12-19T17:36:35.374786Z",
       "latest": [
         "/PCR0=3c84aabd429e2061ed00de3d49e3ca75745992fb82bf11e10b1ebbc9dcfd2d59910d7c895ac347fb0c89dd5cfbfe4143",
         "/PCR1=fd4f3c58b46537910b09bcc0a8de26f7032d166e9cd6d7ed443405981ec1d4216cbdbee32b5447fc2163622e8fa1734b",
@@ -103563,9 +103821,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 56
     },
@@ -103606,7 +103865,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.437053Z",
       "id": "maple|maple-canonical-pcrProdHistory.json|document SHA-256|published document",
-      "last": "2026-12-18T18:04:46.362259Z",
+      "last": "2026-12-19T17:36:35.647263Z",
       "latest": [
         "b30f2aec867d3972850de836e486d9085cf4db050db9e17f64bdf2e77891b936"
       ],
@@ -103679,9 +103938,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 26
     },
@@ -103722,7 +103982,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.437053Z",
       "id": "maple|maple-canonical-pcrProdHistory.json|reference entries|published reference set",
-      "last": "2026-12-18T18:04:46.362259Z",
+      "last": "2026-12-19T17:36:35.647263Z",
       "latest": [
         "/*/PCR0=01184a3d1334e46083545043ead8e6afadf8991252bd4e322bafa969d106184bf59d021a5b83a783565c024a5af3920e",
         "/*/PCR0=02a41da2df084fd1dee420d7717bef6dc0120f1d6a0b7fded3f4c7a539be4044b3061c71bc7156731db1fb66494097b0",
@@ -104186,9 +104446,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 392
     },
@@ -104221,7 +104482,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.552693Z",
       "id": "maple|maple-legacy-pcrDev.json|document SHA-256|published document",
-      "last": "2026-12-18T18:04:46.647525Z",
+      "last": "2026-12-19T17:36:35.867039Z",
       "latest": [
         "6a16d138d5f70f52f9e89ad4bbe6221bb4451f469b7c46b9de5b269ef66f4443"
       ],
@@ -104294,9 +104555,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 18
     },
@@ -104329,7 +104591,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.552693Z",
       "id": "maple|maple-legacy-pcrDev.json|reference entries|published reference set",
-      "last": "2026-12-18T18:04:46.647525Z",
+      "last": "2026-12-19T17:36:35.867039Z",
       "latest": [
         "/PCR0=6cfb8b4d03c028f3dfd140368b644ae6886a700314933add0db1b232c1cc375da741ac117b8009100bf3aa8c1115526e",
         "/PCR1=e83dc536d4cf82daf0e0821e7fdbddf25cd76090602cb67bef7c9d5ab2914417ee6a94bd0c9c1e7ed15a3c3c3bfcc0a3",
@@ -104404,9 +104666,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 39
     },
@@ -104439,7 +104702,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.612262Z",
       "id": "maple|maple-legacy-pcrDevHistory.json|document SHA-256|published document",
-      "last": "2026-12-18T18:04:46.959764Z",
+      "last": "2026-12-19T17:36:36.128073Z",
       "latest": [
         "3e0e9072dff8cb6d3fe7092ae84fb64c554f886c8ab4cb514ff463156ea8dd58"
       ],
@@ -104512,9 +104775,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 18
     },
@@ -104547,7 +104811,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.612262Z",
       "id": "maple|maple-legacy-pcrDevHistory.json|reference entries|published reference set",
-      "last": "2026-12-18T18:04:46.959764Z",
+      "last": "2026-12-19T17:36:36.128073Z",
       "latest": [
         "/*/PCR0=01bc3b66d17e3c4683b9c0b7f7a62133cfb00676c539115b1cd78ce7da7cbad79ce241c359ccebe3c310150da69d4ace",
         "/*/PCR0=0212378a181f55e7c2a6d46abe3ed6f3311753b4cff71090722b5f759974a281cea7cb458124cf6b5ef9e9a3c371448a",
@@ -104992,9 +105256,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 373
     },
@@ -105024,7 +105289,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.408990Z",
       "id": "maple|maple-legacy-pcrProd.json|document SHA-256|published document",
-      "last": "2026-12-18T18:04:46.229176Z",
+      "last": "2026-12-19T17:36:35.516854Z",
       "latest": [
         "987da06b13f76682df94b5b272e6f5d9253d696faaee5970d3b30597f1c5592f"
       ],
@@ -105097,9 +105362,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 15
     },
@@ -105129,7 +105395,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.408990Z",
       "id": "maple|maple-legacy-pcrProd.json|reference entries|published reference set",
-      "last": "2026-12-18T18:04:46.229176Z",
+      "last": "2026-12-19T17:36:35.516854Z",
       "latest": [
         "/PCR0=c0963d7af8aff8b65020ffddd8ed902a881838385073fb24d0d74b8b52eca7843a0288927a9eaa76e1193ac8cf767c95",
         "/PCR1=e83dc536d4cf82daf0e0821e7fdbddf25cd76090602cb67bef7c9d5ab2914417ee6a94bd0c9c1e7ed15a3c3c3bfcc0a3",
@@ -105204,9 +105470,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 33
     },
@@ -105236,7 +105503,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.486636Z",
       "id": "maple|maple-legacy-pcrProdHistory.json|document SHA-256|published document",
-      "last": "2026-12-18T18:04:46.378044Z",
+      "last": "2026-12-19T17:36:35.673094Z",
       "latest": [
         "a2c7a777bd8618ca723e7de57c6fac2ad2c6e3987e911d6481fa810abe9d36a9"
       ],
@@ -105309,9 +105576,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 15
     },
@@ -105341,7 +105609,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.486636Z",
       "id": "maple|maple-legacy-pcrProdHistory.json|reference entries|published reference set",
-      "last": "2026-12-18T18:04:46.378044Z",
+      "last": "2026-12-19T17:36:35.673094Z",
       "latest": [
         "/*/PCR0=01184a3d1334e46083545043ead8e6afadf8991252bd4e322bafa969d106184bf59d021a5b83a783565c024a5af3920e",
         "/*/PCR0=02a41da2df084fd1dee420d7717bef6dc0120f1d6a0b7fded3f4c7a539be4044b3061c71bc7156731db1fb66494097b0",
@@ -105772,9 +106040,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 359
     },
@@ -105791,7 +106060,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.696035Z",
       "id": "maple|maple-research-client-config|document SHA-256|published document",
-      "last": "2026-12-18T18:04:47.360608Z",
+      "last": "2026-12-19T17:36:36.471709Z",
       "latest": [
         "646fa8962420650e74df69efa9a5e4df480a56d9a4a23ab0fca5297b562d428f"
       ],
@@ -105864,9 +106133,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 2
     },
@@ -105886,7 +106156,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.674243Z",
       "id": "maple|maple-rust-pcr-policy|document SHA-256|published document",
-      "last": "2026-12-18T18:04:47.229933Z",
+      "last": "2026-12-19T17:36:36.377007Z",
       "latest": [
         "5e6ae74993e3871eaca5aae24460917d4fa263b30870a190e15aa15d250e1ea3"
       ],
@@ -105959,9 +106229,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 5
     },
@@ -105979,7 +106250,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.643317Z",
       "id": "maple|maple-typescript-pcr-policy|document SHA-256|published document",
-      "last": "2026-12-18T18:04:47.093545Z",
+      "last": "2026-12-19T17:36:36.263980Z",
       "latest": [
         "0385da0dad0bd9c487bd6c1990a1e649076407682cd086bc7c4538084820abb7"
       ],
@@ -106052,9 +106323,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 3
     },
@@ -106785,7 +107057,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:36:51.513651Z",
       "id": "private-inference|private-inference-browser-verifier|document SHA-256|published document",
-      "last": "2026-12-18T18:04:51.457401Z",
+      "last": "2026-12-19T17:36:40.217878Z",
       "latest": [
         "fae508325e5551349a85354d0244ff756f1ec8c0ce110c01f8c11ce2cd1a0304"
       ],
@@ -106858,9 +107130,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 71,
+      "samples": 72,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 13
     },
@@ -106894,7 +107167,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:27.288380Z",
       "id": "private-inference|private-inference-chat-html|document SHA-256|published document",
-      "last": "2026-12-18T18:04:49.447221Z",
+      "last": "2026-12-19T17:36:38.534635Z",
       "latest": [
         "8b4cbf8a90f92ea423cbb16d8c20ab22d4b1a78f885a7cf5ea16c5c6ef60e3e4"
       ],
@@ -106967,9 +107240,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 74,
+      "samples": 75,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 19
     },
@@ -107000,7 +107274,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:36:51.358139Z",
       "id": "private-inference|private-inference-chat-main|document SHA-256|published document",
-      "last": "2026-12-18T18:04:50.226609Z",
+      "last": "2026-12-19T17:36:39.146065Z",
       "latest": [
         "742fbf18c63e3a094867cbb372bc20a4c8c99f3909ef869a087ce08e31422f45"
       ],
@@ -107073,9 +107347,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 71,
+      "samples": 72,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 16
     },
@@ -107100,7 +107375,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.730881Z",
       "id": "privatemode|privatemode-manifest|document SHA-256|published document",
-      "last": "2026-12-18T18:04:47.508567Z",
+      "last": "2026-12-19T17:36:36.578118Z",
       "latest": [
         "3eff7d793b7a0676c88fc3b85400cf6e0f6191a9046c09b0e404a7ffb0d17587"
       ],
@@ -107174,9 +107449,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 10
     },
@@ -107201,7 +107477,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.730881Z",
       "id": "privatemode|privatemode-manifest|reference entries|published reference set",
-      "last": "2026-12-18T18:04:47.508567Z",
+      "last": "2026-12-19T17:36:36.578118Z",
       "latest": [
         "/Policies/policy-key=1c62c309a4ce8fb3e864e72a333d37ecc8c2be587e7dcbe2edefc952bcb53567",
         "/Policies/policy-key=50f62dbf48e8d8dbe771fd276697b23e52a54a6c724a4474cecf1fe14344c379",
@@ -107296,9 +107572,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 75,
+      "samples": 76,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 120
     },
@@ -108112,7 +108389,7 @@
       "unique_values": 3
     },
     {
-      "changes": 67,
+      "changes": 68,
       "client_acceptance": null,
       "component": "tinfoil/router",
       "events": [
@@ -108183,16 +108460,17 @@
         "95b101c71bbca90098d8",
         "1f23469877f3ba7d3196",
         "a82b895f02f97d0b4e7a",
-        "d8e2a235469fd953734a"
+        "d8e2a235469fd953734a",
+        "98b4fc3280de8400bae4"
       ],
-      "evidence": "data/snapshots/2026-12-18.json",
+      "evidence": "data/snapshots/2026-12-19.json",
       "family": "reported workload",
       "field": "bundle_digest",
       "first": "2026-04-26T22:43:04Z",
       "id": "tinfoil|tinfoil/router|bundle_digest|reported workload",
-      "last": "2026-12-18T18:04:39.175798Z",
+      "last": "2026-12-19T17:36:27.276983Z",
       "latest": [
-        "153e5155df8a8c0718fa13ec653530f995c7813e1d6b6d10760cde36204649b8"
+        "2feec5a52b7e09545f31bbce39cd63e08c65fef55f83fb15cd41faf8a2164974"
       ],
       "provider": "tinfoil",
       "provider_authorization": null,
@@ -108428,14 +108706,15 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 237,
+      "samples": 238,
       "scope": "historical adapter report; not independently verified",
-      "unique_values": 68
+      "unique_values": 69
     },
     {
-      "changes": 67,
+      "changes": 68,
       "client_acceptance": null,
       "component": "tinfoil/router",
       "events": [
@@ -108506,16 +108785,17 @@
         "19adbc999a671eb71668",
         "81b7e08698eb488d7bde",
         "1477fe5fad6549f8f843",
-        "bf81be54c69ccb055e42"
+        "bf81be54c69ccb055e42",
+        "0a6a80a88d305078e759"
       ],
-      "evidence": "data/snapshots/2026-12-18.json",
+      "evidence": "data/snapshots/2026-12-19.json",
       "family": "reported workload",
       "field": "measurement",
       "first": "2026-04-26T22:43:04Z",
       "id": "tinfoil|tinfoil/router|measurement|reported workload",
-      "last": "2026-12-18T18:04:39.175798Z",
+      "last": "2026-12-19T17:36:27.276983Z",
       "latest": [
-        "baa27c58adc1ae38cb8c940e6a74637b9e261df70279df74a422f6505b4f36c1458ffacc4634cc28bb1ffa5738a45507"
+        "12741581689c43d695704a6f942e0a85149c592f36db5e91d3d3b7faf0bf739ad6eb094b9ffd17e053e20b137bdeae36"
       ],
       "provider": "tinfoil",
       "provider_authorization": null,
@@ -108751,11 +109031,12 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "samples": 237,
+      "samples": 238,
       "scope": "historical adapter report; not independently verified",
-      "unique_values": 68
+      "unique_values": 69
     }
   ]
 }

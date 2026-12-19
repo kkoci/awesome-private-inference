@@ -1,0 +1,12 @@
+{
+  "model": "inference.phala.com",
+  "observation_id": "20261219T173627.276930Z-5d0921dc1b37/4437789d9406a763a912f52a",
+  "observer": "daily-probe",
+  "outcome": "not_checked",
+  "provider": "aci-gateway",
+  "reason": "pending",
+  "route_id": "aci-gateway/inference.phala.com",
+  "run_id": "20261219T173627.276930Z-5d0921dc1b37",
+  "schema_version": "1",
+  "started_at": "2026-12-19T17:36:27.276983Z"
+}
