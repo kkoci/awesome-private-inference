@@ -1,0 +1,21 @@
+{
+  "affected_routes": [
+    "private-inference-standard",
+    "private-inference-zdr",
+    "private-inference-private"
+  ],
+  "current_sha256": "51f9789f6d0e09033eab27d7d51303a85167fb981eefacd2d1844193fe716d25",
+  "current_status": "observed",
+  "event_id": "f7f0b99d0462ff697376807c5b6b9ed9fffeac7b14a7e6901b6e795d5c1c5b8e",
+  "kind": "catalog_changed",
+  "previous_sha256": "a26538d1b83eb7a729732026c3e37b874467963547d6f67d104b5fe5dd967630",
+  "previous_status": "observed",
+  "priority": "medium",
+  "provider": "private-inference",
+  "route_id": "publication/private-inference-catalog",
+  "source_id": "private-inference-catalog",
+  "timestamp": "2026-12-22T19:54:05.665531Z",
+  "type": "catalog_changed",
+  "url": "https://privateinference.gg/v1/models",
+  "verification": "not_performed"
+}
