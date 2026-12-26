@@ -1,0 +1,12 @@
+{
+  "model": "e2ee-gemma-4-31b",
+  "observation_id": "20261226T180237.943653Z-ff277351a69e/016d51929979d7ad52446170",
+  "observer": "daily-probe",
+  "outcome": "not_checked",
+  "provider": "venice",
+  "reason": "pending",
+  "route_id": "venice/e2ee-gemma-4-31b",
+  "run_id": "20261226T180237.943653Z-ff277351a69e",
+  "schema_version": "1",
+  "started_at": "2026-12-26T18:02:37.943710Z"
+}
