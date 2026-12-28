@@ -1,0 +1,21 @@
+{
+  "affected_routes": [
+    "near-ai-gateway-plain",
+    "near-ai-gateway-e2ee",
+    "near-ai-direct"
+  ],
+  "current_sha256": "ee03a2911663ae473ae01b00992b7a7ed0c8bbda5495fd80357e3778ec3da65c",
+  "current_status": "observed",
+  "event_id": "434613456d71f24360809385b2b8a3870d0371e3b2d9fd0af8ffc70262d82cb8",
+  "kind": "catalog_changed",
+  "previous_sha256": "0c069c37aed4f44562c9406edf1b2e61678adec4f44b603a3b037971c8aec07b",
+  "previous_status": "observed",
+  "priority": "medium",
+  "provider": "near-ai",
+  "route_id": "publication/near-ai-models",
+  "source_id": "near-ai-models",
+  "timestamp": "2026-12-28T23:20:30.857653Z",
+  "type": "catalog_changed",
+  "url": "https://cloud-api.near.ai/v1/models",
+  "verification": "not_performed"
+}

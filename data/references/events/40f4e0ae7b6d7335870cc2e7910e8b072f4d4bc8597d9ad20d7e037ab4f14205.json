@@ -1,0 +1,19 @@
+{
+  "affected_routes": [
+    "chutes-tee"
+  ],
+  "current_sha256": "712405c99d31877eae145d28f304239a5f2c638d8e7eb4c647439c35e4cd5587",
+  "current_status": "observed",
+  "event_id": "40f4e0ae7b6d7335870cc2e7910e8b072f4d4bc8597d9ad20d7e037ab4f14205",
+  "kind": "catalog_changed",
+  "previous_sha256": "293998bfeb85ed5cd25f2cc4bc4305e61c0b10df4d278cf3190bb6541be4165b",
+  "previous_status": "observed",
+  "priority": "medium",
+  "provider": "chutes",
+  "route_id": "publication/chutes-models",
+  "source_id": "chutes-models",
+  "timestamp": "2026-12-28T23:20:30.948023Z",
+  "type": "catalog_changed",
+  "url": "https://llm.chutes.ai/v1/models",
+  "verification": "not_performed"
+}
