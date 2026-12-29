@@ -1,0 +1,19 @@
+{
+  "affected_routes": [
+    "confidential-ai-api"
+  ],
+  "current_sha256": null,
+  "current_status": "error",
+  "event_id": "ff7bf63b08e25336ab6c6e40aff250bc007059594b315415e6f75d4100c49fad",
+  "kind": "publication_error",
+  "previous_sha256": "3be96005fd2e2273435ec8ef733829955d3cec9d98005ac8dd9a1008edb4172b",
+  "previous_status": "observed",
+  "priority": "high",
+  "provider": "confidential-ai",
+  "route_id": "publication/confidential-ai-releases",
+  "source_id": "confidential-ai-releases",
+  "timestamp": "2026-12-29T20:46:26.256726Z",
+  "type": "publication_error",
+  "url": "https://api.github.com/repos/confidential-dot-ai/confidential-inference/releases?per_page=10",
+  "verification": "not_performed"
+}
