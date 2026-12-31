@@ -1,0 +1,20 @@
+{
+  "affected_routes": [
+    "maple-tinfoil",
+    "maple-privatemode"
+  ],
+  "current_sha256": "56375ea98ae0cf114c8e5178958ba2c39ac4698526c8a24738ece8e4174cde9d",
+  "current_status": "observed",
+  "event_id": "928487655e93b350a1b626a692748cfd10c4cbce44d4448e47da6f78db3c071a",
+  "kind": "publication_changed",
+  "previous_sha256": "df8adcdedaf9e6cce008fdc2f87078b040249f3e6520ff78393f6e75fb6185c3",
+  "previous_status": "observed",
+  "priority": "medium",
+  "provider": "maple",
+  "route_id": "publication/maple-canonical-pcrProdHistory.json",
+  "source_id": "maple-canonical-pcrProdHistory.json",
+  "timestamp": "2026-12-31T20:30:58.572985Z",
+  "type": "publication_changed",
+  "url": "https://raw.githubusercontent.com/MaplePrivacyLabs/Maple/master/services/opensecret/pcrProdHistory.json",
+  "verification": "not_performed"
+}
