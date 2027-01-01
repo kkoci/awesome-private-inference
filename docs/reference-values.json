@@ -115193,6 +115193,325 @@
         "removed": 1,
         "unit": "captured document lines, not deployed code LOC"
       }
+    },
+    {
+      "added": [
+        "165ba8a3508366485eaccf8449b8c56e095e6908815a1ff3b66ad588fe4afd1c"
+      ],
+      "at": "2027-01-01T20:50:54.125592Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/confidential-ai-allowlist-165ba8a3508366485eaccf8449b8c56e095e6908815a1ff3b66ad588fe4afd1c.bin",
+      "id": "2211b45831ce413f103b",
+      "kind": "new set",
+      "lane": "confidential-ai|confidential-ai-allowlist|document SHA-256|published document",
+      "new": [
+        "165ba8a3508366485eaccf8449b8c56e095e6908815a1ff3b66ad588fe4afd1c"
+      ],
+      "old": [
+        "724cad357e9e13f58532a2e6e7cb2f44670f815793724108696c77c90eb94998"
+      ],
+      "previous_at": "2026-12-31T20:30:59.640192Z",
+      "previous_evidence": "data/references/observations/raw/confidential-ai-allowlist-724cad357e9e13f58532a2e6e7cb2f44670f815793724108696c77c90eb94998.bin",
+      "provider": "confidential-ai",
+      "removed": [
+        "724cad357e9e13f58532a2e6e7cb2f44670f815793724108696c77c90eb94998"
+      ],
+      "reviews": [],
+      "scope": "publication bytes only; no signature or runtime verification",
+      "text_delta": {
+        "added": 1,
+        "removed": 1,
+        "unit": "captured document lines, not deployed code LOC"
+      }
+    },
+    {
+      "added": [
+        "/workloads/telemetry-collector-metrics-dual/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f"
+      ],
+      "at": "2027-01-01T20:50:54.125592Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/confidential-ai-allowlist-165ba8a3508366485eaccf8449b8c56e095e6908815a1ff3b66ad588fe4afd1c.bin",
+      "id": "d937a501977b8875f7ea",
+      "kind": "new set",
+      "lane": "confidential-ai|confidential-ai-allowlist|reference entries|published reference set",
+      "new": [
+        "/components/0.144.0/entries/c8s-acme/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-allowlist-proxy/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-get-cert/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-get-secret/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-get-volume/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-mesh-endpoint/containers/*/digest=sha256:edfad4008bb8edeaa1733f975fefaaa1d9debdd916d3752ff1fbd91f17a7ff1c",
+        "/components/0.144.0/entries/c8s-probe-file/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-router-e11f919091ad/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/components/0.144.0/entries/c8s-router-e11f919091ad/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-router-e11f919091ad/initContainers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-router-nginx/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/components/0.144.0/entries/c8s-router-upstream/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-volumed-7c3bfe6b9209/containers/*/digest=sha256:69536e3dccaed067245da05a3d3c2290b87356f0f07584272004e98799f2972a",
+        "/components/0.145.0/entries/c8s-acme/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-allowlist-proxy/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-get-cert/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-get-secret/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-get-volume/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-mesh-endpoint/containers/*/digest=sha256:7e2a9bf6f2832dcccc3522a13a71b36cbe0519dc2244c0d77c007ee354187a12",
+        "/components/0.145.0/entries/c8s-probe-file/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-router-f4f6223c58d9/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/components/0.145.0/entries/c8s-router-f4f6223c58d9/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-router-f4f6223c58d9/initContainers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-router-nginx/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/components/0.145.0/entries/c8s-router-upstream/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-volumed-ba7d9ae883bb/containers/*/digest=sha256:0ffa7699f00e423f124cae12f069873c9e1f8dd9ec34c7eda84ad99874295121",
+        "/workloads/armtls-mesh-edfad4008bb8-48802b7a/containers/*/digest=sha256:edfad4008bb8edeaa1733f975fefaaa1d9debdd916d3752ff1fbd91f17a7ff1c",
+        "/workloads/c8s-operator-917411dad33c-f21361fb/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/workloads/c8s-router-e11f919091ad/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/workloads/c8s-router-e11f919091ad/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/workloads/c8s-router-e11f919091ad/initContainers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/workloads/c8s-volumed-7c3bfe6b9209/containers/*/digest=sha256:69536e3dccaed067245da05a3d3c2290b87356f0f07584272004e98799f2972a",
+        "/workloads/gateway-c/containers/*/digest=sha256:96433fe0cd799a9526e36e7cdd453af9528acca05fb015f59b7771e5b457af83",
+        "/workloads/gateway-c/containers/*/env/values/CI_FRAMEWORK_RELEASE_BUNDLE_SHA256=sha256:6dee847e0b753380cc38c149e235409d06c9a4bab9bc2d0014c289789471ee42",
+        "/workloads/gateway-d/containers/*/digest=sha256:96433fe0cd799a9526e36e7cdd453af9528acca05fb015f59b7771e5b457af83",
+        "/workloads/gateway-d/containers/*/env/values/CI_FRAMEWORK_RELEASE_BUNDLE_SHA256=sha256:6dee847e0b753380cc38c149e235409d06c9a4bab9bc2d0014c289789471ee42",
+        "/workloads/inference-pair-b/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-b/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair-v1214-par-2f18f91b70fd/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-v1214-par-2f18f91b70fd/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair-v1214-par-seed-2f18f91b70fd/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-v1214-par-seed-2f18f91b70fd/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair-v1214/containers/*/digest=sha256:972c95751d2478dd7200c97a16cbdbf39ccb089caae7e9aae06606fccdeee3bd",
+        "/workloads/inference-pair-v1214/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/inference-pair-v1214d-par-2f18f91b70fd/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-v1214d-par-2f18f91b70fd/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair-v1214d-par-seed-2f18f91b70fd/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-v1214d-par-seed-2f18f91b70fd/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair/containers/*/digest=sha256:972c95751d2478dd7200c97a16cbdbf39ccb089caae7e9aae06606fccdeee3bd",
+        "/workloads/inference-pair/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/nginx-unprivileged-2f4941bde3c2-9b899360/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/workloads/node-log-agent-main/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
+        "/workloads/node-log-agent-v1214d/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
+        "/workloads/pd-router-0/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-0/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-0/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-0/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-1/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-1/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-1/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-1/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-0/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-0/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-0/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-0/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-1/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-1/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-1/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-1/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-2/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-2/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-2/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-2/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-3/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-3/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-3/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-3/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-4/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-4/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-4/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-4/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-5/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-5/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-5/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-5/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-0/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-0/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-0/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-0/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-1/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-1/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-1/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-1/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-2/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-2/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-2/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-2/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-3/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-3/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-3/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-3/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-4/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-4/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-4/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-4/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-5/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-5/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-5/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-5/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/replica-control/containers/*/digest=sha256:8d8d4bb6ecdc38373c7bda136816de1f162257e0d6eafe3e7486e4ae44609614",
+        "/workloads/replica-control/containers/*/env/variables/GPG_KEY/exact=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/replica-control/containers/*/env/variables/PYTHON_SHA256/exact=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/sglang-router-b/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/sglang-router-b/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/sglang-router-b/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/sglang-router-b/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/telemetry-collector-main/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
+        "/workloads/telemetry-collector-metrics-dual/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
+        "/workloads/telemetry-collector-v1214d/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f"
+      ],
+      "old": [
+        "/components/0.144.0/entries/c8s-acme/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-allowlist-proxy/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-get-cert/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-get-secret/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-get-volume/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-mesh-endpoint/containers/*/digest=sha256:edfad4008bb8edeaa1733f975fefaaa1d9debdd916d3752ff1fbd91f17a7ff1c",
+        "/components/0.144.0/entries/c8s-probe-file/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-router-e11f919091ad/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/components/0.144.0/entries/c8s-router-e11f919091ad/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-router-e11f919091ad/initContainers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-router-nginx/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/components/0.144.0/entries/c8s-router-upstream/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/components/0.144.0/entries/c8s-volumed-7c3bfe6b9209/containers/*/digest=sha256:69536e3dccaed067245da05a3d3c2290b87356f0f07584272004e98799f2972a",
+        "/components/0.145.0/entries/c8s-acme/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-allowlist-proxy/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-get-cert/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-get-secret/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-get-volume/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-mesh-endpoint/containers/*/digest=sha256:7e2a9bf6f2832dcccc3522a13a71b36cbe0519dc2244c0d77c007ee354187a12",
+        "/components/0.145.0/entries/c8s-probe-file/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-router-f4f6223c58d9/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/components/0.145.0/entries/c8s-router-f4f6223c58d9/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-router-f4f6223c58d9/initContainers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-router-nginx/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/components/0.145.0/entries/c8s-router-upstream/containers/*/digest=sha256:f2812466696748471c3cc8046a6165cf9e2b1f7cfb248910f1769736bab06f27",
+        "/components/0.145.0/entries/c8s-volumed-ba7d9ae883bb/containers/*/digest=sha256:0ffa7699f00e423f124cae12f069873c9e1f8dd9ec34c7eda84ad99874295121",
+        "/workloads/armtls-mesh-edfad4008bb8-48802b7a/containers/*/digest=sha256:edfad4008bb8edeaa1733f975fefaaa1d9debdd916d3752ff1fbd91f17a7ff1c",
+        "/workloads/c8s-operator-917411dad33c-f21361fb/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/workloads/c8s-router-e11f919091ad/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/workloads/c8s-router-e11f919091ad/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/workloads/c8s-router-e11f919091ad/initContainers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
+        "/workloads/c8s-volumed-7c3bfe6b9209/containers/*/digest=sha256:69536e3dccaed067245da05a3d3c2290b87356f0f07584272004e98799f2972a",
+        "/workloads/gateway-c/containers/*/digest=sha256:96433fe0cd799a9526e36e7cdd453af9528acca05fb015f59b7771e5b457af83",
+        "/workloads/gateway-c/containers/*/env/values/CI_FRAMEWORK_RELEASE_BUNDLE_SHA256=sha256:6dee847e0b753380cc38c149e235409d06c9a4bab9bc2d0014c289789471ee42",
+        "/workloads/gateway-d/containers/*/digest=sha256:96433fe0cd799a9526e36e7cdd453af9528acca05fb015f59b7771e5b457af83",
+        "/workloads/gateway-d/containers/*/env/values/CI_FRAMEWORK_RELEASE_BUNDLE_SHA256=sha256:6dee847e0b753380cc38c149e235409d06c9a4bab9bc2d0014c289789471ee42",
+        "/workloads/inference-pair-b/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-b/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair-v1214-par-2f18f91b70fd/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-v1214-par-2f18f91b70fd/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair-v1214-par-seed-2f18f91b70fd/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-v1214-par-seed-2f18f91b70fd/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair-v1214/containers/*/digest=sha256:972c95751d2478dd7200c97a16cbdbf39ccb089caae7e9aae06606fccdeee3bd",
+        "/workloads/inference-pair-v1214/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/inference-pair-v1214d-par-2f18f91b70fd/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-v1214d-par-2f18f91b70fd/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair-v1214d-par-seed-2f18f91b70fd/containers/*/digest=sha256:ca52eea0417eb5c0f16cea67e1cb87dc80272dd5097f55021391a05b51855eb0",
+        "/workloads/inference-pair-v1214d-par-seed-2f18f91b70fd/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=2f18f91b70fd2b1beaffa82909cf54d5c13867e9",
+        "/workloads/inference-pair/containers/*/digest=sha256:972c95751d2478dd7200c97a16cbdbf39ccb089caae7e9aae06606fccdeee3bd",
+        "/workloads/inference-pair/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/nginx-unprivileged-2f4941bde3c2-9b899360/containers/*/digest=sha256:2f4941bde3c236817a85477f838e0a327cca4f221a20d01bcd49d5b34153636f",
+        "/workloads/node-log-agent-main/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
+        "/workloads/node-log-agent-v1214d/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
+        "/workloads/pd-router-0/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-0/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-0/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-0/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-1/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-1/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-1/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-1/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-0/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-0/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-0/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-0/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-1/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-1/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-1/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-1/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-2/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-2/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-2/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-2/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-3/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-3/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-3/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-3/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-4/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-4/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-4/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-4/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214-5/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214-5/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214-5/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214-5/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-0/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-0/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-0/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-0/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-1/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-1/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-1/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-1/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-2/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-2/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-2/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-2/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-3/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-3/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-3/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-3/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-4/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-4/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-4/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-4/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/pd-router-v1214d-5/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/pd-router-v1214d-5/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/pd-router-v1214d-5/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/pd-router-v1214d-5/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/replica-control/containers/*/digest=sha256:8d8d4bb6ecdc38373c7bda136816de1f162257e0d6eafe3e7486e4ae44609614",
+        "/workloads/replica-control/containers/*/env/variables/GPG_KEY/exact=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/replica-control/containers/*/env/variables/PYTHON_SHA256/exact=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/sglang-router-b/containers/*/digest=sha256:5f97ad968a7831c52840416ab45bd475183f45fec20b306befdbaaef47c66e09",
+        "/workloads/sglang-router-b/containers/*/env/values/CI_DIAGNOSTIC_SOURCE_REVISION=945d1e37d3ae6e851f7e4d1f8da7708653beaaeb",
+        "/workloads/sglang-router-b/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+        "/workloads/sglang-router-b/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+        "/workloads/telemetry-collector-main/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
+        "/workloads/telemetry-collector-v1214d/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f"
+      ],
+      "previous_at": "2026-12-31T20:30:59.640192Z",
+      "previous_evidence": "data/references/observations/raw/confidential-ai-allowlist-724cad357e9e13f58532a2e6e7cb2f44670f815793724108696c77c90eb94998.bin",
+      "provider": "confidential-ai",
+      "removed": [],
+      "reviews": [],
+      "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
+      "text_delta": null
+    },
+    {
+      "added": [
+        "dbf129e044e69d972919cde1cae58f9736ba25026d0787ab01b4d276479bcbf5"
+      ],
+      "at": "2027-01-01T20:50:54.429265Z",
+      "code_delta": null,
+      "evidence": "data/references/observations/raw/confidential-ai-releases-dbf129e044e69d972919cde1cae58f9736ba25026d0787ab01b4d276479bcbf5.bin",
+      "id": "943672cc041c90c613a7",
+      "kind": "new set",
+      "lane": "confidential-ai|confidential-ai-releases|document SHA-256|published document",
+      "new": [
+        "dbf129e044e69d972919cde1cae58f9736ba25026d0787ab01b4d276479bcbf5"
+      ],
+      "old": [
+        "aeba49eef4b5eef053d0f91c0c73113871a6a131cc69818cc77fd9b400402327"
+      ],
+      "previous_at": "2026-12-31T20:31:00.254279Z",
+      "previous_evidence": "data/references/observations/raw/confidential-ai-releases-aeba49eef4b5eef053d0f91c0c73113871a6a131cc69818cc77fd9b400402327.bin",
+      "provider": "confidential-ai",
+      "removed": [
+        "aeba49eef4b5eef053d0f91c0c73113871a6a131cc69818cc77fd9b400402327"
+      ],
+      "reviews": [],
+      "scope": "publication bytes only; no signature or runtime verification",
+      "text_delta": {
+        "added": 1,
+        "removed": 1,
+        "unit": "captured document lines, not deployed code LOC"
+      }
     }
   ],
   "evidence_base": "https://github.com/amiller/awesome-private-inference/blob/main/",
@@ -115209,7 +115528,7 @@
     "venice"
   ],
   "kind": "reference-observations",
-  "last_observed_at": "2026-12-31T20:31:01.523312Z",
+  "last_observed_at": "2027-01-01T20:50:57.682734Z",
   "limits": [
     "All extracted tracked values, not all provider values or models.",
     "First observed is not deployment time; absence is not retirement.",
@@ -117107,7 +117426,7 @@
       "unique_values": 2
     },
     {
-      "changes": 15,
+      "changes": 16,
       "client_acceptance": null,
       "component": "confidential-ai-allowlist",
       "events": [
@@ -117126,16 +117445,17 @@
         "b8deab849dfaee7c9622",
         "77ecdf15991d769ab18c",
         "d2372a69080bb5fc3779",
-        "3490f8504c224fe95da0"
+        "3490f8504c224fe95da0",
+        "2211b45831ce413f103b"
       ],
-      "evidence": "data/references/observations/raw/confidential-ai-allowlist-724cad357e9e13f58532a2e6e7cb2f44670f815793724108696c77c90eb94998.bin",
+      "evidence": "data/references/observations/raw/confidential-ai-allowlist-165ba8a3508366485eaccf8449b8c56e095e6908815a1ff3b66ad588fe4afd1c.bin",
       "family": "published document",
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:26.178325Z",
       "id": "confidential-ai|confidential-ai-allowlist|document SHA-256|published document",
-      "last": "2026-12-31T20:30:59.640192Z",
+      "last": "2027-01-01T20:50:54.125592Z",
       "latest": [
-        "724cad357e9e13f58532a2e6e7cb2f44670f815793724108696c77c90eb94998"
+        "165ba8a3508366485eaccf8449b8c56e095e6908815a1ff3b66ad588fe4afd1c"
       ],
       "provider": "confidential-ai",
       "provider_authorization": null,
@@ -117218,14 +117538,15 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
-      "unique_values": 16
+      "unique_values": 17
     },
     {
-      "changes": 15,
+      "changes": 16,
       "client_acceptance": null,
       "component": "confidential-ai-allowlist",
       "events": [
@@ -117244,14 +117565,15 @@
         "eb6295abcd46500efb34",
         "d474f96a8e640203ea43",
         "e2dff36aeb3fffe69c85",
-        "a5fdf1e4246cd1598ad4"
+        "a5fdf1e4246cd1598ad4",
+        "d937a501977b8875f7ea"
       ],
-      "evidence": "data/references/observations/raw/confidential-ai-allowlist-724cad357e9e13f58532a2e6e7cb2f44670f815793724108696c77c90eb94998.bin",
+      "evidence": "data/references/observations/raw/confidential-ai-allowlist-165ba8a3508366485eaccf8449b8c56e095e6908815a1ff3b66ad588fe4afd1c.bin",
       "family": "published reference set",
       "field": "reference entries",
       "first": "2026-10-14T01:24:26.178325Z",
       "id": "confidential-ai|confidential-ai-allowlist|reference entries|published reference set",
-      "last": "2026-12-31T20:30:59.640192Z",
+      "last": "2027-01-01T20:50:54.125592Z",
       "latest": [
         "/components/0.144.0/entries/c8s-acme/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
         "/components/0.144.0/entries/c8s-allowlist-proxy/containers/*/digest=sha256:917411dad33cb7719bb8d2c0d7a1363fd5c68653fe9fe37e7ef40072d2f164b0",
@@ -117370,6 +117692,7 @@
         "/workloads/sglang-router-b/containers/*/env/values/GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
         "/workloads/sglang-router-b/containers/*/env/values/PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
         "/workloads/telemetry-collector-main/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
+        "/workloads/telemetry-collector-metrics-dual/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f",
         "/workloads/telemetry-collector-v1214d/containers/*/digest=sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f"
       ],
       "provider": "confidential-ai",
@@ -117453,11 +117776,12 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
-      "unique_values": 248
+      "unique_values": 249
     },
     {
       "changes": 5,
@@ -117476,7 +117800,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:25:42.248288Z",
       "id": "confidential-ai|confidential-ai-observed-release|document SHA-256|published document",
-      "last": "2026-12-31T20:31:00.475125Z",
+      "last": "2027-01-01T20:50:54.864703Z",
       "latest": [
         "dccbaec641718834e8ccd42b64c144f443cb2c0fbfd5ecd8a729ca38e9b901b1"
       ],
@@ -117559,9 +117883,10 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 85,
+      "samples": 86,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 6
     },
@@ -117577,7 +117902,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:25:42.248288Z",
       "id": "confidential-ai|confidential-ai-observed-release|reference entries|published reference set",
-      "last": "2026-12-31T20:31:00.475125Z",
+      "last": "2027-01-01T20:50:54.864703Z",
       "latest": [
         "/assets/*/digest=sha256:4ea39bd42d892e974744f64cf65981f0258e70384de0e79b21db75d95d08dc25",
         "/assets/*/digest=sha256:82859291c495814e7fe6347d58d526bb5152cff88f520db1eba19cc6258a5586",
@@ -117663,14 +117988,15 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 85,
+      "samples": 86,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 4
     },
     {
-      "changes": 77,
+      "changes": 78,
       "client_acceptance": null,
       "component": "confidential-ai-releases",
       "events": [
@@ -117751,16 +118077,17 @@
         "85d907f65fb54d9bee91",
         "73c4bb023362d0382ba0",
         "1c79d8da937a45277591",
-        "d1977ca5a404eb401daf"
+        "d1977ca5a404eb401daf",
+        "943672cc041c90c613a7"
       ],
-      "evidence": "data/references/observations/raw/confidential-ai-releases-aeba49eef4b5eef053d0f91c0c73113871a6a131cc69818cc77fd9b400402327.bin",
+      "evidence": "data/references/observations/raw/confidential-ai-releases-dbf129e044e69d972919cde1cae58f9736ba25026d0787ab01b4d276479bcbf5.bin",
       "family": "published document",
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:26.453439Z",
       "id": "confidential-ai|confidential-ai-releases|document SHA-256|published document",
-      "last": "2026-12-31T20:31:00.254279Z",
+      "last": "2027-01-01T20:50:54.429265Z",
       "latest": [
-        "aeba49eef4b5eef053d0f91c0c73113871a6a131cc69818cc77fd9b400402327"
+        "dbf129e044e69d972919cde1cae58f9736ba25026d0787ab01b4d276479bcbf5"
       ],
       "provider": "confidential-ai",
       "provider_authorization": null,
@@ -117841,11 +118168,12 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 86,
+      "samples": 87,
       "scope": "publication bytes only; no signature or runtime verification",
-      "unique_values": 78
+      "unique_values": 79
     },
     {
       "changes": 35,
@@ -117889,12 +118217,12 @@
         "cfc9480fc4f3e641f179",
         "2190ff2d53836dedeeee"
       ],
-      "evidence": "data/references/observations/raw/confidential-ai-releases-aeba49eef4b5eef053d0f91c0c73113871a6a131cc69818cc77fd9b400402327.bin",
+      "evidence": "data/references/observations/raw/confidential-ai-releases-dbf129e044e69d972919cde1cae58f9736ba25026d0787ab01b4d276479bcbf5.bin",
       "family": "published reference set",
       "field": "reference entries",
       "first": "2026-10-14T01:24:26.453439Z",
       "id": "confidential-ai|confidential-ai-releases|reference entries|published reference set",
-      "last": "2026-12-31T20:31:00.254279Z",
+      "last": "2027-01-01T20:50:54.429265Z",
       "latest": [
         "/*/assets/*/digest=sha256:0de285a9aaaaa469966f27863d92875f7d1a49d5e9ba82b3254358ceed7e9d26",
         "/*/assets/*/digest=sha256:1162d05d7fc4a34bf29aca92324cb32d0159eccec26f4c98b9d09d18bb3b641e",
@@ -118033,9 +118361,10 @@
         "2026-12-27",
         "2026-12-28",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 86,
+      "samples": 87,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 670
     },
@@ -118088,7 +118417,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.524929Z",
       "id": "maple|maple-canonical-pcrDev.json|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.642312Z",
+      "last": "2027-01-01T20:50:52.536701Z",
       "latest": [
         "f2451e63d989cb091971cded87d1263cd22913e774c767bc48ff6ba2cb247bbc"
       ],
@@ -118174,9 +118503,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 38
     },
@@ -118229,7 +118559,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.524929Z",
       "id": "maple|maple-canonical-pcrDev.json|reference entries|published reference set",
-      "last": "2026-12-31T20:30:58.642312Z",
+      "last": "2027-01-01T20:50:52.536701Z",
       "latest": [
         "/PCR0=e19b35678e7ad084160170184f1f9b5467193b149d4be25e87212a93a1b9c9bd657e90e3ecf9936242040ee4a716b0c1",
         "/PCR1=5a8f16c307776572e8c8d1b064e4309742a88517d0e9990270ab2cb480f7615162816b2d2e793e94ca46c489e307d048",
@@ -118317,9 +118647,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 83
     },
@@ -118372,7 +118703,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.579166Z",
       "id": "maple|maple-canonical-pcrDevHistory.json|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.779483Z",
+      "last": "2027-01-01T20:50:52.793717Z",
       "latest": [
         "af6446deddb0d1661f3884c3df923fe7f13ac7dac4c1ec7b2c1dbe8d5af37593"
       ],
@@ -118458,9 +118789,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 38
     },
@@ -118513,7 +118845,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.579166Z",
       "id": "maple|maple-canonical-pcrDevHistory.json|reference entries|published reference set",
-      "last": "2026-12-31T20:30:58.779483Z",
+      "last": "2027-01-01T20:50:52.793717Z",
       "latest": [
         "/*/PCR0=01a87c326a77c336fccf7340282ecd488b467eee46870fd2dfc7b66ac3f45f9440827dd4a4b4178e884fca7f984f21be",
         "/*/PCR0=01bc3b66d17e3c4683b9c0b7f7a62133cfb00676c539115b1cd78ce7da7cbad79ce241c359ccebe3c310150da69d4ace",
@@ -119045,9 +119377,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 447
     },
@@ -119094,7 +119427,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.250298Z",
       "id": "maple|maple-canonical-pcrProd.json|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.382749Z",
+      "last": "2027-01-01T20:50:52.032575Z",
       "latest": [
         "ed59133a053677bd7f376070774ca1e26b5ab2288e4e037b6a0685d5d2751c93"
       ],
@@ -119180,9 +119513,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 32
     },
@@ -119229,7 +119563,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.250298Z",
       "id": "maple|maple-canonical-pcrProd.json|reference entries|published reference set",
-      "last": "2026-12-31T20:30:58.382749Z",
+      "last": "2027-01-01T20:50:52.032575Z",
       "latest": [
         "/PCR0=204314bb51c0791384e3703e5513cdfa3dd562efd3e0e5c2c26a60bc10e99e79ef70366a8a243a284ca146d342320962",
         "/PCR1=5a8f16c307776572e8c8d1b064e4309742a88517d0e9990270ab2cb480f7615162816b2d2e793e94ca46c489e307d048",
@@ -119317,9 +119651,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 71
     },
@@ -119366,7 +119701,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.437053Z",
       "id": "maple|maple-canonical-pcrProdHistory.json|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.572985Z",
+      "last": "2027-01-01T20:50:52.311558Z",
       "latest": [
         "56375ea98ae0cf114c8e5178958ba2c39ac4698526c8a24738ece8e4174cde9d"
       ],
@@ -119452,9 +119787,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 32
     },
@@ -119501,7 +119837,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.437053Z",
       "id": "maple|maple-canonical-pcrProdHistory.json|reference entries|published reference set",
-      "last": "2026-12-31T20:30:58.572985Z",
+      "last": "2027-01-01T20:50:52.311558Z",
       "latest": [
         "/*/PCR0=01184a3d1334e46083545043ead8e6afadf8991252bd4e322bafa969d106184bf59d021a5b83a783565c024a5af3920e",
         "/*/PCR0=02a41da2df084fd1dee420d7717bef6dc0120f1d6a0b7fded3f4c7a539be4044b3061c71bc7156731db1fb66494097b0",
@@ -120009,9 +120345,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 423
     },
@@ -120044,7 +120381,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.552693Z",
       "id": "maple|maple-legacy-pcrDev.json|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.707287Z",
+      "last": "2027-01-01T20:50:52.669910Z",
       "latest": [
         "6a16d138d5f70f52f9e89ad4bbe6221bb4451f469b7c46b9de5b269ef66f4443"
       ],
@@ -120130,9 +120467,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 18
     },
@@ -120165,7 +120503,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.552693Z",
       "id": "maple|maple-legacy-pcrDev.json|reference entries|published reference set",
-      "last": "2026-12-31T20:30:58.707287Z",
+      "last": "2027-01-01T20:50:52.669910Z",
       "latest": [
         "/PCR0=6cfb8b4d03c028f3dfd140368b644ae6886a700314933add0db1b232c1cc375da741ac117b8009100bf3aa8c1115526e",
         "/PCR1=e83dc536d4cf82daf0e0821e7fdbddf25cd76090602cb67bef7c9d5ab2914417ee6a94bd0c9c1e7ed15a3c3c3bfcc0a3",
@@ -120253,9 +120591,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 39
     },
@@ -120288,7 +120627,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.612262Z",
       "id": "maple|maple-legacy-pcrDevHistory.json|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.838652Z",
+      "last": "2027-01-01T20:50:52.992948Z",
       "latest": [
         "3e0e9072dff8cb6d3fe7092ae84fb64c554f886c8ab4cb514ff463156ea8dd58"
       ],
@@ -120374,9 +120713,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 18
     },
@@ -120409,7 +120749,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.612262Z",
       "id": "maple|maple-legacy-pcrDevHistory.json|reference entries|published reference set",
-      "last": "2026-12-31T20:30:58.838652Z",
+      "last": "2027-01-01T20:50:52.992948Z",
       "latest": [
         "/*/PCR0=01bc3b66d17e3c4683b9c0b7f7a62133cfb00676c539115b1cd78ce7da7cbad79ce241c359ccebe3c310150da69d4ace",
         "/*/PCR0=0212378a181f55e7c2a6d46abe3ed6f3311753b4cff71090722b5f759974a281cea7cb458124cf6b5ef9e9a3c371448a",
@@ -120867,9 +121207,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 373
     },
@@ -120899,7 +121240,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.408990Z",
       "id": "maple|maple-legacy-pcrProd.json|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.461909Z",
+      "last": "2027-01-01T20:50:52.169562Z",
       "latest": [
         "987da06b13f76682df94b5b272e6f5d9253d696faaee5970d3b30597f1c5592f"
       ],
@@ -120985,9 +121326,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 15
     },
@@ -121017,7 +121359,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.408990Z",
       "id": "maple|maple-legacy-pcrProd.json|reference entries|published reference set",
-      "last": "2026-12-31T20:30:58.461909Z",
+      "last": "2027-01-01T20:50:52.169562Z",
       "latest": [
         "/PCR0=c0963d7af8aff8b65020ffddd8ed902a881838385073fb24d0d74b8b52eca7843a0288927a9eaa76e1193ac8cf767c95",
         "/PCR1=e83dc536d4cf82daf0e0821e7fdbddf25cd76090602cb67bef7c9d5ab2914417ee6a94bd0c9c1e7ed15a3c3c3bfcc0a3",
@@ -121105,9 +121447,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 33
     },
@@ -121137,7 +121480,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.486636Z",
       "id": "maple|maple-legacy-pcrProdHistory.json|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.588442Z",
+      "last": "2027-01-01T20:50:52.385814Z",
       "latest": [
         "a2c7a777bd8618ca723e7de57c6fac2ad2c6e3987e911d6481fa810abe9d36a9"
       ],
@@ -121223,9 +121566,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 15
     },
@@ -121255,7 +121599,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.486636Z",
       "id": "maple|maple-legacy-pcrProdHistory.json|reference entries|published reference set",
-      "last": "2026-12-31T20:30:58.588442Z",
+      "last": "2027-01-01T20:50:52.385814Z",
       "latest": [
         "/*/PCR0=01184a3d1334e46083545043ead8e6afadf8991252bd4e322bafa969d106184bf59d021a5b83a783565c024a5af3920e",
         "/*/PCR0=02a41da2df084fd1dee420d7717bef6dc0120f1d6a0b7fded3f4c7a539be4044b3061c71bc7156731db1fb66494097b0",
@@ -121699,9 +122043,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 359
     },
@@ -121719,7 +122064,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.696035Z",
       "id": "maple|maple-research-client-config|document SHA-256|published document",
-      "last": "2026-12-31T20:30:59.104807Z",
+      "last": "2027-01-01T20:50:53.379265Z",
       "latest": [
         "0eb2c96db7c7559c807594c6f1fffea8f78993d8d3e16f0ec32cf8dc3e7bf680"
       ],
@@ -121805,9 +122150,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 3
     },
@@ -121827,7 +122173,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.674243Z",
       "id": "maple|maple-rust-pcr-policy|document SHA-256|published document",
-      "last": "2026-12-31T20:30:59.008423Z",
+      "last": "2027-01-01T20:50:53.247487Z",
       "latest": [
         "5e6ae74993e3871eaca5aae24460917d4fa263b30870a190e15aa15d250e1ea3"
       ],
@@ -121913,9 +122259,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 5
     },
@@ -121934,7 +122281,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.643317Z",
       "id": "maple|maple-typescript-pcr-policy|document SHA-256|published document",
-      "last": "2026-12-31T20:30:58.943826Z",
+      "last": "2027-01-01T20:50:53.117169Z",
       "latest": [
         "41a3f0abbaaddc7967d183c8d988a47e62d246361329be873fc746cbaa345e50"
       ],
@@ -122020,9 +122367,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 4
     },
@@ -122754,7 +123102,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:36:51.513651Z",
       "id": "private-inference|private-inference-browser-verifier|document SHA-256|published document",
-      "last": "2026-12-31T20:31:01.523312Z",
+      "last": "2027-01-01T20:50:57.682734Z",
       "latest": [
         "22001a246916c99bafe867ab920b801c35f0431d491bbc122da920fc80ae6c3a"
       ],
@@ -122840,9 +123188,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 84,
+      "samples": 85,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 14
     },
@@ -122877,7 +123226,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:27.288380Z",
       "id": "private-inference|private-inference-chat-html|document SHA-256|published document",
-      "last": "2026-12-31T20:31:00.973999Z",
+      "last": "2027-01-01T20:50:55.674524Z",
       "latest": [
         "c0e0d313ef8ea75f1b520b4bd34b4d3daeab0f781e734a79316a64fa5f1031e7"
       ],
@@ -122963,9 +123312,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 87,
+      "samples": 88,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 20
     },
@@ -122997,7 +123347,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:36:51.358139Z",
       "id": "private-inference|private-inference-chat-main|document SHA-256|published document",
-      "last": "2026-12-31T20:31:01.422579Z",
+      "last": "2027-01-01T20:50:56.401520Z",
       "latest": [
         "033af72490dea093af6bc21325b81165677bce95639fa07b37ae75d32ee87037"
       ],
@@ -123083,9 +123433,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 84,
+      "samples": 85,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 17
     },
@@ -123112,7 +123463,7 @@
       "field": "document SHA-256",
       "first": "2026-10-14T01:24:25.730881Z",
       "id": "privatemode|privatemode-manifest|document SHA-256|published document",
-      "last": "2026-12-31T20:30:59.183603Z",
+      "last": "2027-01-01T20:50:53.506550Z",
       "latest": [
         "c56cd6f5b77bf411034995f5f8688962ed5b3be2452597981747377a233bf73f"
       ],
@@ -123199,9 +123550,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "publication bytes only; no signature or runtime verification",
       "unique_values": 12
     },
@@ -123228,7 +123580,7 @@
       "field": "reference entries",
       "first": "2026-10-14T01:24:25.730881Z",
       "id": "privatemode|privatemode-manifest|reference entries|published reference set",
-      "last": "2026-12-31T20:30:59.183603Z",
+      "last": "2027-01-01T20:50:53.506550Z",
       "latest": [
         "/Policies/policy-key=1100c5c1143ae4b819a63fe13f37425de1a217561f4a0b25a3c897e991b8a30a",
         "/Policies/policy-key=2f85c01eb60717c74d891c70c7456c1ef8568e2ecc45d00db8fb255067788be3",
@@ -123336,9 +123688,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 88,
+      "samples": 89,
       "scope": "digest-shaped entries in captured JSON; not proof of client acceptance",
       "unique_values": 144
     },
@@ -124233,12 +124586,12 @@
         "0bc90751a1696e21bd0e",
         "94e474dd0b1fa757273b"
       ],
-      "evidence": "data/snapshots/2026-12-31.json",
+      "evidence": "data/snapshots/2027-01-01.json",
       "family": "reported workload",
       "field": "bundle_digest",
       "first": "2026-04-26T22:43:04Z",
       "id": "tinfoil|tinfoil/router|bundle_digest|reported workload",
-      "last": "2026-12-31T20:30:51.823630Z",
+      "last": "2027-01-01T20:50:44.794683Z",
       "latest": [
         "108f72f16383b87f3f45aae2bc9ef024569bb3edfb640c23e06d35894de73871"
       ],
@@ -124489,9 +124842,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 250,
+      "samples": 251,
       "scope": "historical adapter report; not independently verified",
       "unique_values": 76
     },
@@ -124577,12 +124931,12 @@
         "c74657c089baec1dbe1e",
         "4c81de5bd3d63d062d64"
       ],
-      "evidence": "data/snapshots/2026-12-31.json",
+      "evidence": "data/snapshots/2027-01-01.json",
       "family": "reported workload",
       "field": "measurement",
       "first": "2026-04-26T22:43:04Z",
       "id": "tinfoil|tinfoil/router|measurement|reported workload",
-      "last": "2026-12-31T20:30:51.823630Z",
+      "last": "2027-01-01T20:50:44.794683Z",
       "latest": [
         "8c63d6f2971165aa210cab30a073fbf2f54fe86051f3c5f20228e07a3fbf2683066be9e9b78747ccbe9d149d44878c48"
       ],
@@ -124833,9 +125187,10 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "samples": 250,
+      "samples": 251,
       "scope": "historical adapter report; not independently verified",
       "unique_values": 76
     }
